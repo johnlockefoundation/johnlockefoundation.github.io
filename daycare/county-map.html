@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive county data on child care subsidies, Head Start, preschool and licensed care in North Carolina.">
+  <title>County map | NC Child Care</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap navrow">
+      <a class="brand" href="./" aria-label="NC SCCA research home"><span class="mark" aria-hidden="true">NC</span> SCCA Research</a>
+      <nav aria-label="Main navigation"><a href="./">Research</a><a href="scca.html">How SCCA works</a><a href="county-map.html" aria-current=page>County map</a><a href="budget.html">Budget</a><a href="rates.html">Rates</a><a href="history.html">History</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <header class="pagehead"><div class="wrap"><h1>SCCA county map</h1><p>Compare subsidy participation, reported waitlists, allocations and payments across all 100 counties. Additional measures provide context on providers and other programs.</p></div></header>
+<section class="section"><div class="wrap">
+  <div class="toolbox" id="map-controls" hidden>
+    <div class="control"><label for="county-metric">Color by</label><select id="county-metric"></select></div>
+    <div class="control"><label for="county-select">County</label><select id="county-select"><option>Alamance</option><option>Alexander</option><option>Alleghany</option><option>Anson</option><option>Ashe</option><option>Avery</option><option>Beaufort</option><option>Bertie</option><option>Bladen</option><option>Brunswick</option><option>Buncombe</option><option>Burke</option><option>Cabarrus</option><option>Caldwell</option><option>Camden</option><option>Carteret</option><option>Caswell</option><option>Catawba</option><option>Chatham</option><option>Cherokee</option><option>Chowan</option><option>Clay</option><option>Cleveland</option><option>Columbus</option><option>Craven</option><option>Cumberland</option><option>Currituck</option><option>Dare</option><option>Davidson</option><option>Davie</option><option>Duplin</option><option>Durham</option><option>Edgecombe</option><option>Forsyth</option><option>Franklin</option><option>Gaston</option><option>Gates</option><option>Graham</option><option>Granville</option><option>Greene</option><option>Guilford</option><option>Halifax</option><option>Harnett</option><option>Haywood</option><option>Henderson</option><option>Hertford</option><option>Hoke</option><option>Hyde</option><option>Iredell</option><option>Jackson</option><option>Johnston</option><option>Jones</option><option>Lee</option><option>Lenoir</option><option>Lincoln</option><option>Macon</option><option>Madison</option><option>Martin</option><option>McDowell</option><option>Mecklenburg</option><option>Mitchell</option><option>Montgomery</option><option>Moore</option><option>Nash</option><option>New Hanover</option><option>Northampton</option><option>Onslow</option><option>Orange</option><option>Pamlico</option><option>Pasquotank</option><option>Pender</option><option>Perquimans</option><option>Person</option><option>Pitt</option><option>Polk</option><option>Randolph</option><option>Richmond</option><option>Robeson</option><option>Rockingham</option><option>Rowan</option><option>Rutherford</option><option>Sampson</option><option>Scotland</option><option>Stanly</option><option>Stokes</option><option>Surry</option><option>Swain</option><option>Transylvania</option><option>Tyrrell</option><option>Union</option><option>Vance</option><option>Wake</option><option>Warren</option><option>Washington</option><option>Watauga</option><option>Wayne</option><option>Wilkes</option><option>Wilson</option><option>Yadkin</option><option>Yancey</option></select></div>
+    <a class="btn" href="nc-child-care-county-data.csv" download>Download county data (CSV)</a>
+  </div>
+  <div class="mapgrid">
+    <div class="panel">
+      <div class="panelpad"><h3 id="map-title">SCCA children served</h3><p id="map-period" class="meta">September 2026 services · October 2026 payments</p></div>
+      <div class="mapframe" id="map-frame"></div>
+      <div class="legend" id="map-legend" aria-label="Map color scale"></div>
+      <div class="panelpad map-source"><p id="map-description"></p><p class="sourcelinks" id="map-source"></p></div>
+    </div>
+    <div class="panel panelpad county-detail" id="county-detail" aria-live="polite"><h2>County details</h2><p>Select a county to see its figures.</p></div>
+  </div>
+  <p id="map-error" class="helpbox" hidden>Interactive data could not load. Use the county data download or contact your local office.</p>
+  <noscript><p class="noscript">Enable JavaScript to use the map and filters. <a href="nc-child-care-county-data.csv" download>Download county data (CSV)</a>.</p></noscript>
+  <div class="flowlinks"><a href="https://www.ncdhhs.gov/divisions/social-services/local-dss-directory">County social services contacts</a><a href="https://ncchildcare.ncdhhs.gov/Home/DCDEE-Sections/Subsidy-Services/Expenditure-Reports">Official expenditure reports</a><a href="sources.html#county-sources">County data notes</a></div>
+  <details class="paper" id="all-counties" hidden><summary>View this measure for all 100 counties</summary><div class="inside" id="county-table"></div></details>
+</div></section>
+<section class="section"><div class="wrap">
+  <h2>Statewide SCCA totals</h2>
+  <p>September 2026 services · October 2026 payments. All SCCA ages, including school-age children. A blank cell means the state report gives no count. The waitlist records children on county lists. It measures neither all eligible children nor provider vacancies. Allocations and spending combine Smart Start and non-Smart Start direct-service funds. The fiscal year began July 1, 2026. October is its fourth payment month. The state publishes county allocation and monthly spending figures rounded to whole dollars. Published statewide totals may differ slightly from sums of displayed county dollars.</p>
+  <div class="metrics">
+    <div class="metric"><strong class="number">58,566</strong><b>Children served</b><small>September 2026 service month</small></div>
+    <div class="metric"><strong class="number">5,153</strong><b>Children on reported waitlists</b><small>October 2026 expenditure report</small></div>
+    <div class="metric"><strong class="number">$679,855,382</strong><b>Combined annual allocation</b><small>FY 2026–27 · Reported October 2026</small></div>
+  </div>
+  <div class="sourcelinks"><a href="https://ncchildcare.ncdhhs.gov/Portals/0/documents/pdf/R/REVISED_Final_Expenditure_Report_September_Services_paid_in_October_2026.pdf?ver=MHJR3ejmD2aF5RZGxgarRA%3D%3D#page=21">Official October report · Children served and waitlists</a><a href="https://ncchildcare.ncdhhs.gov/Home/DCDEE-Sections/Subsidy-Services/Fact-Sheets">FY 2025–26 subsidy fact sheets</a></div>
+</div></section>
+  </main>
+  <footer class="footer"><div class="wrap">
+    <p>North Carolina SCCA research · Reviewed November 30, 2026</p>
+    <p><a href="sources.html">Sources and data notes</a> · <a href="programs.html">Other early childhood programs</a></p>
+  </div></footer>
+  <script src="map.js" type="module"></script>
+</body>
+</html>

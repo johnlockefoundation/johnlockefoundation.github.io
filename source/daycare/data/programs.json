@@ -1,0 +1,579 @@
+[
+  {
+    "id": "scca",
+    "group": "Paying for care",
+    "name": "Subsidized Child Care Assistance (SCCA)",
+    "ages": "Birth through age 12 in most cases",
+    "summary": "A voucher helps eligible families pay an approved provider for child care.",
+    "eligibility": "For an initial application, the standard income ceiling is 200% of the federal poverty level for children ages 0\u20135 and children with special needs. For other children ages 6\u201312, it is 133%. Families also need a qualifying reason for care, such as work, school or training, developmental needs, or child welfare services.",
+    "delivery": "NC DHHS combines federal and state funds. A county department of social services or another local purchasing agency determines eligibility and authorizes care. The family chooses a participating provider. The provider receives the subsidy payment. The parent fee, when applicable, generally equals 10% of gross monthly income.",
+    "access": "Contact your county child care subsidy office to apply. The office can explain documentation, exemptions, priority rules and the waitlist.",
+    "measure": "58,566 children served in September 2026; 5,153 on reported waitlists. Revised October 2026 expenditure report.",
+    "links": [
+      {
+        "label": "Apply for SCCA",
+        "url": "https://www.ncdhhs.gov/assistance/childrens-services/child-care-subsidy-help-paying-child-care"
+      },
+      {
+        "label": "Income rules",
+        "url": "https://policies.ncdhhs.gov/wp-content/uploads/Chapter-7-RED-CN-04-26-Family-definition-and-determining-income-eligibility.pdf"
+      },
+      {
+        "label": "Parent fees and eligibility",
+        "url": "https://ncchildcare.ncdhhs.gov/Services/Financial-Assistance/Do-I-Qualify"
+      },
+      {
+        "label": "County data",
+        "url": "county-map.html"
+      },
+      {
+        "label": "Current rate tables",
+        "url": "rates.html"
+      }
+    ]
+  },
+  {
+    "id": "tri-share",
+    "group": "Paying for care",
+    "name": "NC Tri-Share",
+    "ages": "Children of eligible employees",
+    "summary": "The state, a participating employer and an eligible employee each pay one-third of the cost of approved child care.",
+    "eligibility": "Employees need a participating employer, household income between 185% and 300% of the federal poverty level and eligibility under Smart Start\u2019s provider and program rules. Ask the program about how SCCA eligibility affects participation.",
+    "delivery": "The North Carolina Partnership for Children administers the statewide program with local partners.",
+    "access": "Employees can check with their employer or use Smart Start\u2019s interest form. Employers can submit a participation inquiry.",
+    "measure": "",
+    "links": [
+      {
+        "label": "Current program and eligibility",
+        "url": "https://www.smartstart.org/featured-initiatives/nc-tri-share/"
+      }
+    ]
+  },
+  {
+    "id": "work-first",
+    "group": "Paying for care",
+    "name": "Work First Family Assistance (TANF)",
+    "ages": "Families with children",
+    "summary": "North Carolina\u2019s Temporary Assistance for Needy Families program offers cash assistance, employment services and time-limited support. Child care may support participation in work activities.",
+    "eligibility": "County social services apply Work First eligibility criteria. SCCA has its own rules and local application.",
+    "delivery": "The Division of Social Services supervises Work First and counties deliver it. Federal TANF funds also support SCCA through state funding decisions.",
+    "access": "Ask county social services about Work First and child care assistance.",
+    "measure": "Work First caseloads measure cash-assistance cases and participants of all covered ages.",
+    "links": [
+      {
+        "label": "Work First",
+        "url": "https://www.ncdhhs.gov/divisions/social-services/work-first-family-assistance"
+      },
+      {
+        "label": "County caseloads",
+        "url": "https://www.ncdhhs.gov/divisions/social-services/reports-and-statistics/work-first-caseload-statistics"
+      },
+      {
+        "label": "NC TANF plan",
+        "url": "https://www.ncdhhs.gov/2026-2028-tanf-state-plan/download?attachment="
+      }
+    ]
+  },
+  {
+    "id": "nc-pre-k",
+    "group": "Preschool and early learning",
+    "name": "NC Pre-K",
+    "ages": "Age 4 by August 31",
+    "summary": "State-funded prekindergarten runs on a school-year schedule in public schools, private child care centers and Head Start settings.",
+    "eligibility": "Children generally qualify when gross family income is at or below 75% of state median income for their family size. Limited placements are available above the threshold for children with specified risk factors. A separate provision covers qualifying military families.",
+    "delivery": "NC DHHS oversees the program. School districts, local Smart Start partnerships or community action agencies manage county or regional contracts with providers. Providers can operate classrooms with children funded through different programs.",
+    "access": "Contact the NC Pre-K contractor listed for your county. Ask about schedules, enrollment and care outside program hours.",
+    "measure": "29,678 children served statewide during the 2025\u201326 school year. The FY 2026\u201327 certified budget lists $200.9 million in gross requirements.",
+    "links": [
+      {
+        "label": "Eligibility and county contacts",
+        "url": "https://ncchildcare.ncdhhs.gov/Home/DCDEE-Sections/North-Carolina-Pre-Kindergarten-NC-Pre-K"
+      },
+      {
+        "label": "2025\u201326 program report",
+        "url": "https://ncchildcare.ncdhhs.gov/Portals/0/documents/pdf/2/2025-2026_NCPreK_Program_Report.pdf?ver=fAMt7skvoceOfcIvpfhC0A%3D%3D"
+      },
+      {
+        "label": "Funding details",
+        "url": "budget.html#dcdee"
+      }
+    ]
+  },
+  {
+    "id": "head-start",
+    "group": "Preschool and early learning",
+    "name": "Head Start",
+    "ages": "Generally ages 3 to kindergarten entry",
+    "summary": "Federally funded preschool that includes early learning, child health, nutrition and family services.",
+    "eligibility": "Federal rules prioritize families with incomes at or below the federal poverty line. Children experiencing homelessness, children in foster care and families receiving qualifying public assistance can also qualify. Local programs apply federal rules on selection and available seats.",
+    "delivery": "The U.S. Office of Head Start usually awards grants directly to local providers. NC DPI\u2019s Head Start State Collaboration Office coordinates with state and local early childhood programs. Head Start sites can also offer NC Pre-K slots.",
+    "access": "Find and contact a local program through the federal locator. Ask about schedules, applications and availability.",
+    "measure": "The federal FY 2026 enacted funding table lists $282.1 million for North Carolina across Head Start and Early Head Start, with tribal and migrant lines shown separately on the national table.",
+    "links": [
+      {
+        "label": "Apply and find a program",
+        "url": "https://headstart.gov/how-apply"
+      },
+      {
+        "label": "NC Head Start State Collaboration Office",
+        "url": "https://www.dpi.nc.gov/districts-schools/classroom-resources/office-early-learning/preschool/head-start"
+      },
+      {
+        "label": "County figures",
+        "url": "county-map.html?metric=headStart"
+      },
+      {
+        "label": "Federal budget",
+        "url": "budget.html#federal"
+      }
+    ]
+  },
+  {
+    "id": "early-head-start",
+    "group": "Preschool and early learning",
+    "name": "Early Head Start",
+    "ages": "Pregnancy through age 2",
+    "summary": "Early learning and family support for eligible pregnant people, infants and toddlers. Local programs may offer center-based or home-based services.",
+    "eligibility": "Head Start federal income and categorical eligibility rules apply. Local programs set selection priorities within those rules and determine availability.",
+    "delivery": "Federal grants support local delivery. Early Head Start\u2013Child Care Partnerships support grantees that work with child care centers and family child care homes. NC DPI\u2019s collaboration office connects Head Start programs with state services.",
+    "access": "Use the federal locator and ask the local provider about Early Head Start and its service options.",
+    "measure": "The federal budget reports Head Start and Early Head Start together. The county map shows separately identified funded slots at reported locations.",
+    "links": [
+      {
+        "label": "Apply and find a program",
+        "url": "https://headstart.gov/how-apply"
+      },
+      {
+        "label": "NC collaboration office",
+        "url": "https://www.dpi.nc.gov/districts-schools/classroom-resources/office-early-learning/preschool/head-start"
+      },
+      {
+        "label": "County figures",
+        "url": "county-map.html?metric=earlyHeadStart"
+      }
+    ]
+  },
+  {
+    "id": "title-i",
+    "group": "Preschool and early learning",
+    "name": "Title I preschool",
+    "ages": "Before kindergarten, usually age 4 in NC",
+    "summary": "A school district or school can use federal Title I, Part A funds for preschool and transitions into kindergarten.",
+    "eligibility": "Local programs set selection criteria under Title I rules. NC DPI excludes children already age-eligible for kindergarten. A schoolwide program and a targeted-assistance program apply different federal selection rules.",
+    "delivery": "The U.S. Department of Education funds Title I through NC DPI. Districts decide whether to direct part of their allocation to preschool and where to provide it. Title I can support classrooms alongside NC Pre-K or Head Start.",
+    "access": "Ask your public school district\u2019s early learning or federal programs office about preschool options and enrollment.",
+    "measure": "The state\u2019s funding inventory reports $45.7 million in Title I preschool funding for FY 2024\u201325.",
+    "links": [
+      {
+        "label": "NC DPI preschool guidance",
+        "url": "https://www.dpi.nc.gov/districts-schools/classroom-resources/office-early-learning/preschool"
+      },
+      {
+        "label": "Funding inventory",
+        "url": "budget.html#other-funding"
+      }
+    ]
+  },
+  {
+    "id": "smart-start",
+    "group": "Development and family support",
+    "name": "Smart Start",
+    "ages": "Birth through age 5 and families",
+    "summary": "A statewide network that funds and coordinates local early care, family support, early literacy and child health services.",
+    "eligibility": "Eligibility depends on the local service. A child care subsidy paid with Smart Start funds follows the applicable local and state program rules.",
+    "delivery": "State appropriations support the North Carolina Partnership for Children and 75 local partnerships covering all 100 counties. Local partnerships fund activities and can contract with other organizations to deliver them.",
+    "access": "Find your local Smart Start partnership and ask which services are available.",
+    "measure": "FY 2026\u201327 certified Smart Start budget lines total $179.2 million gross, including $71.1 million for subsidy.",
+    "links": [
+      {
+        "label": "Local partnership directory",
+        "url": "https://www.smartstart.org/in-your-community/"
+      },
+      {
+        "label": "Smart Start reports",
+        "url": "https://www.smartstart.org/about-smart-start/annual-reports/"
+      },
+      {
+        "label": "Budget lines",
+        "url": "budget.html#dcdee"
+      }
+    ]
+  },
+  {
+    "id": "infant-toddler",
+    "group": "Development and family support",
+    "name": "NC Infant-Toddler Program (IDEA Part C)",
+    "ages": "Birth to the third birthday",
+    "summary": "Early intervention for infants and toddlers with qualifying developmental delays or established conditions.",
+    "eligibility": "Local agencies evaluate eligibility under Part C. Families and providers can refer a child. Evaluation, service coordination and certain other core activities are provided without a fee. Payment for some services follows state policy, which can involve insurance or a sliding scale.",
+    "delivery": "NC DHHS oversees 16 Children\u2019s Developmental Services Agencies. Local teams arrange services and an Individualized Family Service Plan. Services can take place at home, in child care or in other community settings.",
+    "access": "Contact the Children\u2019s Developmental Services Agency serving your county to make a referral.",
+    "measure": "FY 2026\u201327 Early Intervention gross requirements are $76.4 million in the Division of Child and Family Well-Being.",
+    "links": [
+      {
+        "label": "Program, eligibility and referral",
+        "url": "https://www.ncdhhs.gov/divisions/child-and-family-well-being/north-carolina-infant-toddler-program-nc-itp"
+      },
+      {
+        "label": "Medicaid coverage",
+        "url": "https://medicaid.ncdhhs.gov/providers/programs-and-services/family-planning-and-maternity/early-intervention"
+      },
+      {
+        "label": "Budget details",
+        "url": "budget.html#other-funding"
+      }
+    ]
+  },
+  {
+    "id": "idea-preschool",
+    "group": "Development and family support",
+    "name": "Preschool Exceptional Children (IDEA Part B, Section 619)",
+    "ages": "Ages 3\u20135 before kindergarten",
+    "summary": "Public school systems provide special education and related services to eligible preschool children at no cost to families.",
+    "eligibility": "A team evaluates whether a child qualifies under IDEA and needs special education or related services. The district\u2019s Child Find process accepts referrals, including from families.",
+    "delivery": "NC DPI oversees local implementation. The public school unit develops an Individualized Education Program with the family. Children can receive services in a range of settings, including community preschool and Head Start.",
+    "access": "Request an evaluation through your public school district\u2019s Exceptional Children office.",
+    "measure": "County figures use the December 2024 public school unit report. NC DPI also publishes a December 2025 statewide profile.",
+    "links": [
+      {
+        "label": "NC DPI Early Childhood Exceptional Children",
+        "url": "https://www.dpi.nc.gov/districts-schools/classroom-resources/exceptional-children/programs-services"
+      },
+      {
+        "label": "Child counts and state reports",
+        "url": "https://www.dpi.nc.gov/districts-schools/classroom-resources/exceptional-children/data-state-performance-plans"
+      },
+      {
+        "label": "County figures",
+        "url": "county-map.html?metric=idea"
+      }
+    ]
+  },
+  {
+    "id": "home-visiting",
+    "group": "Development and family support",
+    "name": "Home visiting",
+    "ages": "Prenatal through early childhood, by model",
+    "summary": "Local home visiting programs provide parenting support, developmental guidance and referrals.",
+    "eligibility": "Eligibility depends on the model and service area. Some programs start during pregnancy or after birth. Others serve families with toddlers and preschoolers.",
+    "delivery": "NC DHHS oversees federally funded Maternal, Infant, and Early Childhood Home Visiting services, including Healthy Families America and Nurse-Family Partnership sites. Smart Start and local organizations also fund or deliver home visiting programs.",
+    "access": "Use the state\u2019s county map to see available models and contact the local provider.",
+    "measure": "",
+    "links": [
+      {
+        "label": "NC DHHS program descriptions",
+        "url": "https://www.ncdhhs.gov/divisions/child-and-family-well-being/whole-child-health-section/child-and-family-wellness/home-visiting-programs"
+      },
+      {
+        "label": "2026 service map",
+        "url": "https://www.ncdhhs.gov/home-visiting-map/open"
+      },
+      {
+        "label": "Smart Start family support",
+        "url": "https://www.smartstart.org/family-support/"
+      }
+    ]
+  },
+  {
+    "id": "imagination",
+    "group": "Development and family support",
+    "name": "Dolly Parton\u2019s Imagination Library",
+    "ages": "Birth to the fifth birthday",
+    "summary": "Enrolled children receive a book by mail each month through participating local affiliates.",
+    "eligibility": "Age and residential address determine eligibility. Check enrollment by ZIP code.",
+    "delivery": "North Carolina funds statewide access through the Smart Start network and its partners.",
+    "access": "Use Smart Start\u2019s Imagination Library enrollment information.",
+    "measure": "The legislature provided for $13 million in FY 2026\u201327, including $6 million added in the 2026 budget.",
+    "links": [
+      {
+        "label": "Smart Start Imagination Library",
+        "url": "https://www.smartstart.org/dolly-partons-imagination-library-2/"
+      },
+      {
+        "label": "2026 funding",
+        "url": "https://www.smartstart.org/2026-state-budget/"
+      }
+    ]
+  },
+  {
+    "id": "cacfp",
+    "group": "Nutrition and health",
+    "name": "Child and Adult Care Food Program (CACFP)",
+    "ages": "Children in participating facilities",
+    "summary": "Participating providers claim reimbursement for eligible meals and snacks under federal nutrition rules.",
+    "eligibility": "Eligible providers include approved child care centers and Head Start sites. Eligible family child care homes work with a sponsoring organization. Federal rules apply by facility type and participant.",
+    "delivery": "The U.S. Department of Agriculture funds the program. NC DHHS approves and monitors participating institutions and processes reimbursements.",
+    "access": "Families can ask a provider if it participates. Providers can contact NC CACFP about approval and reimbursement.",
+    "measure": "The FY 2026\u201327 state budget lists $127.4 million in gross Child/Adult Nutrition requirements, covering the full program line.",
+    "links": [
+      {
+        "label": "NC CACFP",
+        "url": "https://www.ncdhhs.gov/divisions/child-and-family-well-being/community-nutrition-services-section/child-and-adult-care-food-program-cacfp"
+      },
+      {
+        "label": "Budget details",
+        "url": "budget.html#other-funding"
+      }
+    ]
+  },
+  {
+    "id": "wic",
+    "group": "Nutrition and health",
+    "name": "Women, Infants and Children (WIC)",
+    "ages": "Pregnancy, postpartum, infancy and children under 5",
+    "summary": "WIC provides supplemental foods, nutrition education, breastfeeding support and referrals.",
+    "eligibility": "Participants must fit an eligible category and meet income and nutrition criteria. Participation in some other benefits can establish income eligibility.",
+    "delivery": "The U.S. Department of Agriculture funds WIC, and North Carolina administers it through local agencies.",
+    "access": "Contact a local WIC clinic or use the state WIC referral form.",
+    "measure": "FY 2026\u201327 gross requirements are $296.1 million for the full WIC program, including benefits for pregnant and postpartum participants.",
+    "links": [
+      {
+        "label": "NC WIC",
+        "url": "https://www.ncdhhs.gov/divisions/child-and-family-well-being/community-nutrition-services-section/special-supplemental-nutrition-program-women-infants-and-children-wic"
+      },
+      {
+        "label": "Budget details",
+        "url": "budget.html#other-funding"
+      }
+    ]
+  },
+  {
+    "id": "consultation",
+    "group": "Nutrition and health",
+    "name": "Child care health and behavioral consultation",
+    "ages": "Early care and education settings",
+    "summary": "Health consultants advise on topics such as feeding, illness prevention and safe sleep. Infant and early childhood mental health consultation supports providers and caregivers working with young children.",
+    "eligibility": "Access varies by provider, program and service area.",
+    "delivery": "NC DHHS, local partners and the NC Child Care Health and Safety Resource Center coordinate training and consultation. Smart Start can support local health and developmental services.",
+    "access": "Contact the state program or your Smart Start partnership to locate services.",
+    "measure": "",
+    "links": [
+      {
+        "label": "NC child care health consultation",
+        "url": "https://www.ncdhhs.gov/divisions/child-and-family-well-being/whole-child-health-section/child-and-family-wellness/child-care-health-consultation"
+      },
+      {
+        "label": "Child and Family Wellness",
+        "url": "https://www.ncdhhs.gov/divisions/child-and-family-well-being/whole-child-health-section/child-and-family-wellness"
+      }
+    ]
+  },
+  {
+    "id": "licensing",
+    "group": "Licensing and provider support",
+    "name": "Licensing, inspections and background checks",
+    "ages": "Child care centers and family child care homes",
+    "summary": "North Carolina sets licensing, safety, staffing and operating standards for regulated child care.",
+    "eligibility": "Licensing depends on the type, duration, number of children and statutory exemptions. The rules specify staff-to-child ratios, qualifications, supervision and facility requirements.",
+    "delivery": "The Child Care Commission adopts rules. NC DHHS licenses and monitors regulated facilities, administers required criminal background checks and investigates complaints. Local agencies handle applicable building, fire and sanitation approvals.",
+    "access": "Search a licensed program, its visits and enforcement records, or contact a DCDEE licensing consultant about opening a program.",
+    "measure": "FY 2026\u201327 gross DCDEE requirements include $22.3 million for child care regulation and $2.9 million for criminal records checks.",
+    "links": [
+      {
+        "label": "Licensing information",
+        "url": "https://www.ncdhhs.gov/providers/licensure/facility-licensure/child-development-and-early-education"
+      },
+      {
+        "label": "NC child care statute",
+        "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_110/Article_7.html"
+      },
+      {
+        "label": "Facility search",
+        "url": "https://ncchildcare.ncdhhs.gov/ChildCareSearch"
+      },
+      {
+        "label": "Current rules and rule changes",
+        "url": "https://ncchildcare.ncdhhs.gov/Read/child-care-rules-law-and-public-information"
+      }
+    ]
+  },
+  {
+    "id": "qris",
+    "group": "Licensing and provider support",
+    "name": "Star-rated licensing (QRIS)",
+    "ages": "Licensed child care programs",
+    "summary": "The Quality Rating and Improvement System is North Carolina\u2019s one- to five-star licensing framework. One star reflects meeting minimum licensing requirements.",
+    "eligibility": "For a two- through five-star license under rules effective July 1, 2025, providers can qualify through program assessment, classroom and instructional quality, or the Accreditation/Head Start pathway.",
+    "delivery": "NC DHHS licensing consultants work with providers on their transition. Providers\u2019 licensed stars are used in October 2026 SCCA rate schedules.",
+    "access": "Look up a program\u2019s license and monitoring records. Operators can consult the state\u2019s Pathways to the Stars guidance.",
+    "measure": "",
+    "links": [
+      {
+        "label": "Current QRIS rules and guidance",
+        "url": "https://ncchildcare.ncdhhs.gov/Provider/Licensing/Star-Rated-License/QRIS-Modernization"
+      },
+      {
+        "label": "Facility search",
+        "url": "https://ncchildcare.ncdhhs.gov/ChildCareSearch"
+      },
+      {
+        "label": "Current subsidy rates",
+        "url": "rates.html"
+      }
+    ]
+  },
+  {
+    "id": "ccrr",
+    "group": "Licensing and provider support",
+    "name": "Child Care Resource and Referral (CCR&R)",
+    "ages": "Families and providers",
+    "summary": "Regional agencies help families locate care and offer providers technical assistance and training.",
+    "eligibility": "Family referral and provider services have separate access rules. Providers can ask their regional agency about start-up and training support.",
+    "delivery": "NC DHHS funds a resource and referral system. Local and regional agencies provide referrals and training.",
+    "access": "Start with the referral network or use the state\u2019s public facility search.",
+    "measure": "",
+    "links": [
+      {
+        "label": "Early Years child care referrals",
+        "url": "https://www.earlyyearsnc.org/for-families/find-child-care"
+      },
+      {
+        "label": "NC facility search",
+        "url": "https://ncchildcare.ncdhhs.gov/ChildCareSearch"
+      },
+      {
+        "label": "NC DHHS funding opportunity",
+        "url": "https://ncchildcare.ncdhhs.gov/Whats-New/dcdee-is-pleased-to-announce-the-release-of-the-request-for-applications-for-child-care-resource-and-referral-services-program"
+      }
+    ]
+  },
+  {
+    "id": "workforce",
+    "group": "Licensing and provider support",
+    "name": "Educator credentials, scholarships and pay supplements",
+    "ages": "Early childhood educators",
+    "summary": "State-supported programs include T.E.A.C.H. Early Childhood scholarships, WAGE$ salary supplements and STEP$ for eligible infant-toddler educators.",
+    "eligibility": "Each program has its own employment, pay, and educational requirements. WAGE$ is available in participating counties. STEP$ targets qualifying full-time educators working with children birth through age 2.",
+    "delivery": "Early Years administers scholarships and supplements with state and local partners. The DCDEE Workforce Education Unit evaluates qualifications under child care rules. Community colleges and universities offer early childhood courses and credentials.",
+    "access": "Check Early Years\u2019 program eligibility and consult DCDEE WORKS for qualification requirements.",
+    "measure": "",
+    "links": [
+      {
+        "label": "Scholarships and supplements",
+        "url": "https://www.earlyyearsnc.org/for-early-educators/education-scholarships-and-salary-supplements"
+      },
+      {
+        "label": "DCDEE Workforce Education Unit",
+        "url": "https://ncchildcare.ncdhhs.gov/Whats-New/workforce-education-unit"
+      }
+    ]
+  },
+  {
+    "id": "provider-grants",
+    "group": "Licensing and provider support",
+    "name": "Provider grants and workforce pilots",
+    "ages": "Providers and training partners",
+    "summary": "North Carolina administers time-limited funding for provider expansion, workforce training and start-up assistance.",
+    "eligibility": "Requirements and application windows vary by grant. The FY 2026\u201327 family child care home pilot works through designated councils of governments in three regions.",
+    "delivery": "The General Assembly directed federal child care block grant funds to provider initiatives. Child Care Academies work with community colleges and UNC System institutions. The family child care home pilot supports recruitment, training and mentoring.",
+    "access": "Check NC DHHS\u2019s grant page for application periods, awards and grant requirements.",
+    "measure": "The FY 2026\u201327 budget directs $3.25 million in federal funds to the family child care home pilot.",
+    "links": [
+      {
+        "label": "State grant opportunities",
+        "url": "https://www.ncdhhs.gov/about/grant-opportunities/child-development-and-early-education-grant-opportunities"
+      },
+      {
+        "label": "2026 law \u00a7 9M.2",
+        "url": "https://house.ncleg.gov/EnactedLegislation/SessionLaws/HTML/2025-2026/SL2026-41.html"
+      }
+    ]
+  },
+  {
+    "id": "preschool-development",
+    "group": "Licensing and provider support",
+    "name": "Preschool Development Grant Birth through Five",
+    "ages": "Early childhood system",
+    "summary": "A federal grant supports state planning, coordination and activities in the birth-to-five system.",
+    "eligibility": "Activities and eligibility vary by grant and award year.",
+    "delivery": "NC DHHS implements grant activities with state and local partners, including needs assessments, family engagement and workforce projects.",
+    "access": "See the grant\u2019s state page and posted project materials.",
+    "measure": "",
+    "links": [
+      {
+        "label": "NC Preschool Development Grant",
+        "url": "https://ncchildcare.ncdhhs.gov/Services/Preschool-Development-Grant-Birth-through-Five"
+      },
+      {
+        "label": "State grants",
+        "url": "https://www.ncdhhs.gov/about/grant-opportunities/child-development-and-early-education-grant-opportunities"
+      }
+    ]
+  },
+  {
+    "id": "state-fsa",
+    "group": "Paying for care",
+    "name": "Dependent care benefits for state employees",
+    "ages": "Eligible state employees with dependents",
+    "summary": "NCFlex allows eligible employees to set aside pretax earnings for qualifying dependent care expenses.",
+    "eligibility": "NCFlex and federal tax rules govern eligible dependents, employment-related care, expenses and contribution limits.",
+    "delivery": "The Office of State Human Resources offers this benefit through participating employers. Employees fund their accounts through payroll deductions.",
+    "access": "Check your employer\u2019s NCFlex eligibility and enrollment materials.",
+    "measure": "",
+    "links": [
+      {
+        "label": "NCFlex Dependent Day Care FSA",
+        "url": "https://oshr.nc.gov/state-employee-resources/benefits/ncflex/fsa/dependent-day-care-fsa"
+      }
+    ]
+  },
+  {
+    "id": "nc-child-deduction",
+    "group": "Paying for care",
+    "name": "North Carolina child deduction",
+    "ages": "Tax filers with qualifying children",
+    "summary": "North Carolina allows an income-based deduction for qualifying children. Families can use the resulting tax savings for any purpose.",
+    "eligibility": "Eligibility and the deduction amount depend on filing status, adjusted gross income and whether the child qualifies under federal child tax credit rules.",
+    "delivery": "The North Carolina Department of Revenue administers the deduction through the individual income tax return.",
+    "access": "Use NCDOR\u2019s instructions for the applicable tax year.",
+    "measure": "",
+    "links": [
+      {
+        "label": "North Carolina Department of Revenue",
+        "url": "https://www.ncdor.gov/taxes-forms/individual-income-tax/filing-topics/north-carolina-child-deduction"
+      }
+    ]
+  },
+  {
+    "id": "developmental-day",
+    "group": "Development and family support",
+    "name": "Developmental day centers",
+    "ages": "Eligible preschoolers and older students with disabilities",
+    "summary": "Approved developmental day centers can deliver special education and related services under an Individualized Education Program.",
+    "eligibility": "The child\u2019s Individualized Education Program team determines placement. A center must meet applicable DCDEE licensing requirements and be approved to serve children through this program.",
+    "delivery": "NC DPI provides child-specific state funding through public school units under PRC 063. DCDEE regulates the developmental day centers.",
+    "access": "Ask the public school unit\u2019s Exceptional Children office about evaluation, services and placement.",
+    "measure": "",
+    "links": [
+      {
+        "label": "NC DPI developmental day funding policy",
+        "url": "https://www.dpi.nc.gov/documents/fbs/allotments/2025-apmpdf/download?attachment="
+      },
+      {
+        "label": "Child care rules and law",
+        "url": "https://ncchildcare.ncdhhs.gov/Read/child-care-rules-law-and-public-information"
+      }
+    ]
+  },
+  {
+    "id": "early-learning-standards",
+    "group": "Preschool and early learning",
+    "name": "North Carolina early learning standards",
+    "ages": "Birth through age 5",
+    "summary": "North Carolina Foundations for Early Learning and Development describes what children typically learn and do at different stages before kindergarten.",
+    "eligibility": "Families, educators and providers can use the publicly available materials.",
+    "delivery": "NC DHHS publishes goals for approaches to play and learning, emotional and social development, health and physical development, language development and communication, and cognitive development. State program guidance and licensing rules reference the standards.",
+    "access": "Read the Foundations guide or use NC DPI\u2019s materials for early learning classrooms.",
+    "measure": "",
+    "links": [
+      {
+        "label": "North Carolina Foundations",
+        "url": "https://ncchildcare.ncdhhs.gov/Foundations-for-Early-Learning-and-Development"
+      },
+      {
+        "label": "NC DPI preschool program guidance",
+        "url": "https://www.dpi.nc.gov/districts-schools/classroom-resources/office-early-learning/preschool"
+      }
+    ]
+  }
+]

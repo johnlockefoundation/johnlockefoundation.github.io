@@ -1,0 +1,827 @@
+{
+  "period": "May 2026 services · June 2026 payments (FY 2025–26 year-end report)",
+  "source": "https://ncchildcare.ncdhhs.gov/Portals/0/documents/pdf/F/Final_Expenditure_Report_May_Services_June_Payment_2026.pdf?ver=X2tySvqzC_3WCliKPbGqXQ%3D%3D",
+  "rows": [
+    {
+      "county": "Alamance",
+      "allocation": 13407502.0,
+      "spent": 10841277.76,
+      "balance": 2566223.76,
+      "served": 1243,
+      "waitlist": 19
+    },
+    {
+      "county": "Alexander",
+      "allocation": 1314655.0,
+      "spent": 918169.0,
+      "balance": 396486.48,
+      "served": 173,
+      "waitlist": null
+    },
+    {
+      "county": "Alleghany",
+      "allocation": 321543.0,
+      "spent": 258747.0,
+      "balance": 62795.7,
+      "served": 45,
+      "waitlist": 2
+    },
+    {
+      "county": "Anson",
+      "allocation": 2439322.0,
+      "spent": 2152007.0,
+      "balance": 287315.34,
+      "served": 306,
+      "waitlist": 49
+    },
+    {
+      "county": "Ashe",
+      "allocation": 1077029.0,
+      "spent": 786714.0,
+      "balance": 290314.78,
+      "served": 119,
+      "waitlist": null
+    },
+    {
+      "county": "Avery",
+      "allocation": 643495.0,
+      "spent": 509733.0,
+      "balance": 133761.97,
+      "served": 77,
+      "waitlist": null
+    },
+    {
+      "county": "Beaufort",
+      "allocation": 4484393.0,
+      "spent": 3704908.0,
+      "balance": 779484.96,
+      "served": 550,
+      "waitlist": 27
+    },
+    {
+      "county": "Bertie",
+      "allocation": 966647.0,
+      "spent": 700391.0,
+      "balance": 266256.42,
+      "served": 137,
+      "waitlist": 1
+    },
+    {
+      "county": "Bladen",
+      "allocation": 2526039.0,
+      "spent": 1695714.0,
+      "balance": 830325.03,
+      "served": 204,
+      "waitlist": 44
+    },
+    {
+      "county": "Brunswick",
+      "allocation": 5409945.0,
+      "spent": 4647295.0,
+      "balance": 762650.04,
+      "served": 606,
+      "waitlist": 12
+    },
+    {
+      "county": "Buncombe",
+      "allocation": 12702194.0,
+      "spent": 10323790.2,
+      "balance": 2378403.33,
+      "served": 1016,
+      "waitlist": null
+    },
+    {
+      "county": "Burke",
+      "allocation": 3178806.0,
+      "spent": 2709358.6,
+      "balance": 469446.95,
+      "served": 419,
+      "waitlist": 6
+    },
+    {
+      "county": "Cabarrus",
+      "allocation": 11821586.0,
+      "spent": 9568528.7,
+      "balance": 2253057.47,
+      "served": 958,
+      "waitlist": 1
+    },
+    {
+      "county": "Caldwell",
+      "allocation": 3144049.0,
+      "spent": 2682834.0,
+      "balance": 461214.91,
+      "served": 510,
+      "waitlist": null
+    },
+    {
+      "county": "Camden",
+      "allocation": 112616.0,
+      "spent": 37165.0,
+      "balance": 75451.12,
+      "served": 3,
+      "waitlist": 13
+    },
+    {
+      "county": "Carteret",
+      "allocation": 1825688.0,
+      "spent": 1397459.0,
+      "balance": 428228.63,
+      "served": 185,
+      "waitlist": null
+    },
+    {
+      "county": "Caswell",
+      "allocation": 1052846.0,
+      "spent": 666043.8,
+      "balance": 386801.96,
+      "served": 96,
+      "waitlist": 20
+    },
+    {
+      "county": "Catawba",
+      "allocation": 7367577.0,
+      "spent": 5698214.6,
+      "balance": 1669362.18,
+      "served": 833,
+      "waitlist": null
+    },
+    {
+      "county": "Chatham",
+      "allocation": 3245455.0,
+      "spent": 2647699.0,
+      "balance": 597755.69,
+      "served": 217,
+      "waitlist": null
+    },
+    {
+      "county": "Cherokee",
+      "allocation": 1255725.0,
+      "spent": 977525.0,
+      "balance": 278200.34,
+      "served": 114,
+      "waitlist": null
+    },
+    {
+      "county": "Chowan",
+      "allocation": 595978.0,
+      "spent": 369981.0,
+      "balance": 225997.08,
+      "served": 72,
+      "waitlist": 9
+    },
+    {
+      "county": "Clay",
+      "allocation": 585151.0,
+      "spent": 488062.0,
+      "balance": 97089.07,
+      "served": 69,
+      "waitlist": 1
+    },
+    {
+      "county": "Cleveland",
+      "allocation": 6564571.0,
+      "spent": 5052943.0,
+      "balance": 1511628.23,
+      "served": 743,
+      "waitlist": 26
+    },
+    {
+      "county": "Columbus",
+      "allocation": 3708884.0,
+      "spent": 2756272.4,
+      "balance": 952611.99,
+      "served": 398,
+      "waitlist": 1
+    },
+    {
+      "county": "Craven",
+      "allocation": 4560790.0,
+      "spent": 3916291.0,
+      "balance": 644499.13,
+      "served": 496,
+      "waitlist": null
+    },
+    {
+      "county": "Cumberland",
+      "allocation": 27410641.0,
+      "spent": 20731243.8,
+      "balance": 6679397.47,
+      "served": 2905,
+      "waitlist": 174
+    },
+    {
+      "county": "Currituck",
+      "allocation": 445896.0,
+      "spent": 301023.0,
+      "balance": 144873.3,
+      "served": 37,
+      "waitlist": null
+    },
+    {
+      "county": "Dare",
+      "allocation": 847567.0,
+      "spent": 587162.0,
+      "balance": 260405.35,
+      "served": 77,
+      "waitlist": null
+    },
+    {
+      "county": "Davidson",
+      "allocation": 6154684.0,
+      "spent": 5313932.6,
+      "balance": 840750.98,
+      "served": 632,
+      "waitlist": 196
+    },
+    {
+      "county": "Davie",
+      "allocation": 1675743.0,
+      "spent": 1268747.6,
+      "balance": 406995.39,
+      "served": 120,
+      "waitlist": 1
+    },
+    {
+      "county": "Duplin",
+      "allocation": 3643817.0,
+      "spent": 2937085.0,
+      "balance": 706731.91,
+      "served": 531,
+      "waitlist": null
+    },
+    {
+      "county": "Durham",
+      "allocation": 26146810.0,
+      "spent": 21481185.6,
+      "balance": 4665624.27,
+      "served": 2158,
+      "waitlist": null
+    },
+    {
+      "county": "Edgecombe",
+      "allocation": 4867225.0,
+      "spent": 4131801.0,
+      "balance": 735424.29,
+      "served": 695,
+      "waitlist": null
+    },
+    {
+      "county": "Forsyth",
+      "allocation": 19877812.0,
+      "spent": 14133885.0,
+      "balance": 5743926.74,
+      "served": 1976,
+      "waitlist": null
+    },
+    {
+      "county": "Franklin",
+      "allocation": 4929338.0,
+      "spent": 4238672.0,
+      "balance": 690665.76,
+      "served": 437,
+      "waitlist": 19
+    },
+    {
+      "county": "Gaston",
+      "allocation": 12542637.0,
+      "spent": 9767329.6,
+      "balance": 2775307.36,
+      "served": 1378,
+      "waitlist": null
+    },
+    {
+      "county": "Gates",
+      "allocation": 83993.0,
+      "spent": 74479.0,
+      "balance": 9513.66,
+      "served": 21,
+      "waitlist": 4
+    },
+    {
+      "county": "Graham",
+      "allocation": 463033.0,
+      "spent": 369727.0,
+      "balance": 93305.97,
+      "served": 50,
+      "waitlist": 8
+    },
+    {
+      "county": "Granville",
+      "allocation": 3180541.0,
+      "spent": 2340437.0,
+      "balance": 840104.39,
+      "served": 351,
+      "waitlist": null
+    },
+    {
+      "county": "Greene",
+      "allocation": 1028327.0,
+      "spent": 999034.0,
+      "balance": 29293.17,
+      "served": 182,
+      "waitlist": 3
+    },
+    {
+      "county": "Guilford",
+      "allocation": 35945403.0,
+      "spent": 32670057.04,
+      "balance": 3275345.52,
+      "served": 3857,
+      "waitlist": 133
+    },
+    {
+      "county": "Halifax",
+      "allocation": 2679716.0,
+      "spent": 2222202.0,
+      "balance": 457513.65,
+      "served": 381,
+      "waitlist": null
+    },
+    {
+      "county": "Harnett",
+      "allocation": 6783416.0,
+      "spent": 5196168.0,
+      "balance": 1587247.95,
+      "served": 729,
+      "waitlist": null
+    },
+    {
+      "county": "Haywood",
+      "allocation": 3098228.0,
+      "spent": 2675990.21,
+      "balance": 422237.49,
+      "served": 395,
+      "waitlist": null
+    },
+    {
+      "county": "Henderson",
+      "allocation": 3288838.0,
+      "spent": 2544679.27,
+      "balance": 744158.45,
+      "served": 387,
+      "waitlist": null
+    },
+    {
+      "county": "Hertford",
+      "allocation": 1456019.0,
+      "spent": 1043825.6,
+      "balance": 412193.17,
+      "served": 213,
+      "waitlist": null
+    },
+    {
+      "county": "Hoke",
+      "allocation": 2484382.0,
+      "spent": 2042019.4,
+      "balance": 442362.81,
+      "served": 297,
+      "waitlist": null
+    },
+    {
+      "county": "Hyde",
+      "allocation": 28808.0,
+      "spent": 14641.0,
+      "balance": 14167.12,
+      "served": 0,
+      "waitlist": null
+    },
+    {
+      "county": "Iredell",
+      "allocation": 9406880.0,
+      "spent": 6985366.2,
+      "balance": 2421514.21,
+      "served": 683,
+      "waitlist": 221
+    },
+    {
+      "county": "Jackson",
+      "allocation": 1365109.0,
+      "spent": 944692.0,
+      "balance": 420416.89,
+      "served": 127,
+      "waitlist": null
+    },
+    {
+      "county": "Johnston",
+      "allocation": 12955353.0,
+      "spent": 10390719.0,
+      "balance": 2564634.36,
+      "served": 1259,
+      "waitlist": 90
+    },
+    {
+      "county": "Jones",
+      "allocation": 526448.0,
+      "spent": 403052.0,
+      "balance": 123396.35,
+      "served": 68,
+      "waitlist": null
+    },
+    {
+      "county": "Lee",
+      "allocation": 3593214.0,
+      "spent": 2926811.0,
+      "balance": 666402.57,
+      "served": 412,
+      "waitlist": null
+    },
+    {
+      "county": "Lenoir",
+      "allocation": 3549222.0,
+      "spent": 2935168.0,
+      "balance": 614054.09,
+      "served": 493,
+      "waitlist": null
+    },
+    {
+      "county": "Lincoln",
+      "allocation": 4165011.0,
+      "spent": 3258423.0,
+      "balance": 906587.53,
+      "served": 288,
+      "waitlist": 70
+    },
+    {
+      "county": "Macon",
+      "allocation": 2185315.0,
+      "spent": 1350568.6,
+      "balance": 834746.25,
+      "served": 157,
+      "waitlist": 3
+    },
+    {
+      "county": "Madison",
+      "allocation": 492112.0,
+      "spent": 383879.0,
+      "balance": 108233.09,
+      "served": 62,
+      "waitlist": null
+    },
+    {
+      "county": "Martin",
+      "allocation": 1398994.0,
+      "spent": 1190390.0,
+      "balance": 208604.23,
+      "served": 185,
+      "waitlist": 23
+    },
+    {
+      "county": "McDowell",
+      "allocation": 1965961.0,
+      "spent": 1475669.6,
+      "balance": 490291.37,
+      "served": 165,
+      "waitlist": null
+    },
+    {
+      "county": "Mecklenburg",
+      "allocation": 72635351.0,
+      "spent": 55620586.0,
+      "balance": 17014765.45,
+      "served": 5345,
+      "waitlist": 2095
+    },
+    {
+      "county": "Mitchell",
+      "allocation": 388425.0,
+      "spent": 306593.4,
+      "balance": 81831.93,
+      "served": 43,
+      "waitlist": null
+    },
+    {
+      "county": "Montgomery",
+      "allocation": 970366.0,
+      "spent": 768456.0,
+      "balance": 201909.83,
+      "served": 129,
+      "waitlist": 32
+    },
+    {
+      "county": "Moore",
+      "allocation": 3006462.0,
+      "spent": 2354073.0,
+      "balance": 652388.75,
+      "served": 316,
+      "waitlist": null
+    },
+    {
+      "county": "Nash",
+      "allocation": 4971655.0,
+      "spent": 4257649.4,
+      "balance": 714005.42,
+      "served": 621,
+      "waitlist": null
+    },
+    {
+      "county": "New Hanover",
+      "allocation": 9394215.0,
+      "spent": 6119570.6,
+      "balance": 3274644.16,
+      "served": 731,
+      "waitlist": null
+    },
+    {
+      "county": "Northampton",
+      "allocation": 1078056.0,
+      "spent": 926300.0,
+      "balance": 151755.62,
+      "served": 139,
+      "waitlist": null
+    },
+    {
+      "county": "Onslow",
+      "allocation": 7858345.0,
+      "spent": 4674491.0,
+      "balance": 3183854.02,
+      "served": 532,
+      "waitlist": null
+    },
+    {
+      "county": "Orange",
+      "allocation": 7441233.0,
+      "spent": 6874560.0,
+      "balance": 566672.75,
+      "served": 591,
+      "waitlist": null
+    },
+    {
+      "county": "Pamlico",
+      "allocation": 456968.0,
+      "spent": 280672.0,
+      "balance": 176295.9,
+      "served": 44,
+      "waitlist": null
+    },
+    {
+      "county": "Pasquotank",
+      "allocation": 2340098.0,
+      "spent": 1641668.0,
+      "balance": 698429.58,
+      "served": 264,
+      "waitlist": 39
+    },
+    {
+      "county": "Pender",
+      "allocation": 3266321.0,
+      "spent": 2287674.0,
+      "balance": 978646.69,
+      "served": 283,
+      "waitlist": 21
+    },
+    {
+      "county": "Perquimans",
+      "allocation": 370112.0,
+      "spent": 229467.0,
+      "balance": 140644.87,
+      "served": 39,
+      "waitlist": 26
+    },
+    {
+      "county": "Person",
+      "allocation": 2889306.0,
+      "spent": 2117933.0,
+      "balance": 771372.76,
+      "served": 227,
+      "waitlist": 103
+    },
+    {
+      "county": "Pitt",
+      "allocation": 15151019.0,
+      "spent": 11729561.0,
+      "balance": 3421457.59,
+      "served": 1680,
+      "waitlist": 335
+    },
+    {
+      "county": "Polk",
+      "allocation": 347596.0,
+      "spent": 218874.0,
+      "balance": 128721.71,
+      "served": 40,
+      "waitlist": null
+    },
+    {
+      "county": "Randolph",
+      "allocation": 6814484.0,
+      "spent": 5729158.0,
+      "balance": 1085325.57,
+      "served": 759,
+      "waitlist": null
+    },
+    {
+      "county": "Richmond",
+      "allocation": 3223750.0,
+      "spent": 2579843.0,
+      "balance": 643906.66,
+      "served": 417,
+      "waitlist": 119
+    },
+    {
+      "county": "Robeson",
+      "allocation": 13899846.0,
+      "spent": 11476612.0,
+      "balance": 2423234.38,
+      "served": 1618,
+      "waitlist": 72
+    },
+    {
+      "county": "Rockingham",
+      "allocation": 3244828.0,
+      "spent": 2987094.0,
+      "balance": 257734.32,
+      "served": 474,
+      "waitlist": null
+    },
+    {
+      "county": "Rowan",
+      "allocation": 6548619.0,
+      "spent": 5327974.0,
+      "balance": 1220645.07,
+      "served": 733,
+      "waitlist": null
+    },
+    {
+      "county": "Rutherford",
+      "allocation": 4099293.0,
+      "spent": 2753858.38,
+      "balance": 1345434.19,
+      "served": 254,
+      "waitlist": 1
+    },
+    {
+      "county": "Sampson",
+      "allocation": 3768424.0,
+      "spent": 2704582.0,
+      "balance": 1063842.17,
+      "served": 382,
+      "waitlist": 178
+    },
+    {
+      "county": "Scotland",
+      "allocation": 3720351.0,
+      "spent": 2977327.0,
+      "balance": 743023.75,
+      "served": 564,
+      "waitlist": null
+    },
+    {
+      "county": "Stanly",
+      "allocation": 3654865.0,
+      "spent": 2954761.6,
+      "balance": 700103.51,
+      "served": 444,
+      "waitlist": null
+    },
+    {
+      "county": "Stokes",
+      "allocation": 1404574.0,
+      "spent": 1240652.0,
+      "balance": 163921.71,
+      "served": 136,
+      "waitlist": null
+    },
+    {
+      "county": "Surry",
+      "allocation": 3391504.0,
+      "spent": 3003187.0,
+      "balance": 388316.87,
+      "served": 432,
+      "waitlist": null
+    },
+    {
+      "county": "Swain",
+      "allocation": 506384.0,
+      "spent": 390412.0,
+      "balance": 115971.54,
+      "served": 45,
+      "waitlist": null
+    },
+    {
+      "county": "Transylvania",
+      "allocation": 1379630.0,
+      "spent": 1048440.0,
+      "balance": 331189.93,
+      "served": 98,
+      "waitlist": null
+    },
+    {
+      "county": "Tyrrell",
+      "allocation": 74704.0,
+      "spent": 43899.0,
+      "balance": 30805.38,
+      "served": 4,
+      "waitlist": null
+    },
+    {
+      "county": "Union",
+      "allocation": 8054199.0,
+      "spent": 6114225.2,
+      "balance": 1939973.58,
+      "served": 579,
+      "waitlist": 453
+    },
+    {
+      "county": "Vance",
+      "allocation": 5566864.0,
+      "spent": 4048884.0,
+      "balance": 1517979.91,
+      "served": 454,
+      "waitlist": 209
+    },
+    {
+      "county": "Wake",
+      "allocation": 69182624.0,
+      "spent": 58205738.05,
+      "balance": 10976885.84,
+      "served": 5367,
+      "waitlist": null
+    },
+    {
+      "county": "Warren",
+      "allocation": 992391.0,
+      "spent": 992506.0,
+      "balance": -115.12,
+      "served": 135,
+      "waitlist": 29
+    },
+    {
+      "county": "Washington",
+      "allocation": 1081185.0,
+      "spent": 1019936.0,
+      "balance": 61248.78,
+      "served": 163,
+      "waitlist": 36
+    },
+    {
+      "county": "Watauga",
+      "allocation": 580600.0,
+      "spent": 443356.6,
+      "balance": 137243.62,
+      "served": 66,
+      "waitlist": 9
+    },
+    {
+      "county": "Wayne",
+      "allocation": 7056511.0,
+      "spent": 5461542.0,
+      "balance": 1594968.77,
+      "served": 720,
+      "waitlist": 294
+    },
+    {
+      "county": "Wilkes",
+      "allocation": 1850401.0,
+      "spent": 1563918.0,
+      "balance": 286482.84,
+      "served": 200,
+      "waitlist": null
+    },
+    {
+      "county": "Wilson",
+      "allocation": 6036297.0,
+      "spent": 4816851.0,
+      "balance": 1219446.36,
+      "served": 705,
+      "waitlist": 24
+    },
+    {
+      "county": "Yadkin",
+      "allocation": 691156.0,
+      "spent": 576138.0,
+      "balance": 115017.91,
+      "served": 109,
+      "waitlist": null
+    },
+    {
+      "county": "Yancey",
+      "allocation": 284760.0,
+      "spent": 172177.0,
+      "balance": 112583.15,
+      "served": 21,
+      "waitlist": null
+    }
+  ],
+  "allocation": 594652746,
+  "spent": 473878388.41,
+  "balance": 120774357.36,
+  "served": 57200,
+  "waitlist": 5251,
+  "serviceSupportSpent": 25941807.05,
+  "priorYear": {
+    "allocation": 580580152,
+    "spent": 523670021.37,
+    "balance": 56910130.6,
+    "served": 57699,
+    "waitlist": 15653,
+    "source": "https://ncchildcare.ncdhhs.gov/Portals/0/documents/pdf/J/June_2025_Subsidy_Expenditure_Report.pdf?ver=41K66IR_iO5LfRc2oxhQHA%3D%3D"
+  },
+  "priorOctober": {
+    "allocation": 523525741,
+    "spent": 160956469.27,
+    "served": 55220,
+    "waitlist": 18556,
+    "source": "https://ncchildcare.ncdhhs.gov/Portals/0/documents/pdf/O/October_2025_Subsidy_Expenditure_Report.pdf?ver=pWpRA8L2LQT_jfAbhhBADg%3D%3D"
+  }
+}

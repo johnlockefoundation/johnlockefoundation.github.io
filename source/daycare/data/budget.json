@@ -1,0 +1,141 @@
+{
+  "generalFund": 34436028527,
+  "stateSource": "https://sites.ncleg.gov/frd/wp-content/uploads/sites/7/2026/09/2026_Budget_Brief.pdf",
+  "dcdeeSource": "https://www.osbm.nc.gov/media/4979/download?attachment=",
+  "dcfwSource": "https://www.osbm.nc.gov/media/4978/download?attachment=",
+  "federalSource": "https://www.hhs.gov/sites/default/files/fy-2027-acfc-cj.pdf",
+  "inventorySource": "https://www.commerce.nc.gov/north-carolina-early-childhood-education-funding-streams-overview-afton-partners/open",
+  "law": "https://house.ncleg.gov/EnactedLegislation/SessionLaws/HTML/2025-2026/SL2026-41.html",
+  "dcdee": [
+    [
+      "Child care subsidy, excluding Smart Start",
+      653074024,
+      575189182,
+      "scca"
+    ],
+    [
+      "Smart Start subsidy",
+      71073270,
+      7392654,
+      "smart-start"
+    ],
+    [
+      "NC Pre-K services",
+      200890726,
+      153496266,
+      "nc-pre-k"
+    ],
+    [
+      "Smart Start child care-related services",
+      53871075,
+      0,
+      "smart-start"
+    ],
+    [
+      "Child care capacity building",
+      45865258,
+      44989382,
+      "provider-grants"
+    ],
+    [
+      "Smart Start family support",
+      41434178,
+      0,
+      "smart-start"
+    ],
+    [
+      "Child care regulation",
+      22323874,
+      22375857,
+      "licensing"
+    ],
+    [
+      "Smart Start health-related services",
+      12827584,
+      0,
+      "smart-start"
+    ],
+    [
+      "Administration",
+      5841692,
+      3707716
+    ],
+    [
+      "Child care rated licensing",
+      3248268,
+      3248268,
+      "qris"
+    ],
+    [
+      "Criminal records checks",
+      2929952,
+      2580694,
+      "licensing"
+    ],
+    [
+      "Reserves and transfers",
+      335987,
+      15106501
+    ],
+    [
+      "Indirect reserve",
+      99432,
+      99432
+    ]
+  ],
+  "dcfwGross": 666710326,
+  "dcfw": [
+    [
+      "Child and Adult Care Food Program budget line",
+      127448412,
+      127442831,
+      "cacfp"
+    ],
+    [
+      "Early Intervention",
+      76426002,
+      52054836,
+      "infant-toddler"
+    ],
+    [
+      "WIC",
+      296093192,
+      295056016,
+      "wic"
+    ]
+  ],
+  "additional": [
+    [
+      "Head Start and Early Head Start",
+      282074969,
+      "Federal FY 2026 enacted",
+      "Federal grants attributed to North Carolina in the U.S. HHS state table. Tribal and migrant programs appear on separate national lines.",
+      "federalSource",
+      "head-start"
+    ],
+    [
+      "Work First",
+      113731573,
+      "State FY 2024–25",
+      "Federal TANF funds for family assistance, county block grants and electing counties. The amount covers Work First activities beyond child care.",
+      "inventorySource",
+      "work-first"
+    ],
+    [
+      "Title I preschool",
+      45711062,
+      "State FY 2024–25",
+      "Preschool funding reported by NC DPI for the state’s funding inventory.",
+      "inventorySource",
+      "title-i"
+    ],
+    [
+      "Preschool Exceptional Children",
+      8782972,
+      "State FY 2024–25",
+      "Federal IDEA Part B, Section 619 allocation reported by NC DPI. State and local contributions are outside this figure.",
+      "inventorySource",
+      "idea-preschool"
+    ]
+  ]
+}
