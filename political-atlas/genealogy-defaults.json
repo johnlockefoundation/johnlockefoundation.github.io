@@ -1,0 +1,1172 @@
+{
+  "scope": "Follow the formation of the American Right, its newer divisions, and the different paths that enter the postliberal conversation. British and theological context help explain why one label covers several arguments.",
+  "method": "Dates mark publications and political milestones, not exact births of ideas. Connections distinguish borrowing, adaptation, synthesis, and disagreement. Shared concerns are labeled as parallels rather than assumed to be direct influence.",
+  "relationships": [
+    {
+      "id": "libertarianism-to-fusionism",
+      "from": "libertarianism",
+      "to": "fusionism",
+      "year": 1962,
+      "type": "synthesizes",
+      "basis": "documented",
+      "summary": "Liberty becomes the principal political end in a synthesis that also recognizes virtue as a human end.",
+      "caveat": "Modern libertarian arguments predate Nozick’s 1974 book.",
+      "sources": [
+        {
+          "title": "Liberty Fund · Frank Meyer and fusionism",
+          "url": "https://oll.libertyfund.org/publications/liberty-matters/frank-meyer-fusionism-stephanie-slade"
+        }
+      ]
+    },
+    {
+      "id": "lockean-liberalism-to-libertarianism",
+      "from": "lockean-liberalism",
+      "to": "libertarianism",
+      "year": 1974,
+      "type": "modifies",
+      "basis": "documented",
+      "summary": "Nozick develops modern rights-and-property arguments drawing on Locke.",
+      "caveat": "Nozick develops Locke’s rights-based arguments into a minimal-state theory.",
+      "sources": [
+        {
+          "title": "Stanford Encyclopedia · Libertarianism",
+          "url": "https://plato.stanford.edu/entries/libertarianism/"
+        }
+      ]
+    },
+    {
+      "id": "fusionism-to-freedom-conservatism",
+      "from": "fusionism",
+      "to": "freedom-conservatism",
+      "year": 2023,
+      "type": "inherits",
+      "basis": "documented",
+      "summary": "FreeCon invokes the 1960 Sharon Statement and renews commitments to liberty, virtue, family, and civil society.",
+      "caveat": "FreeCon renews liberty, civil society and constitutional limits.",
+      "sources": [
+        {
+          "title": "Freedom Conservatism · Principles (2023)",
+          "url": "https://www.freedomconservatism.org/p/freedom-conservatism-a-statement"
+        },
+        {
+          "title": "Liberty Fund · Frank Meyer and fusionism",
+          "url": "https://oll.libertyfund.org/publications/liberty-matters/frank-meyer-fusionism-stephanie-slade"
+        }
+      ]
+    },
+    {
+      "id": "lockean-liberalism-to-freedom-conservatism",
+      "from": "lockean-liberalism",
+      "to": "freedom-conservatism",
+      "year": 2023,
+      "type": "inherits",
+      "basis": "interpretive",
+      "summary": "FreeCon restates natural rights, constitutional restraint, property, contract, and freedom of conscience.",
+      "caveat": "FreeCon draws on classical-liberal and conservative traditions.",
+      "sources": [
+        {
+          "title": "Freedom Conservatism · Principles (2023)",
+          "url": "https://www.freedomconservatism.org/p/freedom-conservatism-a-statement"
+        }
+      ]
+    },
+    {
+      "id": "libertarianism-to-national-conservatism",
+      "from": "libertarianism",
+      "to": "national-conservatism",
+      "year": 2022,
+      "type": "modifies",
+      "basis": "documented",
+      "summary": "NatCon defends free enterprise while placing markets within national interests, inherited institutions, and public moral commitments.",
+      "caveat": "NatCon contests purist libertarianism while retaining constitutional limits and individual protections.",
+      "sources": [
+        {
+          "title": "National Conservatism · Principles (2022)",
+          "url": "https://nationalconservatism.org/national-conservatism-a-statement-of-principles/"
+        },
+        {
+          "title": "National Conservatism · Overview",
+          "url": "https://nationalconservatism.org/about/"
+        }
+      ]
+    },
+    {
+      "id": "fusionism-to-national-conservatism",
+      "from": "fusionism",
+      "to": "national-conservatism",
+      "year": 2022,
+      "type": "modifies",
+      "basis": "interpretive",
+      "summary": "NatCon rebalances the relationship among market liberty, national cohesion, public religion, and government.",
+      "caveat": "NatCon gives national and moral purposes greater priority than fusionism.",
+      "sources": [
+        {
+          "title": "National Conservatism · Principles (2022)",
+          "url": "https://nationalconservatism.org/national-conservatism-a-statement-of-principles/"
+        },
+        {
+          "title": "Liberty Fund · Frank Meyer and fusionism",
+          "url": "https://oll.libertyfund.org/publications/liberty-matters/frank-meyer-fusionism-stephanie-slade"
+        }
+      ]
+    },
+    {
+      "id": "lockean-liberalism-to-postliberalism",
+      "from": "lockean-liberalism",
+      "to": "postliberalism",
+      "year": 2018,
+      "type": "rejects",
+      "basis": "documented",
+      "summary": "Deneen’s critique challenges liberal autonomy and argues that liberalism undermines the social inheritance on which it depends.",
+      "caveat": "Postliberalism contests liberal neutrality and the priority of individual autonomy.",
+      "sources": [
+        {
+          "title": "Yale University Press · Why Liberalism Failed",
+          "url": "https://yalebooks.yale.edu/book/9780300231878/why-liberalism-failed/"
+        }
+      ]
+    },
+    {
+      "id": "fusionism-to-postliberalism",
+      "from": "fusionism",
+      "to": "postliberalism",
+      "year": 2019,
+      "type": "rejects",
+      "basis": "documented",
+      "summary": "The First Things manifesto challenges the established conservative settlement and its accommodation with liberal individualism.",
+      "caveat": "The First Things manifesto breaks with the older conservative consensus.",
+      "sources": [
+        {
+          "title": "First Things · Against the Dead Consensus (2019)",
+          "url": "https://firstthings.com/against-the-dead-consensus/"
+        },
+        {
+          "title": "Yale University Press · Why Liberalism Failed",
+          "url": "https://yalebooks.yale.edu/book/9780300231878/why-liberalism-failed/"
+        }
+      ]
+    },
+    {
+      "id": "lockean-liberalism-to-catholic-integralism",
+      "from": "lockean-liberalism",
+      "to": "catholic-integralism",
+      "year": 2016,
+      "type": "rejects",
+      "basis": "documented",
+      "summary": "Waldstein rejects separating political authority from humanity’s ultimate religious end.",
+      "caveat": "Integralism rejects liberal separation between political authority and humanity’s religious end.",
+      "sources": [
+        {
+          "title": "Waldstein · Integralism in Three Sentences",
+          "url": "https://thejosias.com/2016/10/17/integralism-in-three-sentences/"
+        }
+      ]
+    },
+    {
+      "id": "lockean-liberalism-to-democratic-socialism",
+      "from": "lockean-liberalism",
+      "to": "democratic-socialism",
+      "year": 1982,
+      "type": "rejects",
+      "basis": "interpretive",
+      "summary": "DSA challenges capitalist ownership while affirming political democracy. This is a contrast between programs, not a claim that DSA began as a response to Locke.",
+      "caveat": "Democratic socialism challenges capitalist ownership while retaining democratic rights.",
+      "sources": [
+        {
+          "title": "DSA · About us",
+          "url": "https://www.dsausa.org/about-us/"
+        },
+        {
+          "title": "DSA · History and the 1982 merger",
+          "url": "https://www.dsausa.org/about-us/history/"
+        },
+        {
+          "title": "DSA · Constitution",
+          "url": "https://www.dsausa.org/about-us/constitution/"
+        }
+      ]
+    },
+    {
+      "id": "traditionalist-conservatism-to-fusionism",
+      "from": "burkean-conservatism",
+      "to": "fusionism",
+      "year": 1962,
+      "type": "synthesizes",
+      "basis": "documented",
+      "summary": "Meyer combines commitment to objective virtue and inherited moral culture with political freedom.",
+      "caveat": "Traditionalists disputed Meyer’s reconciliation of freedom and virtue.",
+      "sources": [
+        {
+          "title": "Liberty Fund · Frank Meyer and fusionism",
+          "url": "https://oll.libertyfund.org/publications/liberty-matters/frank-meyer-fusionism-stephanie-slade"
+        }
+      ]
+    },
+    {
+      "id": "paleoconservatism-to-national-conservatism",
+      "from": "paleoconservatism",
+      "to": "national-conservatism",
+      "year": 2019,
+      "type": "modifies",
+      "basis": "affinity",
+      "summary": "Concerns about sovereignty and inherited culture overlap with national conservatism’s renewed nationalist program.",
+      "caveat": "The link is a thematic affinity. NatCon rejects race-based political theories.",
+      "sources": [
+        {
+          "title": "Cambridge · Intellectual history of populist realism",
+          "url": "https://www.cambridge.org/core/journals/review-of-international-studies/article/populist-realism-civilizationalism-and-the-right-on-the-intellectual-history-of-contemporary-us-foreign-policy/F8B5294BCEAA766C89FC37A7876D6535"
+        },
+        {
+          "title": "National Conservatism · Overview",
+          "url": "https://nationalconservatism.org/about/"
+        }
+      ]
+    },
+    {
+      "id": "paleoconservatism-to-right-wing-populism",
+      "from": "paleoconservatism",
+      "to": "right-wing-populism",
+      "year": 2015,
+      "type": "synthesizes",
+      "basis": "affinity",
+      "summary": "Buchanan-era themes of borders, trade, and America First reappear in Trump’s coalition.",
+      "caveat": "Overlapping themes do not make MAGA identical to paleoconservatism.",
+      "sources": [
+        {
+          "title": "Perspectives on Politics · Populism and the American party system (2019)",
+          "url": "https://www.cambridge.org/core/journals/perspectives-on-politics/article/populism-and-the-american-party-system-opportunities-and-constraints/80267F1481932B2D381F456BA397153A"
+        },
+        {
+          "title": "Crothers · Republican right-wing populism, 1990–2024 (2025)",
+          "url": "https://www.cambridge.org/core/journals/journal-of-american-studies/article/donald-trump-and-the-turn-to-rightwing-populism-in-the-republican-party-19902024/0F2E019C9441E9A0BBF6009211CF31A5"
+        }
+      ]
+    },
+    {
+      "id": "traditionalism-to-paleoconservatism",
+      "from": "burkean-conservatism",
+      "to": "paleoconservatism",
+      "year": 1986,
+      "type": "modifies",
+      "basis": "interpretive",
+      "summary": "Paleoconservatives carry forward inherited culture and local loyalties while giving nationalism and military restraint a sharper political role.",
+      "caveat": "",
+      "sources": [
+        {
+          "title": "Cambridge · Intellectual history of populist realism",
+          "url": "https://www.cambridge.org/core/journals/review-of-international-studies/article/populist-realism-civilizationalism-and-the-right-on-the-intellectual-history-of-contemporary-us-foreign-policy/F8B5294BCEAA766C89FC37A7876D6535"
+        }
+      ]
+    },
+    {
+      "id": "liberalism-to-gray",
+      "from": "lockean-liberalism",
+      "to": "gray-pluralism",
+      "year": 1993,
+      "type": "modifies",
+      "basis": "documented",
+      "summary": "Gray works through the liberal tradition, then challenges its search for universally valid political prescriptions.",
+      "caveat": "",
+      "sources": [
+        {
+          "title": "Paul Kelly · John Gray: Americanism and the Perversion of Post-liberalism",
+          "url": "https://doi.org/10.1111/1467-923x.70102"
+        }
+      ]
+    },
+    {
+      "id": "gray-and-american-postliberalism",
+      "from": "gray-pluralism",
+      "to": "postliberalism",
+      "year": 2018,
+      "type": "modifies",
+      "basis": "affinity",
+      "summary": "Both question liberal universalism, but Gray favors coexistence among rival ways of life rather than a unified religious public order.",
+      "caveat": "A parallel criticism, not a claim that Gray founded the American movement.",
+      "sources": [
+        {
+          "title": "Paul Kelly · John Gray: Americanism and the Perversion of Post-liberalism",
+          "url": "https://doi.org/10.1111/1467-923x.70102"
+        }
+      ]
+    },
+    {
+      "id": "blue-labour-and-american-postliberalism",
+      "from": "blue-labour",
+      "to": "postliberalism",
+      "year": 2018,
+      "type": "modifies",
+      "basis": "affinity",
+      "summary": "British community politics and American postliberalism share concerns about belonging, but differ over national power and political remedies.",
+      "caveat": "Shared concerns do not establish direct inheritance.",
+      "sources": [
+        {
+          "title": "Stefan Borg · In search of the common good: The postliberal project Left and Right",
+          "url": "https://doi.org/10.1177/13684310231163126"
+        }
+      ]
+    },
+    {
+      "id": "integralism-and-postliberalism",
+      "from": "catholic-integralism",
+      "to": "postliberalism",
+      "year": 2018,
+      "type": "modifies",
+      "basis": "affinity",
+      "summary": "Integralism supplies one religious alternative within the American postliberal conversation. Deneen’s program does not simply reproduce its church–state blueprint.",
+      "caveat": "",
+      "sources": [
+        {
+          "title": "Jacob Williams and João Pinheiro da Silva · Postliberalism: A Genealogy",
+          "url": "https://doi.org/10.3817/0925212060"
+        }
+      ]
+    },
+    {
+      "id": "postliberalism-and-protestant-projects",
+      "from": "postliberalism",
+      "to": "protestant-christian-nationalism",
+      "year": 2022,
+      "type": "modifies",
+      "basis": "affinity",
+      "summary": "Explicit Protestant confessional programs belong under the American postliberal umbrella used here, while retaining a distinct account of religious authority.",
+      "caveat": "",
+      "sources": [
+        {
+          "title": "Jacob Williams · Postliberalism and Its Discontents: Assessing the Postliberal Critique of Liberalism",
+          "url": "https://doi.org/10.5287/ora-ppnpp2adm"
+        }
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "entryId": "fusionism",
+      "side": "above",
+      "points": [
+        {
+          "year": 1962,
+          "value": 1,
+          "note": "Meyer’s In Defense of Freedom makes freely chosen virtue central to his account of liberty.",
+          "sources": [
+            {
+              "title": "Colin Dueck · The New Traditionalists",
+              "url": "https://aei.org/wp-content/uploads/2020/05/The-New-Traditionalists.pdf"
+            },
+            {
+              "title": "Frank Meyer · Freedom, Tradition, Conservatism",
+              "url": "https://modernagejournal.com/freedom-tradition-conservatism/227141/"
+            },
+            {
+              "title": "Liberty Fund · Frank Meyer and fusionism",
+              "url": "https://oll.libertyfund.org/publications/liberty-matters/frank-meyer-fusionism-stephanie-slade"
+            }
+          ]
+        },
+        {
+          "year": 1980,
+          "value": 1,
+          "note": "Reagan’s election brings the broader conservative coalition to presidential power; agreement in politics does not erase philosophical differences.",
+          "sources": [
+            {
+              "title": "National Archives · 1980 election results",
+              "url": "https://www.archives.gov/electoral-college/1980"
+            },
+            {
+              "title": "Colin Dueck · The New Traditionalists",
+              "url": "https://aei.org/wp-content/uploads/2020/05/The-New-Traditionalists.pdf"
+            },
+            {
+              "title": "Frank Meyer · Freedom, Tradition, Conservatism",
+              "url": "https://modernagejournal.com/freedom-tradition-conservatism/227141/"
+            },
+            {
+              "title": "Liberty Fund · Frank Meyer and fusionism",
+              "url": "https://oll.libertyfund.org/publications/liberty-matters/frank-meyer-fusionism-stephanie-slade"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "libertarianism",
+      "side": "below",
+      "points": [
+        {
+          "year": 1944,
+          "value": 1,
+          "note": "Hayek’s The Road to Serfdom challenges comprehensive economic planning.",
+          "sources": [
+            {
+              "title": "Chicago Press · Publication history of The Road to Serfdom",
+              "url": "https://press.uchicago.edu/Misc/Chicago/320553.html"
+            },
+            {
+              "title": "David Boaz · What Does ‘Liberal’ Mean, Anyway?",
+              "url": "https://www.cato.org/policy-report/may/june-2023/what-does-liberal-mean-anyway"
+            },
+            {
+              "title": "David Boaz · The Divide between Pro-Market and Pro-Business",
+              "url": "https://www.cato.org/commentary/divide-between-pro-market-pro-business"
+            },
+            {
+              "title": "Stanford Encyclopedia · Libertarianism",
+              "url": "https://plato.stanford.edu/entries/libertarianism/"
+            }
+          ]
+        },
+        {
+          "year": 1960,
+          "value": 1,
+          "note": "Hayek’s The Constitution of Liberty develops his account of freedom under general rules.",
+          "sources": [
+            {
+              "title": "Chicago Press · The Constitution of Liberty",
+              "url": "https://doi.org/10.7208/chicago/9780226320519.001.0001"
+            },
+            {
+              "title": "David Boaz · What Does ‘Liberal’ Mean, Anyway?",
+              "url": "https://www.cato.org/policy-report/may/june-2023/what-does-liberal-mean-anyway"
+            },
+            {
+              "title": "David Boaz · The Divide between Pro-Market and Pro-Business",
+              "url": "https://www.cato.org/commentary/divide-between-pro-market-pro-business"
+            },
+            {
+              "title": "Stanford Encyclopedia · Libertarianism",
+              "url": "https://plato.stanford.edu/entries/libertarianism/"
+            }
+          ]
+        },
+        {
+          "year": 1974,
+          "value": 1,
+          "note": "Nozick’s Anarchy, State, and Utopia defends a minimal state and challenges redistributive theories of justice.",
+          "sources": [
+            {
+              "title": "David Boaz · What Does ‘Liberal’ Mean, Anyway?",
+              "url": "https://www.cato.org/policy-report/may/june-2023/what-does-liberal-mean-anyway"
+            },
+            {
+              "title": "David Boaz · The Divide between Pro-Market and Pro-Business",
+              "url": "https://www.cato.org/commentary/divide-between-pro-market-pro-business"
+            },
+            {
+              "title": "Stanford Encyclopedia · Libertarianism",
+              "url": "https://plato.stanford.edu/entries/libertarianism/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "postliberalism",
+      "side": "above",
+      "points": [
+        {
+          "year": 2018,
+          "value": 1,
+          "note": "Why Liberalism Failed argues that liberal success erodes the communities it depends on; Deneen’s closing emphasis is rebuilding local practices.",
+          "sources": [
+            {
+              "title": "Yale · Why Liberalism Failed (2018)",
+              "url": "https://yalebooks.yale.edu/book/9780300231878/why-liberalism-failed/"
+            },
+            {
+              "title": "First Things · Against the Dead Consensus (2019)",
+              "url": "https://firstthings.com/against-the-dead-consensus/"
+            },
+            {
+              "title": "First Things · What does postliberalism mean?",
+              "url": "https://firstthings.com/what-does-postliberalism-mean/"
+            }
+          ]
+        },
+        {
+          "year": 2019,
+          "value": 1,
+          "note": "Against the Dead Consensus openly challenges the established conservative alliance.",
+          "sources": [
+            {
+              "title": "Yale · Why Liberalism Failed (2018)",
+              "url": "https://yalebooks.yale.edu/book/9780300231878/why-liberalism-failed/"
+            },
+            {
+              "title": "First Things · Against the Dead Consensus (2019)",
+              "url": "https://firstthings.com/against-the-dead-consensus/"
+            },
+            {
+              "title": "First Things · What does postliberalism mean?",
+              "url": "https://firstthings.com/what-does-postliberalism-mean/"
+            }
+          ]
+        },
+        {
+          "year": 2021,
+          "value": 1,
+          "note": "Postliberal Order gives American common-good thinkers a shared publishing venue.",
+          "sources": [
+            {
+              "title": "Yale · Why Liberalism Failed (2018)",
+              "url": "https://yalebooks.yale.edu/book/9780300231878/why-liberalism-failed/"
+            },
+            {
+              "title": "First Things · Against the Dead Consensus (2019)",
+              "url": "https://firstthings.com/against-the-dead-consensus/"
+            },
+            {
+              "title": "First Things · What does postliberalism mean?",
+              "url": "https://firstthings.com/what-does-postliberalism-mean/"
+            }
+          ]
+        },
+        {
+          "year": 2022,
+          "value": 1,
+          "note": "Vermeule’s Common Good Constitutionalism argues that law should pursue substantive public goods. This legal theory is related to, but distinct from, integralist church–state doctrine.",
+          "sources": [
+            {
+              "title": "Yale · Why Liberalism Failed (2018)",
+              "url": "https://yalebooks.yale.edu/book/9780300231878/why-liberalism-failed/"
+            },
+            {
+              "title": "First Things · Against the Dead Consensus (2019)",
+              "url": "https://firstthings.com/against-the-dead-consensus/"
+            },
+            {
+              "title": "First Things · What does postliberalism mean?",
+              "url": "https://firstthings.com/what-does-postliberalism-mean/"
+            }
+          ]
+        },
+        {
+          "year": 2023,
+          "value": 1,
+          "note": "Regime Change puts a new governing elite and national political action at the center of Deneen’s proposed remedy.",
+          "sources": [
+            {
+              "title": "Yale · Why Liberalism Failed (2018)",
+              "url": "https://yalebooks.yale.edu/book/9780300231878/why-liberalism-failed/"
+            },
+            {
+              "title": "First Things · Against the Dead Consensus (2019)",
+              "url": "https://firstthings.com/against-the-dead-consensus/"
+            },
+            {
+              "title": "First Things · What does postliberalism mean?",
+              "url": "https://firstthings.com/what-does-postliberalism-mean/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "national-conservatism",
+      "side": "below",
+      "points": [
+        {
+          "year": 2018,
+          "value": 1,
+          "note": "Hazony’s The Virtue of Nationalism sets out a case for independent nations.",
+          "sources": [
+            {
+              "title": "Edmund Burke Foundation drafting group · National Conservatism: A Statement of Principles",
+              "url": "https://nationalconservatism.org/national-conservatism-a-statement-of-principles/"
+            },
+            {
+              "title": "Pierre Lemieux · A Bridge to Collectivism",
+              "url": "https://www.cato.org/regulation/fall-2018/virtue-nationalism"
+            },
+            {
+              "title": "Colin Dueck · The New Traditionalists",
+              "url": "https://aei.org/wp-content/uploads/2020/05/The-New-Traditionalists.pdf"
+            }
+          ]
+        },
+        {
+          "year": 2019,
+          "value": 1,
+          "note": "The first National Conservatism conference convenes in Washington.",
+          "sources": [
+            {
+              "title": "Edmund Burke Foundation drafting group · National Conservatism: A Statement of Principles",
+              "url": "https://nationalconservatism.org/national-conservatism-a-statement-of-principles/"
+            },
+            {
+              "title": "Pierre Lemieux · A Bridge to Collectivism",
+              "url": "https://www.cato.org/regulation/fall-2018/virtue-nationalism"
+            },
+            {
+              "title": "Colin Dueck · The New Traditionalists",
+              "url": "https://aei.org/wp-content/uploads/2020/05/The-New-Traditionalists.pdf"
+            }
+          ]
+        },
+        {
+          "year": 2022,
+          "value": 1,
+          "note": "The statement of principles makes the coalition’s commitments explicit.",
+          "sources": [
+            {
+              "title": "Edmund Burke Foundation drafting group · National Conservatism: A Statement of Principles",
+              "url": "https://nationalconservatism.org/national-conservatism-a-statement-of-principles/"
+            },
+            {
+              "title": "Pierre Lemieux · A Bridge to Collectivism",
+              "url": "https://www.cato.org/regulation/fall-2018/virtue-nationalism"
+            },
+            {
+              "title": "Colin Dueck · The New Traditionalists",
+              "url": "https://aei.org/wp-content/uploads/2020/05/The-New-Traditionalists.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "freedom-conservatism",
+      "side": "above",
+      "points": [
+        {
+          "year": 2023,
+          "value": 1,
+          "note": "The July 13 statement renews the case for liberty within conservatism.",
+          "sources": [
+            {
+              "title": "Freedom Conservatism · Freedom Conservatism: A Statement of Principles",
+              "url": "https://www.freedomconservatism.org/p/freedom-conservatism-a-statement"
+            },
+            {
+              "title": "Matthew Continetti · Why Freedom Conservatism Matters",
+              "url": "https://cosm.aei.org/why-freedom-conservatism-matters/"
+            },
+            {
+              "title": "Freedom Conservatism · About the project",
+              "url": "https://www.freedomconservatism.org/about"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "catholic-integralism",
+      "side": "below",
+      "points": [
+        {
+          "year": 2016,
+          "value": 1,
+          "note": "Waldstein’s concise statement explains how temporal authority relates to spiritual ends.",
+          "sources": [
+            {
+              "title": "Waldstein · Integralism in Three Sentences (2016)",
+              "url": "https://thejosias.com/2016/10/17/integralism-in-three-sentences/"
+            },
+            {
+              "title": "America · Integralism, church and state",
+              "url": "https://www.americamagazine.org/politics-society/2022/10/17/integralism-church-and-state-243966/"
+            },
+            {
+              "title": "Jacob Williams and João Pinheiro da Silva · Postliberalism: A Genealogy",
+              "url": "https://doi.org/10.3817/0925212060"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "lockean-liberalism",
+      "side": "above",
+      "points": [
+        {
+          "year": 1690,
+          "value": 1,
+          "note": "Locke puts rights and consent at the center of legitimate government.",
+          "sources": [
+            {
+              "title": "David Boaz · What Does ‘Liberal’ Mean, Anyway?",
+              "url": "https://www.cato.org/policy-report/may/june-2023/what-does-liberal-mean-anyway"
+            },
+            {
+              "title": "David Boaz · The Divide between Pro-Market and Pro-Business",
+              "url": "https://www.cato.org/commentary/divide-between-pro-market-pro-business"
+            },
+            {
+              "title": "M. Anthony Mills · Liberalism Is Not Enough",
+              "url": "https://ctse.aei.org/liberalism-is-not-enough/"
+            }
+          ]
+        },
+        {
+          "year": 1776,
+          "value": 1,
+          "note": "Smith’s Wealth of Nations challenges privileges for favored producers and explains the gains from exchange. The Declaration gives natural rights a revolutionary political expression.",
+          "sources": [
+            {
+              "title": "David Boaz · What Does ‘Liberal’ Mean, Anyway?",
+              "url": "https://www.cato.org/policy-report/may/june-2023/what-does-liberal-mean-anyway"
+            },
+            {
+              "title": "David Boaz · The Divide between Pro-Market and Pro-Business",
+              "url": "https://www.cato.org/commentary/divide-between-pro-market-pro-business"
+            },
+            {
+              "title": "M. Anthony Mills · Liberalism Is Not Enough",
+              "url": "https://ctse.aei.org/liberalism-is-not-enough/"
+            }
+          ]
+        },
+        {
+          "year": 1787,
+          "value": 1,
+          "note": "The U.S. Constitution divides authority among branches and levels of government; it also preserves compromises with slavery.",
+          "sources": [
+            {
+              "title": "National Archives · The Constitution",
+              "url": "https://www.archives.gov/milestone-documents/constitution"
+            },
+            {
+              "title": "David Boaz · What Does ‘Liberal’ Mean, Anyway?",
+              "url": "https://www.cato.org/policy-report/may/june-2023/what-does-liberal-mean-anyway"
+            },
+            {
+              "title": "David Boaz · The Divide between Pro-Market and Pro-Business",
+              "url": "https://www.cato.org/commentary/divide-between-pro-market-pro-business"
+            },
+            {
+              "title": "M. Anthony Mills · Liberalism Is Not Enough",
+              "url": "https://ctse.aei.org/liberalism-is-not-enough/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "burkean-conservatism",
+      "side": "below",
+      "points": [
+        {
+          "year": 1790,
+          "value": 1,
+          "note": "Burke’s Reflections argues for inherited institutions and reform informed by experience.",
+          "sources": [
+            {
+              "title": "Stanford Encyclopedia · Edmund Burke",
+              "url": "https://plato.stanford.edu/entries/burke/"
+            },
+            {
+              "title": "Stanford Encyclopedia · Conservatism",
+              "url": "https://plato.stanford.edu/entries/conservatism/"
+            },
+            {
+              "title": "Kirk · Ten Conservative Principles",
+              "url": "https://kirkcenter.org/conservatism/ten-conservative-principles/"
+            }
+          ]
+        },
+        {
+          "year": 1953,
+          "value": 1,
+          "note": "Kirk’s The Conservative Mind brings the Anglo-American inheritance into the postwar American debate.",
+          "sources": [
+            {
+              "title": "Stanford Encyclopedia · Edmund Burke",
+              "url": "https://plato.stanford.edu/entries/burke/"
+            },
+            {
+              "title": "Stanford Encyclopedia · Conservatism",
+              "url": "https://plato.stanford.edu/entries/conservatism/"
+            },
+            {
+              "title": "Kirk · Ten Conservative Principles",
+              "url": "https://kirkcenter.org/conservatism/ten-conservative-principles/"
+            }
+          ]
+        },
+        {
+          "year": 1955,
+          "value": 1,
+          "note": "National Review becomes a meeting place for traditionalists, market advocates, and anti-communists.",
+          "sources": [
+            {
+              "title": "National Review · Founding history",
+              "url": "https://helpcenter.nationalreview.com/hc/en-us/articles/53702847716756-When-was-National-Review-founded-and-by-whom"
+            },
+            {
+              "title": "Stanford Encyclopedia · Edmund Burke",
+              "url": "https://plato.stanford.edu/entries/burke/"
+            },
+            {
+              "title": "Stanford Encyclopedia · Conservatism",
+              "url": "https://plato.stanford.edu/entries/conservatism/"
+            },
+            {
+              "title": "Kirk · Ten Conservative Principles",
+              "url": "https://kirkcenter.org/conservatism/ten-conservative-principles/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "rawlsian-liberalism",
+      "side": "above",
+      "points": [
+        {
+          "year": 1971,
+          "value": 1,
+          "note": "A Theory of Justice presents justice as fairness.",
+          "sources": [
+            {
+              "title": "Harvard University Press · A Theory of Justice",
+              "url": "https://www.hup.harvard.edu/books/9780674017726"
+            },
+            {
+              "title": "Harvard University Press · Publication history",
+              "url": "https://www.production.hup.harvard.edu/file/feeds/PDF/9780674042582_sample.pdf"
+            }
+          ]
+        },
+        {
+          "year": 1993,
+          "value": 1,
+          "note": "Political Liberalism asks how people divided by deep convictions can share a legitimate constitutional order.",
+          "sources": [
+            {
+              "title": "Harvard University Press · A Theory of Justice",
+              "url": "https://www.hup.harvard.edu/books/9780674017726"
+            },
+            {
+              "title": "Harvard University Press · Publication history",
+              "url": "https://www.production.hup.harvard.edu/file/feeds/PDF/9780674042582_sample.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "democratic-socialism",
+      "side": "above",
+      "points": [
+        {
+          "year": 1982,
+          "value": 1,
+          "note": "DSOC and the New American Movement merge to form Democratic Socialists of America.",
+          "sources": [
+            {
+              "title": "DSA · About us",
+              "url": "https://www.dsausa.org/about-us/"
+            },
+            {
+              "title": "DSA · History and the 1982 merger",
+              "url": "https://www.dsausa.org/about-us/history/"
+            },
+            {
+              "title": "DSA · Constitution",
+              "url": "https://www.dsausa.org/about-us/constitution/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "right-wing-populism",
+      "side": "below",
+      "points": [
+        {
+          "year": 2015,
+          "value": 1,
+          "note": "Trump launches the presidential campaign that brings MAGA into national electoral politics.",
+          "sources": [
+            {
+              "title": "Trump · 2015 campaign announcement",
+              "url": "https://www.presidency.ucsb.edu/documents/remarks-announcing-candidacy-for-president-new-york-city"
+            },
+            {
+              "title": "Colin Dueck · The New Traditionalists",
+              "url": "https://aei.org/wp-content/uploads/2020/05/The-New-Traditionalists.pdf"
+            },
+            {
+              "title": "Castanho Silva, Neuner & Wratil · Populism and host ideology (2022)",
+              "url": "https://www.cambridge.org/core/journals/journal-of-experimental-political-science/article/populism-and-candidate-support-in-the-us-the-effects-of-thin-and-host-ideology/315C0660F29FBEC870D11DC73E6328D7"
+            }
+          ]
+        },
+        {
+          "year": 2016,
+          "value": 1,
+          "note": "Trump wins the presidency; the coalition opens new arguments about trade, immigration, and the conservative establishment.",
+          "sources": [
+            {
+              "title": "Trump · 2015 campaign announcement",
+              "url": "https://www.presidency.ucsb.edu/documents/remarks-announcing-candidacy-for-president-new-york-city"
+            },
+            {
+              "title": "Colin Dueck · The New Traditionalists",
+              "url": "https://aei.org/wp-content/uploads/2020/05/The-New-Traditionalists.pdf"
+            },
+            {
+              "title": "Castanho Silva, Neuner & Wratil · Populism and host ideology (2022)",
+              "url": "https://www.cambridge.org/core/journals/journal-of-experimental-political-science/article/populism-and-candidate-support-in-the-us-the-effects-of-thin-and-host-ideology/315C0660F29FBEC870D11DC73E6328D7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "paleoconservatism",
+      "side": "below",
+      "points": [
+        {
+          "year": 1986,
+          "value": 1,
+          "note": "Paleoconservatism emerges as a label for a traditionalist and nationalist current.",
+          "sources": [
+            {
+              "title": "Cambridge · Intellectual history of populist realism",
+              "url": "https://www.cambridge.org/core/journals/review-of-international-studies/article/populist-realism-civilizationalism-and-the-right-on-the-intellectual-history-of-contemporary-us-foreign-policy/F8B5294BCEAA766C89FC37A7876D6535"
+            }
+          ]
+        },
+        {
+          "year": 1992,
+          "value": 1,
+          "note": "Buchanan’s presidential challenge brings a related America First politics to a mass audience.",
+          "sources": [
+            {
+              "title": "Cambridge · Intellectual history of populist realism",
+              "url": "https://www.cambridge.org/core/journals/review-of-international-studies/article/populist-realism-civilizationalism-and-the-right-on-the-intellectual-history-of-contemporary-us-foreign-policy/F8B5294BCEAA766C89FC37A7876D6535"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "gray-pluralism",
+      "side": "above",
+      "points": [
+        {
+          "year": 1993,
+          "value": 1,
+          "note": "A different route beyond liberal theory. Post-Liberalism criticizes universal political prescriptions and keeps practical coexistence at the center.",
+          "sources": [
+            {
+              "title": "Paul Kelly · John Gray: Americanism and the Perversion of Post-liberalism",
+              "url": "https://doi.org/10.1111/1467-923x.70102"
+            },
+            {
+              "title": "Jacob Williams · Postliberalism and Its Discontents: Assessing the Postliberal Critique of Liberalism",
+              "url": "https://doi.org/10.5287/ora-ppnpp2adm"
+            }
+          ]
+        },
+        {
+          "year": 1998,
+          "value": 1,
+          "note": "A warning about global markets. False Dawn challenges the attempt to make free-market capitalism a universal model.",
+          "sources": [
+            {
+              "title": "Paul Kelly · John Gray: Americanism and the Perversion of Post-liberalism",
+              "url": "https://doi.org/10.1111/1467-923x.70102"
+            },
+            {
+              "title": "Jacob Williams · Postliberalism and Its Discontents: Assessing the Postliberal Critique of Liberalism",
+              "url": "https://doi.org/10.5287/ora-ppnpp2adm"
+            }
+          ]
+        },
+        {
+          "year": 2025,
+          "value": 1,
+          "note": "Gray distances himself from the label. Gray argues for renewing liberal values in Britain while rejecting postliberal visions of a seamless communal order.",
+          "sources": [
+            {
+              "title": "Paul Kelly · John Gray: Americanism and the Perversion of Post-liberalism",
+              "url": "https://doi.org/10.1111/1467-923x.70102"
+            },
+            {
+              "title": "Jacob Williams · Postliberalism and Its Discontents: Assessing the Postliberal Critique of Liberalism",
+              "url": "https://doi.org/10.5287/ora-ppnpp2adm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "blue-labour",
+      "side": "above",
+      "points": [
+        {
+          "year": 2009,
+          "value": 1,
+          "note": "A new Labour argument takes shape. Glasman publicly introduces Blue Labour in 2009; the group grows after Labour’s 2010 defeat.",
+          "sources": [
+            {
+              "title": "Stefan Borg · In search of the common good: The postliberal project Left and Right",
+              "url": "https://doi.org/10.1177/13684310231163126"
+            },
+            {
+              "title": "Jacob Williams and João Pinheiro da Silva · Postliberalism: A Genealogy",
+              "url": "https://doi.org/10.3817/0925212060"
+            }
+          ]
+        },
+        {
+          "year": 2015,
+          "value": 1,
+          "note": "The program gets a fuller statement. Blue Labour: Forging a New Politics brings together its case for work, community and mutual obligation.",
+          "sources": [
+            {
+              "title": "Stefan Borg · In search of the common good: The postliberal project Left and Right",
+              "url": "https://doi.org/10.1177/13684310231163126"
+            },
+            {
+              "title": "Jacob Williams and João Pinheiro da Silva · Postliberalism: A Genealogy",
+              "url": "https://doi.org/10.3817/0925212060"
+            }
+          ]
+        },
+        {
+          "year": 2016,
+          "value": 1,
+          "note": "The British strands diverge. Brexit exposes disagreements: Glasman supports the revolt against distant power, while Milbank and Pabst criticize the nationalist turn.",
+          "sources": [
+            {
+              "title": "Stefan Borg · In search of the common good: The postliberal project Left and Right",
+              "url": "https://doi.org/10.1177/13684310231163126"
+            },
+            {
+              "title": "Jacob Williams and João Pinheiro da Silva · Postliberalism: A Genealogy",
+              "url": "https://doi.org/10.3817/0925212060"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "protestant-christian-nationalism",
+      "side": "above",
+      "points": [
+        {
+          "year": 2022,
+          "value": 1,
+          "note": "Wolfe’s The Case for Christian Nationalism sets out a contemporary Protestant confessional program.",
+          "sources": [
+            {
+              "title": "Wolfe · The Case for Christian Nationalism (sample)",
+              "url": "https://cdn.shopify.com/s/files/1/0154/4706/4624/files/I-164.pdf?v=1665463107"
+            },
+            {
+              "title": "Wilson · FAQs on Christian Nationalism",
+              "url": "https://dougwils.com/books-and-culture/s7-engaging-the-culture/faqs-on-christian-nationalism.html"
+            },
+            {
+              "title": "Jacob Williams · Postliberalism and Its Discontents: Assessing the Postliberal Critique of Liberalism",
+              "url": "https://doi.org/10.5287/ora-ppnpp2adm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "european-conservatism",
+      "side": "above",
+      "points": [
+        {
+          "year": 1815,
+          "value": 1,
+          "note": "The post-Napoleonic restoration seeks stability through dynastic authority.",
+          "sources": [
+            {
+              "title": "Metternich · Political Confession of Faith (1820)",
+              "url": "https://sourcebooks.web.fordham.edu/mod/1820metternich.asp"
+            },
+            {
+              "title": "German Historical Institute · Congress of Vienna (1814–15)",
+              "url": "https://germanhistorydocs.org/en/from-vormaerz-to-prussian-dominance-1815-1866/the-congress-of-vienna-under-the-leadership-of-clemens-prince-von-metternich-1814-15"
+            },
+            {
+              "title": "Stanford Encyclopedia · Conservatism",
+              "url": "https://plato.stanford.edu/entries/conservatism/"
+            }
+          ]
+        },
+        {
+          "year": 1820,
+          "value": 1,
+          "note": "Metternich’s Political Confession of Faith defends the established order against revolution.",
+          "sources": [
+            {
+              "title": "Metternich · Political Confession of Faith (1820)",
+              "url": "https://sourcebooks.web.fordham.edu/mod/1820metternich.asp"
+            },
+            {
+              "title": "German Historical Institute · Congress of Vienna (1814–15)",
+              "url": "https://germanhistorydocs.org/en/from-vormaerz-to-prussian-dominance-1815-1866/the-congress-of-vienna-under-the-leadership-of-clemens-prince-von-metternich-1814-15"
+            },
+            {
+              "title": "Stanford Encyclopedia · Conservatism",
+              "url": "https://plato.stanford.edu/entries/conservatism/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "communism",
+      "side": "above",
+      "points": [
+        {
+          "year": 1848,
+          "value": 1,
+          "note": "The Communist Manifesto calls for a revolutionary transformation of class relations.",
+          "sources": [
+            {
+              "title": "USHMM · Communism",
+              "url": "https://encyclopedia.ushmm.org/content/en/article/communism-1"
+            },
+            {
+              "title": "CFR · Origins of communism",
+              "url": "https://www.cfr.org/education/learn/reading/what-are-origins-communism"
+            }
+          ]
+        },
+        {
+          "year": 1917,
+          "value": 1,
+          "note": "The Bolshevik Revolution opens the path to the one-party Soviet model represented here.",
+          "sources": [
+            {
+              "title": "USHMM · Communism",
+              "url": "https://encyclopedia.ushmm.org/content/en/article/communism-1"
+            },
+            {
+              "title": "CFR · Origins of communism",
+              "url": "https://www.cfr.org/education/learn/reading/what-are-origins-communism"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entryId": "fascism",
+      "side": "above",
+      "points": [
+        {
+          "year": 1919,
+          "value": 1,
+          "note": "Mussolini establishes the Italian Fascist movement.",
+          "sources": [
+            {
+              "title": "USHMM · Fascism",
+              "url": "https://encyclopedia.ushmm.org/content/en/article/fascism-1"
+            },
+            {
+              "title": "USHMM · Benito Mussolini",
+              "url": "https://encyclopedia.ushmm.org/content/en/article/benito-mussolini-1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

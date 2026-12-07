@@ -1,0 +1,339 @@
+/* John Locke Foundation visual reference, inspected 15 October 2026.
+   Brand palette and typefaces are shared across all three Atlas views. */
+@font-face {
+  font-family: "Atlas Montserrat";
+  src: url("./fonts/montserrat-variable.woff2") format("woff2");
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Atlas Adelle";
+  src: url("./fonts/adelle-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Atlas Adelle";
+  src: url("./fonts/adelle-bold-italic.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Atlas Barlow Condensed";
+  src: url("./fonts/barlow-condensed-medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+:root {
+  --locke-blue: #123279;
+  --locke-red: #da0b1d;
+  --locke-cream: #faf8f4;
+  --locke-pale-blue: #dfedf3;
+  --locke-mid-blue: #415b94;
+  --locke-rule: #ccd2d9;
+  --ink: var(--locke-blue);
+  --muted: #505b70;
+  --line: var(--locke-rule);
+  --font-body: "Atlas Montserrat", "Montserrat", Arial, sans-serif;
+  --font-display: "Atlas Adelle", Georgia, serif;
+  --font-label: "Atlas Barlow Condensed", "Arial Narrow", sans-serif;
+  font-family: var(--font-body);
+  color: #20242b;
+  background: var(--locke-cream);
+}
+body { color: #20242b; background: var(--locke-cream); }
+button, input, select, textarea { font-family: var(--font-body); }
+button, input, select, textarea, summary, a { accent-color: var(--locke-red); }
+button:focus-visible, a:focus-visible, summary:focus-visible,
+input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline-color: var(--locke-red);
+}
+::selection { color: white; background: var(--locke-blue); }
+
+/* Cream navigation, a strong blue rule and restrained red active states. */
+.masthead {
+  height: 91px;
+  background: var(--locke-cream);
+  border-top: 8px solid var(--locke-blue);
+  border-bottom: 1px solid var(--locke-blue);
+}
+.brand {
+  color: var(--locke-blue);
+  font-family: var(--font-display);
+  font-size: 21px;
+  font-weight: 700;
+  font-style: italic;
+  letter-spacing: -.7px;
+  gap: 10px;
+}
+.brand svg { stroke: var(--locke-blue); fill: var(--locke-red); }
+.edition { color: var(--locke-mid-blue); font-size: 11px; line-height: 1.5; }
+.view-switch { padding: 0; gap: 28px; background: transparent; border: 0; border-radius: 0; }
+.view-switch button {
+  font-family: var(--font-label);
+  font-size: 21px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: .25px;
+  border-radius: 0;
+  border-bottom: 3px solid transparent;
+  color: var(--locke-blue);
+  background: transparent;
+  padding: 13px 0 10px;
+  box-shadow: none;
+}
+.view-switch button[aria-selected=true] {
+  color: var(--locke-red);
+  border-bottom-color: var(--locke-red);
+  background: transparent;
+  box-shadow: none;
+}
+.view-switch button:hover { color: var(--locke-red); }
+main { padding-top: 24px; }
+
+/* The same editorial hierarchy on Atlas, Spectrums and Timeline. */
+h1, .spectrum-heading h1, .gene-heading h1, .history-heading h1 {
+  font-family: var(--font-display);
+  color: var(--locke-blue);
+  font-size: clamp(32px, 3.1vw, 44px);
+  font-weight: 700;
+  font-style: italic;
+  letter-spacing: -.9px;
+  line-height: 1.16;
+}
+.workspace-heading, .gene-heading { margin-top: 32px; margin-bottom: 25px; }
+.workspace-heading p, .gene-heading p { color: var(--muted); font-size: 14px; line-height: 1.7; }
+.eyebrow, .spectrum-heading .eyebrow, .gene-kicker,
+.inspector h3, .strip-heading h2, .map-topline, .spectrum-number,
+.gene-controls>label, .spectrum-legend-heading {
+  font-family: var(--font-label);
+  font-weight: 500;
+  text-transform: uppercase;
+  color: var(--locke-mid-blue);
+  letter-spacing: 1px;
+}
+.eyebrow, .spectrum-heading .eyebrow { font-size: 15px; }
+.inspector h2, .gene-inspector h2, .spectrum-inspector h2,
+.method h3, .history-inspector h2 {
+  font-family: var(--font-display);
+  color: var(--locke-blue);
+  font-weight: 400;
+  letter-spacing: -.3px;
+}
+.inspector h3, .strip-heading h2 { font-size: 16px; }
+.inspector p.body-copy { font-size: 14px; line-height: 1.8; }
+.reference-item strong { color: var(--locke-blue); font-size: 13px; }
+.reference-item small, .caveat, .tradition { color: var(--muted); }
+.source-links a, .gene-inspector summary { color: var(--locke-blue); text-decoration-color: var(--locke-red); text-underline-offset: 4px; }
+.source-links a:hover { color: var(--locke-red); }
+
+/* Squared controls and light editorial panels replace the rounded dashboard skin. */
+.timeline, .map-card, .inspector, .reference-item, .gene-chart-card,
+.gene-controls, .spectrum-selector, #spectrums-panel .spectrum-inspector {
+  border-color: var(--line);
+  border-radius: 0;
+  box-shadow: none;
+}
+.timeline, .gene-controls { background: var(--locke-pale-blue); border: 0; }
+.map-card, .inspector, .gene-chart-card, .spectrum-selector, .reference-item { background: white; }
+.map-topline, .inspector-header { color: var(--locke-mid-blue); }
+.map-topline, .map-foot, .gene-chart-top, .gene-scrubber { border-color: var(--line); }
+.count, .badge { border-radius: 0; background: transparent; }
+.count { border-color: var(--line); color: var(--muted); }
+.count span { color: var(--locke-blue); }
+.idea-mark { border-radius: 0; }
+.play, .workbook-button, .mode-toggle, .gene-button,
+.gene-detail-actions button, .gene-example button, .gene-open-atlas,
+.spectrum-edit-tools button, .spectrum-axis-actions button {
+  font-family: var(--font-label);
+  font-size: 16px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: .45px;
+  line-height: 1.3;
+  border-radius: 0;
+  border-color: var(--locke-blue);
+  color: var(--locke-blue);
+  background: white;
+  box-shadow: none;
+}
+.play:hover, .workbook-button:hover, .gene-button:hover { background: var(--locke-pale-blue); }
+.mode-toggle, .mode-toggle[aria-pressed=true], .workbook-button.primary,
+#workbook-export, .gene-open-atlas, #spectrums-panel .spectrum-edit-tools button.primary,
+#gene-play[aria-pressed=true] {
+  background: var(--locke-red);
+  color: white;
+  border-color: var(--locke-red);
+}
+.mode-toggle:hover, #workbook-export:hover, .gene-open-atlas:hover { background: #b70818; border-color: #b70818; }
+.workbook-tools { border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: transparent; padding-bottom: 17px; }
+.workbook-tools #mode-toggle { font-size: 16px; }
+#workbook-status, .workbook-tools p { color: var(--muted); }
+.edit-form input, .edit-form textarea, .gene-controls select,
+.spectrum-filters input, .spectrum-filters select,
+.spectrum-inspector input, .spectrum-inspector select, .spectrum-inspector textarea {
+  font-family: var(--font-body);
+  border-radius: 0;
+  border-color: #b6c0d1;
+  background: white;
+  color: var(--locke-blue);
+}
+.edit-form label, .spectrum-inspector label, .spectrum-inspector legend { color: var(--locke-blue); }
+.edit-form input:focus-visible, .edit-form textarea:focus-visible,
+#spectrums-panel input:focus-visible, #spectrums-panel select:focus-visible,
+#spectrums-panel textarea:focus-visible { outline-color: var(--locke-red); }
+.edit-actions button { border-radius: 0; }
+input[type=range]::-webkit-slider-runnable-track { background: linear-gradient(to right,var(--locke-blue) var(--progress),#bccbd9 var(--progress)); }
+input[type=range]::-webkit-slider-thumb { border-color: var(--locke-blue); }
+input[type=range]::-moz-range-progress { background: var(--locke-blue); }
+input[type=range]::-moz-range-thumb { border-color: var(--locke-blue); }
+.year-line output, .gene-scrubber output { color: var(--locke-blue); font-family: var(--font-display); font-weight: 400; }
+.timeline-ticks, .year-line span { color: var(--locke-mid-blue); }
+.timeline-ticks span:last-child { color: var(--locke-blue); }
+
+/* Atlas: restrained brand tints; the saved identity colors of objects remain distinct. */
+.q1 { background: #eaf0f8; }.q2 { background: var(--locke-cream); }
+.q3 { background: #f8eded; }.q4 { background: #f4f0e4; }
+.plot { border-color: #9dacc6; }
+.grid { background-image: linear-gradient(to right,#1232790d 1px,transparent 1px),linear-gradient(to bottom,#1232790d 1px,transparent 1px); }
+.cross { background: #8b9cb9; }
+.axis { color: var(--locke-blue); font-family: var(--font-label); font-size: 18px; font-weight: 500; }
+.quad-label { color: #687691; }
+.point-label { font-family: var(--font-body); font-size: 12px; color: var(--locke-blue); border-radius: 0; box-shadow: none; }
+.point-label small { font-size: 10px; }
+.reference-item { border-left: 3px solid var(--point-color); }
+.reference-item.active { background: var(--locke-cream); }
+.method { border-color: var(--line); }
+.method p { font-size: 14px; }
+
+/* Spectrums keep their open, centered composition and overlapping mounds. */
+#spectrums-panel { --accent: var(--locke-blue); }
+#spectrums-panel .spectrum-card { background: transparent; border: 0; border-radius: 0; box-shadow: none; }
+#spectrums-panel .spectrum-axis-title { font-family: var(--font-display); color: var(--locke-blue); font-size: 24px; font-weight: 400; letter-spacing: -.4px; }
+.spectrum-axis-end { color: var(--locke-blue); font-family: var(--font-label); font-weight: 500; font-size: 16px; }
+.spectrum-axis-note, .spectrum-fine, .spectrum-unplaced { color: var(--muted); }
+.spectrum-objects button { border-radius: 0; color: var(--locke-blue); background: transparent; }
+.spectrum-objects button[aria-pressed=true] { background: color-mix(in srgb,var(--spectrum-color) 9%,white); }
+.spectrum-selection-bar { border-color: var(--line); color: var(--locke-blue); }
+.spectrum-selection-bar button { color: var(--locke-red); }
+.spectrum-key { border-radius: 50%; }
+.spectrum-legend-heading { color: var(--locke-blue); font-size: 16px; }
+.spectrum-legend-heading span { font-family: var(--font-body); letter-spacing: 0; text-transform: none; }
+.spectrum-edit-tools { background: var(--locke-blue); border-radius: 0; box-shadow: none; }
+.spectrum-edit-tools button { background: var(--locke-cream); }
+.spectrum-inspector .spectrum-axis-actions button { font-size: 14px; }
+.spectrum-status { color: var(--locke-blue); }
+.spectrum-method-box summary { font-family: var(--font-label); font-size: 17px; color: var(--locke-blue); font-weight: 500; }
+#spectrums-panel .spectrum-unplaced button { border-radius: 0; background: white; }
+
+/* Timeline shares the same type, rules, colors and controls. */
+.gene-controls select { font-family: var(--font-body); font-size: 12px; }
+.gene-checks label, .gene-chart-top, .gene-chart-foot, .gene-method-box,
+.gene-kicker, .gene-level small, .gene-example p, .gene-relations small { color: var(--muted); }
+.gene-checks input { accent-color: var(--locke-red); }
+.gene-scroll svg { background: white; font-family: var(--font-body); }
+.gene-grid { stroke: #e4e9ef; }
+.gene-tick, .gene-baseline-label { fill: #62718a; }
+.gene-baseline { stroke: #8c9dba; }
+.gene-cursor { stroke: var(--locke-blue); }
+.gene-chart-top, .gene-chart-foot { background: var(--locke-cream); }
+.gene-zoom button { border-color: var(--line); border-radius: 0; background: white; color: var(--locke-blue); }
+.gene-chip { border-radius: 0; font-family: var(--font-body); font-size: 11px; background: white; }
+.gene-level, .gene-example { border-radius: 0; background: var(--locke-pale-blue); }
+.gene-relations button { border-radius: 0; border-color: var(--line); background: white; }
+.gene-relations button:hover { background: var(--locke-cream); border-color: var(--locke-blue); }
+.gene-example span { font-family: var(--font-label); color: var(--locke-mid-blue); font-size: 14px; }
+.gene-method-box { border-color: var(--line); }
+.gene-method-box summary { font-family: var(--font-label); font-size: 17px; color: var(--locke-blue); font-weight: 500; }
+.gene-inspector .body-copy { font-family: var(--font-body); }
+footer { color: var(--locke-mid-blue); border-top: 3px solid var(--locke-blue); padding-top: 24px; margin-top: 36px; }
+footer span:first-child { font-family: var(--font-label); font-size: 16px; letter-spacing: 1px; font-weight: 500; color: var(--locke-blue); }
+.load-warning { color: #a00816; border-color: var(--locke-red); }
+
+@media(max-width:1100px) {
+  .brand { font-size: 18px; }
+  .view-switch { gap: 21px; }
+  .view-switch button { font-size: 20px; }
+  .spectrum-axis-end { font-size: 14px; }
+}
+@media(max-width:800px) {
+  .masthead { height: auto; min-height: 96px; padding-top: 13px; padding-bottom: 7px; }
+  .masthead .brand { grid-column: 1 / -1; grid-row: 1; justify-self: center; font-size: 22px; }
+  .masthead .mast-actions { display: none; }
+  .masthead .view-switch { grid-column: 1 / -1; grid-row: 2; gap: 32px; }
+  .view-switch button { padding: 6px 0 7px; font-size: 20px; }
+  .workspace-heading, .gene-heading { margin-top: 26px; }
+  h1, .spectrum-heading h1, .gene-heading h1, .history-heading h1 { font-size: 32px; }
+  .spectrum-heading .workbook-button, .gene-heading>.gene-button { font-size: 14px; }
+  #spectrums-panel .spectrum-axis-title { font-size: 21px; }
+  .spectrum-axis-end { font-size: 13px; }
+  .workbook-tools #mode-toggle, .workbook-button { font-size: 14px; }
+  .inspector h2, .gene-inspector h2 { font-size: 25px; }
+}
+@media(max-width:450px) {
+  .brand svg { width: 25px; height: 25px; }
+  .view-switch button { font-size: 19px; }
+  .workspace-heading { gap: 12px; }
+  .spectrum-heading h1 { font-size: 29px; }
+  .spectrum-axis-end { font-size: 12px; }
+}
+.edit-actions button, .delete-entry {
+  font-family: var(--font-label);
+  font-weight: 500;
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: .45px;
+  border-radius: 0;
+  background: white;
+  color: var(--locke-blue);
+  border-color: var(--locke-blue);
+}
+.edit-actions button.primary { background: var(--locke-red); color: white; border-color: var(--locke-red); }
+.delete-entry { color: var(--locke-red); border-color: var(--locke-red); }
+.delete-entry:hover { background: #fbebeb; }
+
+/* Abbreviation markers stay anchored when their hover labels appear. */
+.plot.compact-points .point,
+.plot.compact-points .point.label-left {
+  width: 37px;
+  height: 37px;
+  padding: 6px;
+  flex-direction: row;
+  transform: translate(-18.5px,-18.5px);
+}
+.plot.compact-points .point .point-label {
+  display: none;
+  position: absolute;
+  left: calc(100% + 6px);
+  top: 50%;
+  transform: translateY(-50%);
+  width: max-content;
+  max-width: 230px;
+  white-space: normal;
+  pointer-events: none;
+}
+.plot.compact-points .point.label-left .point-label {
+  left: auto;
+  right: calc(100% + 6px);
+}
+.plot.compact-points .point:hover .point-label,
+.plot.compact-points .point:focus-visible .point-label {
+  display: block;
+  color: var(--locke-blue);
+  background: white;
+  border-radius: 0;
+  box-shadow: 0 2px 9px #12327920;
+}
+/* An introductory layer shared by all three views. */
+.atlas-start { display:flex; align-items:center; gap:28px; margin:18px 0 28px; padding:18px 22px; border-left:4px solid var(--locke-red); background:#f0f3f8; font-size:13px; line-height:1.7; }
+.atlas-start>div { min-width:240px; } .atlas-start strong { display:block; font:20px var(--font-display); margin-top:5px; }.atlas-start p{margin:0;flex:1}.atlas-start a{font-size:12px;white-space:nowrap;color:var(--locke-blue);font-weight:700}
+.comparison-presets {display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:18px 0}.comparison-presets>span{font-size:12px;font-weight:700;margin-right:8px}.comparison-presets button{background:#fff;border:1px solid #c7d0df;border-radius:4px;padding:9px 12px;font-size:12px;color:var(--locke-blue)}.comparison-presets button:hover{background:#e7edf7}
+.spectrum-reasons{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;padding:18px 0 5px;border-top:1px solid var(--locke-rule);margin-top:18px}.spectrum-reason strong{display:block;border-left:3px solid var(--spectrum-color);padding-left:9px;font-size:13px;color:var(--locke-blue)}.spectrum-reason p{font-size:13px;line-height:1.75;margin:9px 0}.spectrum-reason small{color:#596277;font-size:11px}.spectrum-reason-sources a{display:block;font-size:10px;line-height:1.6;margin-top:5px;color:#415b94}.spectrum-reason-details{margin-top:16px}.spectrum-reason-details summary{font-weight:700;font-size:12px;cursor:pointer}
+.atlas-reading{margin:64px 0 30px;border-top:3px solid var(--locke-blue);padding-top:30px;scroll-margin-top:20px}.reading-heading h2{font:32px var(--font-display);color:var(--locke-blue);margin:12px 0}.reading-heading p,.reading-note{max-width:800px;font-size:14px;line-height:1.8}.atlas-questions{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0}.atlas-questions details,.context-story{border:1px solid var(--locke-rule);background:#fff;padding:18px 20px;align-self:start}.atlas-questions summary,.context-story summary{font-weight:700;font-size:14px;color:var(--locke-blue);cursor:pointer}.atlas-questions p,.context-story p{font-size:14px;line-height:1.85}.context-story{margin-bottom:28px}.context-story ol{padding-left:24px;max-width:850px}.context-story li{padding:8px}.context-story strong{color:var(--locke-blue)}.reading-group{border-bottom:1px solid var(--locke-rule)}.reading-group>summary{padding:18px 4px;cursor:pointer;font:21px var(--font-display);color:var(--locke-blue)}.reading-group>summary span{font:11px var(--font-body);color:var(--muted);margin-left:10px}.reading-items{display:grid;grid-template-columns:1fr 1fr;gap:0 32px;padding:0 12px 22px}.reading-items article{border-top:1px solid #e2e5e9;padding:18px 0}.reading-kind{font:11px var(--font-label);text-transform:uppercase;letter-spacing:.8px;color:#9c3d43}.reading-items h4{font-size:15px;line-height:1.6;margin:8px 0}.reading-items h4 a{color:var(--locke-blue)}.reading-items p{font-size:13px;line-height:1.8}.reading-items .reading-byline{font-size:11px;color:#596277}.chronology-milestone-note{font-size:12px;line-height:1.65;color:#4c5768;margin-top:10px;display:block;font-weight:400}.gene-milestones{margin:20px 0}.gene-milestones li{margin:14px 0;line-height:1.8;font-size:13px}.gene-milestones strong{display:block;color:var(--locke-blue)}
+@media(max-width:800px){.atlas-start{display:block}.atlas-start p{margin:14px 0}.atlas-questions,.reading-items{grid-template-columns:1fr}.spectrum-reasons{grid-template-columns:1fr}.comparison-presets{align-items:stretch}.comparison-presets>span{width:100%}.reading-heading h2{font-size:26px}}
+
+#workbook-export { display: inline-block; text-decoration: none; }
