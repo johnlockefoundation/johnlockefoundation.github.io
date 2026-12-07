@@ -372,6 +372,9 @@ def source_card(title, copy, references, id_value=""):
     return f'<section class="panel panelpad"{ident}><h3>{escape(title)}</h3><p>{escape(copy)}</p>{link_list(*references)}</section>'
 
 county_notes = [
+    ("Total reported child care slots", scca["slotSupply"]["description"] + " Snapshot dated " + scca["slotSupply"]["date"] + ". Figures are the county layer’s Total Spaces field. Head Start and NC Pre-K measures are reported separately and may overlap with these spaces.", [
+        ("NC Child Care Resource and Referral supply map", scca["slotSupply"]["url"]), ("County data layer", scca["slotSupply"]["dataUrl"]),
+    ]),
     ("SCCA participation, payments and allocation", scca["note"], [
         ("Revised October 2026 report", scca["url"]), ("Children paid, served and waitlists · pp. 21–22", scca["url"] + "#page=21"), ("Expenditure report archive", scca["archive"]),
         ("Funding authorizations", allocation_archive), ("FY 2025–26 subsidy fact sheets", fact_sheets)
@@ -430,10 +433,11 @@ with (DIST / "nc-child-care-county-data.csv").open("w", newline="", encoding="ut
         ("earlyHeadStart", "Early Head Start funded slots at listed sites, Sep 23 2026"),
         ("headStartUnknownSlots", "Head Start all types funded slots at sites with unreported status, Sep 23 2026"),
         ("idea", "IDEA preschool known children, Dec 2024"), ("ideaSuppressed", "IDEA preschool suppressed districts, Dec 2024"),
+        ("totalSpaces", "Total reported child care slots, Dec 6 2026"),
         ("providers", "Licensed programs, Mar 2026"), ("enrollment", "Licensed program enrollment, Mar 2026"),
         ("staff", "Licensed program staff, Mar 2026"), ("coverage", "SCCA served as fraction of estimated eligible, May 2026"),
     ]
-    csv = writer(f)
+    csv = writer(f, lineterminator="\n")
     csv.writerow([name for key, name in columns])
     for row in counties:
         csv.writerow([row.get(key) for key, name in columns])

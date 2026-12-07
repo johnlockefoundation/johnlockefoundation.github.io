@@ -37,6 +37,7 @@ function getMetrics(report) {
     headStart: dataItem("Head Start preschool funded slots", locations, slotNote, [1, 50, 150, 300], number, sharedLinks.headStart),
     earlyHeadStart: dataItem("Early Head Start funded slots", locations, slotNote, [1, 30, 70, 150], number, sharedLinks.headStart),
     idea: dataItem("Preschool special education child count", "December 2024 public report", "Reported counts by traditional public school unit, mapped to county. The display marks partial counts as lower bounds where some district numbers are suppressed.", [25, 75, 150, 300], number, sharedLinks.idea),
+    totalSpaces: dataItem("Total reported child care slots", report.slotSupply.date, report.slotSupply.description, [500, 1500, 4000, 10000], number, ["NC Child Care Resource and Referral supply map", report.slotSupply.url]),
     providers: dataItem("Licensed child care programs", license, "Count of reported licensed centers and family child care homes.", [10, 25, 50, 100], number, sharedLinks.license),
     enrollment: dataItem("Licensed child care enrollment", license, "Children enrolled in reported licensed programs across all ages. Enrollment figures describe attendance rolls.", [250, 750, 1800, 4000], number, sharedLinks.license),
     staff: dataItem("Licensed child care staff", license, "Staff at reported licensed programs.", [50, 120, 300, 750], number, sharedLinks.license),
@@ -236,6 +237,7 @@ async function initMap() {
     detail.innerHTML = "<h2>" + row.county + " County</h2>" +
       '<div class="countyfigure"><p>' + definition.label + '</p><strong class="number">' + metricDisplay(row) +
       '</strong><p class="meta">' + definition.date + "</p></div>" +
+      (metric === "totalSpaces" ? "" : factsList([["Total reported child care slots · " + metrics.totalSpaces.date, fmt(row.totalSpaces)]])) +
       "<h3>SCCA summary</h3>" + factsList(details) +
       '<a class="textlink" href="rates.html?county=' + encodeURIComponent(row.county) + '">See subsidy rates for ' + row.county + "</a>";
   }

@@ -32,7 +32,8 @@
       "providers": 79,
       "enrollment": 3278,
       "staff": 534,
-      "coverage": 0.14104164302734595
+      "coverage": 0.14104164302734595,
+      "totalSpaces": 4034
     },
     {
       "county": "Alexander",
@@ -51,7 +52,8 @@
       "providers": 19,
       "enrollment": 805,
       "staff": 153,
-      "coverage": 0.11139729555698648
+      "coverage": 0.11139729555698648,
+      "totalSpaces": 912
     },
     {
       "county": "Alleghany",
@@ -70,7 +72,8 @@
       "providers": 7,
       "enrollment": 195,
       "staff": 34,
-      "coverage": 0.08108108108108109
+      "coverage": 0.08108108108108109,
+      "totalSpaces": 218
     },
     {
       "county": "Anson",
@@ -89,7 +92,8 @@
       "providers": 21,
       "enrollment": 353,
       "staff": 68,
-      "coverage": 0.24228028503562946
+      "coverage": 0.24228028503562946,
+      "totalSpaces": 770
     },
     {
       "county": "Ashe",
@@ -108,7 +112,8 @@
       "providers": 8,
       "enrollment": 369,
       "staff": 72,
-      "coverage": 0.17048710601719197
+      "coverage": 0.17048710601719197,
+      "totalSpaces": 418
     },
     {
       "county": "Avery",
@@ -127,7 +132,8 @@
       "providers": 11,
       "enrollment": 273,
       "staff": 58,
-      "coverage": 0.12919463087248323
+      "coverage": 0.12919463087248323,
+      "totalSpaces": 289
     },
     {
       "county": "Beaufort",
@@ -146,7 +152,8 @@
       "providers": 22,
       "enrollment": 947,
       "staff": 181,
-      "coverage": 0.23768366464995677
+      "coverage": 0.23768366464995677,
+      "totalSpaces": 1086
     },
     {
       "county": "Bertie",
@@ -165,7 +172,8 @@
       "providers": 15,
       "enrollment": 259,
       "staff": 53,
-      "coverage": 0.1430062630480167
+      "coverage": 0.1430062630480167,
+      "totalSpaces": 531
     },
     {
       "county": "Bladen",
@@ -184,7 +192,8 @@
       "providers": 24,
       "enrollment": 723,
       "staff": 111,
-      "coverage": 0.1241631162507608
+      "coverage": 0.1241631162507608,
+      "totalSpaces": 1013
     },
     {
       "county": "Brunswick",
@@ -203,7 +212,8 @@
       "providers": 20,
       "enrollment": 1533,
       "staff": 239,
-      "coverage": 0.17080045095828636
+      "coverage": 0.17080045095828636,
+      "totalSpaces": 1665
     },
     {
       "county": "Buncombe",
@@ -222,7 +232,8 @@
       "providers": 105,
       "enrollment": 4715,
       "staff": 1017,
-      "coverage": 0.11786542923433875
+      "coverage": 0.11786542923433875,
+      "totalSpaces": 7896
     },
     {
       "county": "Burke",
@@ -241,7 +252,8 @@
       "providers": 41,
       "enrollment": 1722,
       "staff": 408,
-      "coverage": 0.09126551949466347
+      "coverage": 0.09126551949466347,
+      "totalSpaces": 2217
     },
     {
       "county": "Cabarrus",
@@ -260,7 +272,8 @@
       "providers": 90,
       "enrollment": 5389,
       "staff": 1003,
-      "coverage": 0.12089853609288238
+      "coverage": 0.12089853609288238,
+      "totalSpaces": 9284
     },
     {
       "county": "Caldwell",
@@ -279,7 +292,8 @@
       "providers": 47,
       "enrollment": 1402,
       "staff": 270,
-      "coverage": 0.1791988756148981
+      "coverage": 0.1791988756148981,
+      "totalSpaces": 2496
     },
     {
       "county": "Camden",
@@ -298,7 +312,8 @@
       "providers": 3,
       "enrollment": 146,
       "staff": 21,
-      "coverage": 0.009433962264150943
+      "coverage": 0.009433962264150943,
+      "totalSpaces": 146
     },
     {
       "county": "Carteret",
@@ -317,7 +332,8 @@
       "providers": 23,
       "enrollment": 933,
       "staff": 155,
-      "coverage": 0.11239368165249089
+      "coverage": 0.11239368165249089,
+      "totalSpaces": 1141
     },
     {
       "county": "Caswell",
@@ -336,7 +352,8 @@
       "providers": 9,
       "enrollment": 202,
       "staff": 34,
-      "coverage": 0.11228070175438597
+      "coverage": 0.11228070175438597,
+      "totalSpaces": 314
     },
     {
       "county": "Catawba",
@@ -355,7 +372,8 @@
       "providers": 90,
       "enrollment": 4153,
       "staff": 757,
-      "coverage": 0.10956201499408129
+      "coverage": 0.10956201499408129,
+      "totalSpaces": 5919
     },
     {
       "county": "Chatham",
@@ -374,7 +392,8 @@
       "providers": 44,
       "enrollment": 1520,
       "staff": 242,
-      "coverage": 0.08142589118198874
+      "coverage": 0.08142589118198874,
+      "totalSpaces": 2196
     },
     {
       "county": "Cherokee",
@@ -393,7 +412,8 @@
       "providers": 13,
       "enrollment": 351,
       "staff": 84,
-      "coverage": 0.11585365853658537
+      "coverage": 0.11585365853658537,
+      "totalSpaces": 585
     },
     {
       "county": "Chowan",
@@ -412,7 +432,8 @@
       "providers": 10,
       "enrollment": 376,
       "staff": 66,
-      "coverage": 0.13740458015267176
+      "coverage": 0.13740458015267176,
+      "totalSpaces": 523
     },
     {
       "county": "Clay",
@@ -431,7 +452,8 @@
       "providers": 5,
       "enrollment": 214,
       "staff": 42,
-      "coverage": 0.19714285714285715
+      "coverage": 0.19714285714285715,
+      "totalSpaces": 367
     },
     {
       "county": "Cleveland",
@@ -450,7 +472,8 @@
       "providers": 57,
       "enrollment": 1853,
       "staff": 363,
-      "coverage": 0.13348904060366512
+      "coverage": 0.13348904060366512,
+      "totalSpaces": 1887
     },
     {
       "county": "Columbus",
@@ -469,7 +492,8 @@
       "providers": 34,
       "enrollment": 1385,
       "staff": 226,
-      "coverage": 0.15571205007824726
+      "coverage": 0.15571205007824726,
+      "totalSpaces": 1594
     },
     {
       "county": "Craven",
@@ -488,7 +512,8 @@
       "providers": 45,
       "enrollment": 1705,
       "staff": 314,
-      "coverage": 0.09721677773422187
+      "coverage": 0.09721677773422187,
+      "totalSpaces": 1594
     },
     {
       "county": "Cumberland",
@@ -507,7 +532,8 @@
       "providers": 263,
       "enrollment": 9080,
       "staff": 1380,
-      "coverage": 0.14275885792913656
+      "coverage": 0.14275885792913656,
+      "totalSpaces": 11171
     },
     {
       "county": "Currituck",
@@ -526,7 +552,8 @@
       "providers": 14,
       "enrollment": 257,
       "staff": 53,
-      "coverage": 0.04399524375743163
+      "coverage": 0.04399524375743163,
+      "totalSpaces": 364
     },
     {
       "county": "Dare",
@@ -545,7 +572,8 @@
       "providers": 22,
       "enrollment": 592,
       "staff": 90,
-      "coverage": 0.06955736224028906
+      "coverage": 0.06955736224028906,
+      "totalSpaces": 1143
     },
     {
       "county": "Davidson",
@@ -564,7 +592,8 @@
       "providers": 65,
       "enrollment": 2646,
       "staff": 483,
-      "coverage": 0.06752858211347366
+      "coverage": 0.06752858211347366,
+      "totalSpaces": 3606
     },
     {
       "county": "Davie",
@@ -583,7 +612,8 @@
       "providers": 16,
       "enrollment": 653,
       "staff": 120,
-      "coverage": 0.06302521008403361
+      "coverage": 0.06302521008403361,
+      "totalSpaces": 643
     },
     {
       "county": "Duplin",
@@ -602,7 +632,8 @@
       "providers": 40,
       "enrollment": 1260,
       "staff": 193,
-      "coverage": 0.15080942913944903
+      "coverage": 0.15080942913944903,
+      "totalSpaces": 1630
     },
     {
       "county": "Durham",
@@ -621,7 +652,8 @@
       "providers": 229,
       "enrollment": 7583,
       "staff": 1387,
-      "coverage": 0.1324983115368085
+      "coverage": 0.1324983115368085,
+      "totalSpaces": 10323
     },
     {
       "county": "Edgecombe",
@@ -640,7 +672,8 @@
       "providers": 35,
       "enrollment": 956,
       "staff": 165,
-      "coverage": 0.19605077574047955
+      "coverage": 0.19605077574047955,
+      "totalSpaces": 1073
     },
     {
       "county": "Forsyth",
@@ -659,7 +692,8 @@
       "providers": 155,
       "enrollment": 6332,
       "staff": 999,
-      "coverage": 0.1001266784899924
+      "coverage": 0.1001266784899924,
+      "totalSpaces": 8949
     },
     {
       "county": "Franklin",
@@ -678,7 +712,8 @@
       "providers": 24,
       "enrollment": 917,
       "staff": 125,
-      "coverage": 0.1360099595393713
+      "coverage": 0.1360099595393713,
+      "totalSpaces": 1009
     },
     {
       "county": "Gaston",
@@ -697,7 +732,8 @@
       "providers": 85,
       "enrollment": 4385,
       "staff": 788,
-      "coverage": 0.1233661593554163
+      "coverage": 0.1233661593554163,
+      "totalSpaces": 4692
     },
     {
       "county": "Gates",
@@ -716,7 +752,8 @@
       "providers": 8,
       "enrollment": 137,
       "staff": 27,
-      "coverage": 0.06930693069306931
+      "coverage": 0.06930693069306931,
+      "totalSpaces": 195
     },
     {
       "county": "Graham",
@@ -735,7 +772,8 @@
       "providers": 7,
       "enrollment": 163,
       "staff": 52,
-      "coverage": 0.14285714285714285
+      "coverage": 0.14285714285714285,
+      "totalSpaces": 264
     },
     {
       "county": "Granville",
@@ -754,7 +792,8 @@
       "providers": 42,
       "enrollment": 1222,
       "staff": 183,
-      "coverage": 0.15267507612005218
+      "coverage": 0.15267507612005218,
+      "totalSpaces": 1754
     },
     {
       "county": "Greene",
@@ -773,7 +812,8 @@
       "providers": 13,
       "enrollment": 560,
       "staff": 93,
-      "coverage": 0.1517931609674729
+      "coverage": 0.1517931609674729,
+      "totalSpaces": 618
     },
     {
       "county": "Guilford",
@@ -792,7 +832,8 @@
       "providers": 313,
       "enrollment": 12843,
       "staff": 2015,
-      "coverage": 0.1547628601235856
+      "coverage": 0.1547628601235856,
+      "totalSpaces": 15920
     },
     {
       "county": "Halifax",
@@ -811,7 +852,8 @@
       "providers": 36,
       "enrollment": 866,
       "staff": 171,
-      "coverage": 0.12160868177465688
+      "coverage": 0.12160868177465688,
+      "totalSpaces": 962
     },
     {
       "county": "Harnett",
@@ -830,7 +872,8 @@
       "providers": 75,
       "enrollment": 2273,
       "staff": 390,
-      "coverage": 0.11065573770491803
+      "coverage": 0.11065573770491803,
+      "totalSpaces": 3305
     },
     {
       "county": "Haywood",
@@ -849,7 +892,8 @@
       "providers": 32,
       "enrollment": 1213,
       "staff": 255,
-      "coverage": 0.17979062357760583
+      "coverage": 0.17979062357760583,
+      "totalSpaces": 2041
     },
     {
       "county": "Henderson",
@@ -868,7 +912,8 @@
       "providers": 56,
       "enrollment": 1864,
       "staff": 348,
-      "coverage": 0.10394842868654311
+      "coverage": 0.10394842868654311,
+      "totalSpaces": 4173
     },
     {
       "county": "Hertford",
@@ -887,7 +932,8 @@
       "providers": 16,
       "enrollment": 500,
       "staff": 86,
-      "coverage": 0.1805084745762712
+      "coverage": 0.1805084745762712,
+      "totalSpaces": 712
     },
     {
       "county": "Hoke",
@@ -906,7 +952,8 @@
       "providers": 40,
       "enrollment": 1257,
       "staff": 218,
-      "coverage": 0.11032689450222882
+      "coverage": 0.11032689450222882,
+      "totalSpaces": 2118
     },
     {
       "county": "Hyde",
@@ -925,7 +972,8 @@
       "providers": 3,
       "enrollment": 30,
       "staff": 7,
-      "coverage": 0
+      "coverage": 0,
+      "totalSpaces": 68
     },
     {
       "county": "Iredell",
@@ -944,7 +992,8 @@
       "providers": 79,
       "enrollment": 3132,
       "staff": 553,
-      "coverage": 0.09748786754210677
+      "coverage": 0.09748786754210677,
+      "totalSpaces": 4821
     },
     {
       "county": "Jackson",
@@ -963,7 +1012,8 @@
       "providers": 17,
       "enrollment": 462,
       "staff": 130,
-      "coverage": 0.0753262158956109
+      "coverage": 0.0753262158956109,
+      "totalSpaces": 771
     },
     {
       "county": "Johnston",
@@ -982,7 +1032,8 @@
       "providers": 91,
       "enrollment": 5002,
       "staff": 887,
-      "coverage": 0.11730177955837137
+      "coverage": 0.11730177955837137,
+      "totalSpaces": 6455
     },
     {
       "county": "Jones",
@@ -1001,7 +1052,8 @@
       "providers": 5,
       "enrollment": 122,
       "staff": 17,
-      "coverage": 0.1261595547309833
+      "coverage": 0.1261595547309833,
+      "totalSpaces": 140
     },
     {
       "county": "Lee",
@@ -1020,7 +1072,8 @@
       "providers": 33,
       "enrollment": 1541,
       "staff": 317,
-      "coverage": 0.09990300678952474
+      "coverage": 0.09990300678952474,
+      "totalSpaces": 2511
     },
     {
       "county": "Lenoir",
@@ -1039,7 +1092,8 @@
       "providers": 31,
       "enrollment": 1196,
       "staff": 217,
-      "coverage": 0.12895631702851165
+      "coverage": 0.12895631702851165,
+      "totalSpaces": 1366
     },
     {
       "county": "Lincoln",
@@ -1058,7 +1112,8 @@
       "providers": 40,
       "enrollment": 1615,
       "staff": 371,
-      "coverage": 0.09448818897637795
+      "coverage": 0.09448818897637795,
+      "totalSpaces": 1815
     },
     {
       "county": "Macon",
@@ -1077,7 +1132,8 @@
       "providers": 18,
       "enrollment": 645,
       "staff": 189,
-      "coverage": 0.09268004722550177
+      "coverage": 0.09268004722550177,
+      "totalSpaces": 1418
     },
     {
       "county": "Madison",
@@ -1096,7 +1152,8 @@
       "providers": 9,
       "enrollment": 193,
       "staff": 49,
-      "coverage": 0.07175925925925926
+      "coverage": 0.07175925925925926,
+      "totalSpaces": 317
     },
     {
       "county": "Martin",
@@ -1115,7 +1172,8 @@
       "providers": 12,
       "enrollment": 486,
       "staff": 95,
-      "coverage": 0.33213644524236985
+      "coverage": 0.33213644524236985,
+      "totalSpaces": 754
     },
     {
       "county": "McDowell",
@@ -1134,7 +1192,8 @@
       "providers": 27,
       "enrollment": 739,
       "staff": 177,
-      "coverage": 0.07320319432120674
+      "coverage": 0.07320319432120674,
+      "totalSpaces": 1107
     },
     {
       "county": "Mecklenburg",
@@ -1153,7 +1212,8 @@
       "providers": 532,
       "enrollment": 26249,
       "staff": 4877,
-      "coverage": 0.11406073280553125
+      "coverage": 0.11406073280553125,
+      "totalSpaces": 50040
     },
     {
       "county": "Mitchell",
@@ -1172,7 +1232,8 @@
       "providers": 7,
       "enrollment": 238,
       "staff": 42,
-      "coverage": 0.10070257611241218
+      "coverage": 0.10070257611241218,
+      "totalSpaces": 215
     },
     {
       "county": "Montgomery",
@@ -1191,7 +1252,8 @@
       "providers": 13,
       "enrollment": 424,
       "staff": 67,
-      "coverage": 0.12078651685393259
+      "coverage": 0.12078651685393259,
+      "totalSpaces": 656
     },
     {
       "county": "Moore",
@@ -1210,7 +1272,8 @@
       "providers": 63,
       "enrollment": 1796,
       "staff": 367,
-      "coverage": 0.09807572936064556
+      "coverage": 0.09807572936064556,
+      "totalSpaces": 2663
     },
     {
       "county": "Nash",
@@ -1229,7 +1292,8 @@
       "providers": 54,
       "enrollment": 1942,
       "staff": 298,
-      "coverage": 0.11605307419173987
+      "coverage": 0.11605307419173987,
+      "totalSpaces": 1938
     },
     {
       "county": "New Hanover",
@@ -1248,7 +1312,8 @@
       "providers": 75,
       "enrollment": 4740,
       "staff": 856,
-      "coverage": 0.09684684684684684
+      "coverage": 0.09684684684684684,
+      "totalSpaces": 5714
     },
     {
       "county": "Northampton",
@@ -1267,7 +1332,8 @@
       "providers": 14,
       "enrollment": 299,
       "staff": 69,
-      "coverage": 0.17097170971709716
+      "coverage": 0.17097170971709716,
+      "totalSpaces": 455
     },
     {
       "county": "Onslow",
@@ -1286,7 +1352,8 @@
       "providers": 57,
       "enrollment": 3390,
       "staff": 493,
-      "coverage": 0.0428479381443299
+      "coverage": 0.0428479381443299,
+      "totalSpaces": 3696
     },
     {
       "county": "Orange",
@@ -1305,7 +1372,8 @@
       "providers": 87,
       "enrollment": 3914,
       "staff": 600,
-      "coverage": 0.20606694560669456
+      "coverage": 0.20606694560669456,
+      "totalSpaces": 5874
     },
     {
       "county": "Pamlico",
@@ -1324,7 +1392,8 @@
       "providers": 7,
       "enrollment": 225,
       "staff": 59,
-      "coverage": 0.11733333333333333
+      "coverage": 0.11733333333333333,
+      "totalSpaces": 273
     },
     {
       "county": "Pasquotank",
@@ -1343,7 +1412,8 @@
       "providers": 26,
       "enrollment": 932,
       "staff": 186,
-      "coverage": 0.16869009584664538
+      "coverage": 0.16869009584664538,
+      "totalSpaces": 1443
     },
     {
       "county": "Pender",
@@ -1362,7 +1432,8 @@
       "providers": 32,
       "enrollment": 1244,
       "staff": 264,
-      "coverage": 0.10687311178247734
+      "coverage": 0.10687311178247734,
+      "totalSpaces": 1359
     },
     {
       "county": "Perquimans",
@@ -1381,7 +1452,8 @@
       "providers": 5,
       "enrollment": 173,
       "staff": 24,
-      "coverage": 0.10569105691056911
+      "coverage": 0.10569105691056911,
+      "totalSpaces": 168
     },
     {
       "county": "Person",
@@ -1400,7 +1472,8 @@
       "providers": 35,
       "enrollment": 765,
       "staff": 130,
-      "coverage": 0.11008729388942774
+      "coverage": 0.11008729388942774,
+      "totalSpaces": 1206
     },
     {
       "county": "Pitt",
@@ -1419,7 +1492,8 @@
       "providers": 99,
       "enrollment": 4822,
       "staff": 841,
-      "coverage": 0.18739542665923034
+      "coverage": 0.18739542665923034,
+      "totalSpaces": 5559
     },
     {
       "county": "Polk",
@@ -1438,7 +1512,8 @@
       "providers": 6,
       "enrollment": 185,
       "staff": 41,
-      "coverage": 0.08849557522123894
+      "coverage": 0.08849557522123894,
+      "totalSpaces": 377
     },
     {
       "county": "Randolph",
@@ -1457,7 +1532,8 @@
       "providers": 48,
       "enrollment": 2507,
       "staff": 463,
-      "coverage": 0.115
+      "coverage": 0.115,
+      "totalSpaces": 2681
     },
     {
       "county": "Richmond",
@@ -1476,7 +1552,8 @@
       "providers": 23,
       "enrollment": 966,
       "staff": 134,
-      "coverage": 0.1392320534223706
+      "coverage": 0.1392320534223706,
+      "totalSpaces": 1673
     },
     {
       "county": "Robeson",
@@ -1495,7 +1572,8 @@
       "providers": 95,
       "enrollment": 3670,
       "staff": 601,
-      "coverage": 0.17076517150395779
+      "coverage": 0.17076517150395779,
+      "totalSpaces": 5987
     },
     {
       "county": "Rockingham",
@@ -1514,7 +1592,8 @@
       "providers": 50,
       "enrollment": 1713,
       "staff": 277,
-      "coverage": 0.10972222222222222
+      "coverage": 0.10972222222222222,
+      "totalSpaces": 2485
     },
     {
       "county": "Rowan",
@@ -1533,7 +1612,8 @@
       "providers": 48,
       "enrollment": 2011,
       "staff": 456,
-      "coverage": 0.1005624914254356
+      "coverage": 0.1005624914254356,
+      "totalSpaces": 3008
     },
     {
       "county": "Rutherford",
@@ -1552,7 +1632,8 @@
       "providers": 25,
       "enrollment": 796,
       "staff": 176,
-      "coverage": 0.08540685944855414
+      "coverage": 0.08540685944855414,
+      "totalSpaces": 1291
     },
     {
       "county": "Sampson",
@@ -1571,7 +1652,8 @@
       "providers": 38,
       "enrollment": 1441,
       "staff": 228,
-      "coverage": 0.08500222518914108
+      "coverage": 0.08500222518914108,
+      "totalSpaces": 1702
     },
     {
       "county": "Scotland",
@@ -1590,7 +1672,8 @@
       "providers": 25,
       "enrollment": 883,
       "staff": 183,
-      "coverage": 0.22461170848267623
+      "coverage": 0.22461170848267623,
+      "totalSpaces": 1534
     },
     {
       "county": "Stanly",
@@ -1609,7 +1692,8 @@
       "providers": 28,
       "enrollment": 1371,
       "staff": 169,
-      "coverage": 0.15443478260869564
+      "coverage": 0.15443478260869564,
+      "totalSpaces": 1730
     },
     {
       "county": "Stokes",
@@ -1628,7 +1712,8 @@
       "providers": 15,
       "enrollment": 571,
       "staff": 76,
-      "coverage": 0.0881399870382372
+      "coverage": 0.0881399870382372,
+      "totalSpaces": 617
     },
     {
       "county": "Surry",
@@ -1647,7 +1732,8 @@
       "providers": 36,
       "enrollment": 1477,
       "staff": 202,
-      "coverage": 0.1267233792901144
+      "coverage": 0.1267233792901144,
+      "totalSpaces": 1653
     },
     {
       "county": "Swain",
@@ -1666,7 +1752,8 @@
       "providers": 8,
       "enrollment": 378,
       "staff": 90,
-      "coverage": 0.06114130434782609
+      "coverage": 0.06114130434782609,
+      "totalSpaces": 389
     },
     {
       "county": "Transylvania",
@@ -1685,7 +1772,8 @@
       "providers": 8,
       "enrollment": 236,
       "staff": 62,
-      "coverage": 0.0718475073313783
+      "coverage": 0.0718475073313783,
+      "totalSpaces": 444
     },
     {
       "county": "Tyrrell",
@@ -1704,7 +1792,8 @@
       "providers": 3,
       "enrollment": 120,
       "staff": 21,
-      "coverage": 0.01762114537444934
+      "coverage": 0.01762114537444934,
+      "totalSpaces": 145
     },
     {
       "county": "Union",
@@ -1723,7 +1812,8 @@
       "providers": 74,
       "enrollment": 4920,
       "staff": 699,
-      "coverage": 0.08045018757815757
+      "coverage": 0.08045018757815757,
+      "totalSpaces": 8884
     },
     {
       "county": "Vance",
@@ -1742,7 +1832,8 @@
       "providers": 45,
       "enrollment": 1060,
       "staff": 184,
-      "coverage": 0.1274564851207187
+      "coverage": 0.1274564851207187,
+      "totalSpaces": 1215
     },
     {
       "county": "Wake",
@@ -1761,7 +1852,8 @@
       "providers": 465,
       "enrollment": 27369,
       "staff": 5173,
-      "coverage": 0.17198615650836377
+      "coverage": 0.17198615650836377,
+      "totalSpaces": 31747
     },
     {
       "county": "Warren",
@@ -1780,7 +1872,8 @@
       "providers": 11,
       "enrollment": 163,
       "staff": 25,
-      "coverage": 0.13209393346379647
+      "coverage": 0.13209393346379647,
+      "totalSpaces": 256
     },
     {
       "county": "Washington",
@@ -1799,7 +1892,8 @@
       "providers": 9,
       "enrollment": 227,
       "staff": 51,
-      "coverage": 0.23385939741750358
+      "coverage": 0.23385939741750358,
+      "totalSpaces": 342
     },
     {
       "county": "Watauga",
@@ -1818,7 +1912,8 @@
       "providers": 27,
       "enrollment": 849,
       "staff": 181,
-      "coverage": 0.06340057636887608
+      "coverage": 0.06340057636887608,
+      "totalSpaces": 1155
     },
     {
       "county": "Wayne",
@@ -1837,7 +1932,8 @@
       "providers": 74,
       "enrollment": 2663,
       "staff": 467,
-      "coverage": 0.09357941252924357
+      "coverage": 0.09357941252924357,
+      "totalSpaces": 3862
     },
     {
       "county": "Wilkes",
@@ -1856,7 +1952,8 @@
       "providers": 26,
       "enrollment": 882,
       "staff": 158,
-      "coverage": 0.06770480704129993
+      "coverage": 0.06770480704129993,
+      "totalSpaces": 1153
     },
     {
       "county": "Wilson",
@@ -1875,7 +1972,8 @@
       "providers": 29,
       "enrollment": 1927,
       "staff": 318,
-      "coverage": 0.12414157422081352
+      "coverage": 0.12414157422081352,
+      "totalSpaces": 1979
     },
     {
       "county": "Yadkin",
@@ -1894,7 +1992,8 @@
       "providers": 25,
       "enrollment": 619,
       "staff": 91,
-      "coverage": 0.08146487294469357
+      "coverage": 0.08146487294469357,
+      "totalSpaces": 936
     },
     {
       "county": "Yancey",
@@ -1913,7 +2012,14 @@
       "providers": 6,
       "enrollment": 188,
       "staff": 43,
-      "coverage": 0.028767123287671233
+      "coverage": 0.028767123287671233,
+      "totalSpaces": 245
     }
-  ]
+  ],
+  "slotSupply": {
+    "date": "December 6, 2026",
+    "url": "https://experience.arcgis.com/experience/e9d65e9068924e44af7bfcc209119617",
+    "dataUrl": "https://services1.arcgis.com/jJX82r7L6g0Zp1Ko/arcgis/rest/services/tl_2022_us_county_Sept16/FeatureServer/110",
+    "description": "Total spaces reported in the NC Child Care Resource and Referral supply map, across provider types and ages. The count describes reported capacity. Vacancies, staffed openings and SCCA voucher availability are separate measures."
+  }
 }
