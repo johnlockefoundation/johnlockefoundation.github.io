@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Interactive county data on child care subsidies, Head Start, preschool and licensed care in North Carolina.">
-  <title>County map | NC Child Care</title>
+  <title>North Carolina Child Care</title>
   <link rel="icon" href="mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="site.css">
 </head>
@@ -12,13 +12,15 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="top">
     <div class="wrap navrow">
-      <a class="brand" href="./" aria-label="NC SCCA research home"><span class="mark" aria-hidden="true">NC</span> SCCA Research</a>
-      <nav aria-label="Main navigation"><a href="./">Research</a><a href="scca.html">How SCCA works</a><a href="county-map.html" aria-current=page>County map</a><a href="budget.html">Budget</a><a href="rates.html">Rates</a><a href="history.html">History</a></nav>
+      <a class="brand" href="./" aria-label="North Carolina Child Care home"><span class="mark" aria-hidden="true">NC</span> Child Care</a>
+      <nav aria-label="Main navigation"><a href="./" aria-current=page>County map</a><a href="research.html">Research</a></nav>
     </div>
   </header>
   <main id="main">
-    <header class="pagehead"><div class="wrap"><h1>SCCA county map</h1><p>Compare subsidy participation, reported waitlists, allocations and payments across all 100 counties. Additional measures provide context on providers and other programs.</p></div></header>
-<section class="section"><div class="wrap">
+
+<section class="section map-section"><div class="wrap">
+  <h1>North Carolina Child Care</h1>
+  <p class="map-intro">Explore subsidies, waitlists, spending, and child care supply across all 100 counties. Hover over the map or choose a county to see its figures.</p>
   <div class="toolbox" id="map-controls" hidden>
     <div class="control"><label for="county-metric">Color by</label><select id="county-metric"></select></div>
     <div class="control"><label for="county-select">County</label><select id="county-select"><option>Alamance</option><option>Alexander</option><option>Alleghany</option><option>Anson</option><option>Ashe</option><option>Avery</option><option>Beaufort</option><option>Bertie</option><option>Bladen</option><option>Brunswick</option><option>Buncombe</option><option>Burke</option><option>Cabarrus</option><option>Caldwell</option><option>Camden</option><option>Carteret</option><option>Caswell</option><option>Catawba</option><option>Chatham</option><option>Cherokee</option><option>Chowan</option><option>Clay</option><option>Cleveland</option><option>Columbus</option><option>Craven</option><option>Cumberland</option><option>Currituck</option><option>Dare</option><option>Davidson</option><option>Davie</option><option>Duplin</option><option>Durham</option><option>Edgecombe</option><option>Forsyth</option><option>Franklin</option><option>Gaston</option><option>Gates</option><option>Graham</option><option>Granville</option><option>Greene</option><option>Guilford</option><option>Halifax</option><option>Harnett</option><option>Haywood</option><option>Henderson</option><option>Hertford</option><option>Hoke</option><option>Hyde</option><option>Iredell</option><option>Jackson</option><option>Johnston</option><option>Jones</option><option>Lee</option><option>Lenoir</option><option>Lincoln</option><option>Macon</option><option>Madison</option><option>Martin</option><option>McDowell</option><option>Mecklenburg</option><option>Mitchell</option><option>Montgomery</option><option>Moore</option><option>Nash</option><option>New Hanover</option><option>Northampton</option><option>Onslow</option><option>Orange</option><option>Pamlico</option><option>Pasquotank</option><option>Pender</option><option>Perquimans</option><option>Person</option><option>Pitt</option><option>Polk</option><option>Randolph</option><option>Richmond</option><option>Robeson</option><option>Rockingham</option><option>Rowan</option><option>Rutherford</option><option>Sampson</option><option>Scotland</option><option>Stanly</option><option>Stokes</option><option>Surry</option><option>Swain</option><option>Transylvania</option><option>Tyrrell</option><option>Union</option><option>Vance</option><option>Wake</option><option>Warren</option><option>Washington</option><option>Watauga</option><option>Wayne</option><option>Wilkes</option><option>Wilson</option><option>Yadkin</option><option>Yancey</option></select></div>
@@ -26,7 +28,7 @@
   </div>
   <div class="mapgrid">
     <div class="panel">
-      <div class="panelpad"><h3 id="map-title">SCCA children served</h3><p id="map-period" class="meta">September 2026 services · October 2026 payments</p></div>
+      <div class="panelpad"><h2 id="map-title">SCCA children served</h2><p id="map-period" class="meta">September 2026 services · October 2026 payments</p></div>
       <div class="mapframe" id="map-frame"></div>
       <div class="legend" id="map-legend" aria-label="Map color scale"></div>
       <div class="panelpad map-source"><p id="map-description"></p><p class="sourcelinks" id="map-source"></p></div>
@@ -35,7 +37,7 @@
   </div>
   <p id="map-error" class="helpbox" hidden>Interactive data could not load. Use the county data download or contact your local office.</p>
   <noscript><p class="noscript">Enable JavaScript to use the map and filters. <a href="nc-child-care-county-data.csv" download>Download county data (CSV)</a>.</p></noscript>
-  <div class="flowlinks"><a href="https://www.ncdhhs.gov/divisions/social-services/local-dss-directory">County social services contacts</a><a href="https://ncchildcare.ncdhhs.gov/Home/DCDEE-Sections/Subsidy-Services/Expenditure-Reports">Official expenditure reports</a><a href="sources.html#county-sources">County data notes</a></div>
+  <div class="flowlinks"><a href="research.html">Read the subsidy research</a><a href="https://www.ncdhhs.gov/divisions/social-services/local-dss-directory">County social services contacts</a><a href="https://ncchildcare.ncdhhs.gov/Home/DCDEE-Sections/Subsidy-Services/Expenditure-Reports">Official expenditure reports</a><a href="sources.html#county-sources">County data notes</a></div>
   <details class="paper" id="all-counties" hidden><summary>View this measure for all 100 counties</summary><div class="inside" id="county-table"></div></details>
 </div></section>
 <section class="section"><div class="wrap">
@@ -51,7 +53,7 @@
   </main>
   <footer class="footer"><div class="wrap">
     <p>North Carolina SCCA research · Reviewed November 30, 2026</p>
-    <p><a href="sources.html">Sources and data notes</a> · <a href="programs.html">Other early childhood programs</a></p>
+    <nav class="footer-links" aria-label="Supporting pages"><a href="scca.html">How SCCA works</a><a href="budget.html">Budget</a><a href="rates.html">Subsidy rates</a><a href="history.html">History</a><a href="programs.html">Other early childhood programs</a><a href="sources.html">Sources and data notes</a></nav>
   </div></footer>
   <script src="map.js" type="module"></script>
 </body>

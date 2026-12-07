@@ -51,7 +51,7 @@ function renderTable(rows) {
   const headers = ["County", "Share spent", "Reported balance", "Children served", "Reported waitlist"];
   const head = headers.map((name, index) => '<th scope="col"' + (index ? ' class="numeric"' : '') + '>' + name + '</th>').join("");
   const body = rows.map(row => {
-    const link = "county-map.html?county=" + encodeURIComponent(row.county) + "&metric=waitlist";
+    const link = "./?county=" + encodeURIComponent(row.county) + "&metric=waitlist";
     const waitlist = row.waitlist === null ? "Unreported" : integer.format(row.waitlist);
     return '<tr><th scope="row"><a href="' + link + '" title="Open the latest county figures">' + row.county +
       '</a></th><td class="numeric">' + percentage.format(row.use) + '</td><td class="numeric">' + currency.format(row.balance) +

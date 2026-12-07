@@ -39,12 +39,16 @@ facility_search = "https://ncchildcare.ncdhhs.gov/ChildCareSearch"
 allocation_archive = "https://ncchildcare.ncdhhs.gov/Home/DCDEE-Sections/Subsidy-Services/Subsidy-Funding-Authorization"
 state_contacts = "https://www.ncdhhs.gov/divisions/social-services/local-dss-directory"
 program_nav = [
-    ("Research", "./"),
+    ("County map", "./"),
+    ("Research", "research.html"),
+]
+supporting_pages = [
     ("How SCCA works", "scca.html"),
-    ("County map", "county-map.html"),
     ("Budget", "budget.html"),
-    ("Rates", "rates.html"),
+    ("Subsidy rates", "rates.html"),
     ("History", "history.html"),
+    ("Other early childhood programs", "programs.html"),
+    ("Sources and data notes", "sources.html"),
 ]
 
 def link(title, url, classes=""):
@@ -59,6 +63,7 @@ def page(title, description, body, active="", scripts=()):
         f'<a href="{url}"{" aria-current=page" if label == active else ""}>{label}</a>'
         for label, url in program_nav
     )
+    footer_nav = "".join(link(label, url) for label, url in supporting_pages)
     script_tags = "".join(f'<script src="{url}" type="module"></script>' for url in scripts)
     tab_title = f"{title} | NC Child Care" if title != "North Carolina Child Care" else title
     return f'''<!doctype html>
@@ -75,7 +80,7 @@ def page(title, description, body, active="", scripts=()):
   <a class="skip" href="#main">Skip to content</a>
   <header class="top">
     <div class="wrap navrow">
-      <a class="brand" href="./" aria-label="NC SCCA research home"><span class="mark" aria-hidden="true">NC</span> SCCA Research</a>
+      <a class="brand" href="./" aria-label="North Carolina Child Care home"><span class="mark" aria-hidden="true">NC</span> Child Care</a>
       <nav aria-label="Main navigation">{nav}</nav>
     </div>
   </header>
@@ -84,7 +89,7 @@ def page(title, description, body, active="", scripts=()):
   </main>
   <footer class="footer"><div class="wrap">
     <p>North Carolina SCCA research · Reviewed November 30, 2026</p>
-    <p>{link("Sources and data notes", "sources.html")} · {link("Other early childhood programs", "programs.html")}</p>
+    <nav class="footer-links" aria-label="Supporting pages">{footer_nav}</nav>
   </div></footer>
   {script_tags}
 </body>
@@ -156,7 +161,7 @@ assert (dcdee_gross, dcdee_receipts, dcdee_net) == (1113815320, 828185952, 28562
 
 year_end = read(DATA / "research-scca.json")
 home = dashboard(year_end, scca, budget, table, metric, link_list, money_short, dollars)
-save("index.html", page("North Carolina SCCA Research",
+save("research.html", page("North Carolina SCCA Research",
     "Research dashboard on North Carolina child care subsidies, county spending, provider participation and regulation.",
     home, "Research", ("research.js",)))
 
@@ -172,7 +177,7 @@ scca_body = heading("How SCCA works", "North Carolina’s child care voucher pro
   </ol>
   <div class="helpbox"><p><strong>Scope of the figures.</strong> SCCA includes preschool and school-age children. School-age support covers care outside school hours, including breaks. The published county totals are not preschool-only counts.</p></div>
   {link_list(("Current application process", "https://ncchildcare.ncdhhs.gov/Services/Financial-Assistance/How-to-Apply"), ("Application and documentation policy", "https://policies.ncdhhs.gov/wp-content/uploads/Chapter-4-RED-CN-04-26-Application-Eligibility-Determination-and-Documentation-1.pdf"), ("Subsidy funding policy", "https://policies.ncdhhs.gov/wp-content/uploads/Chapter-2-CN1-26-Funding-for-Subsidized-Child-Care-Assistance-BLACK.pdf"), ("Provider participation and payment rules", rate_policy))}
-  <div class="flowlinks">{link("Compare county access", "county-map.html")}{link("Look up payment rates", "rates.html")}{link("Read the waitlist analysis", "./#waitlist-change")}{link("Other programs and services", "programs.html")}</div>
+  <div class="flowlinks">{link("Compare county access", "./")}{link("Look up payment rates", "rates.html")}{link("Read the waitlist analysis", "research.html#waitlist-change")}{link("Other programs and services", "programs.html")}</div>
 </div></section>'''
 save("scca.html", page("How SCCA works", "How families apply for North Carolina child care subsidies and how approved providers are paid.", scca_body, "How SCCA works"))
 
@@ -276,7 +281,7 @@ budget_page = heading("SCCA funding and spending",
     {metric(percent(state["ytdSpend"], state["allocation"]), "Reported share of allocation spent", "Year-to-date payments divided by reported allocation")}
   </div>
   <p class="note">The division budget authorizes expenses for administration and other purposes as well as direct services. The expenditure report tracks direct-service allocations and payments. County allocations can change during the year.</p>
-  {link_list(("October expenditure report", scca["url"]), ("Allocation notices", allocation_archive), ("County map and downloads", "county-map.html"))}
+  {link_list(("October expenditure report", scca["url"]), ("Allocation notices", allocation_archive), ("County map and downloads", "./"))}
 </div></section>
 <section class="section" id="other-funding"><div class="wrap">
   <details class="paper"><summary>Supporting context: funding outside DCDEE</summary><div class="inside"><h2>Funding outside DCDEE</h2>
@@ -325,8 +330,10 @@ rate_page = heading("Child care subsidy rates", "Look up the published monthly m
 </div></section>'''
 save("rates.html", page("Subsidy rates", "Current North Carolina child care subsidy market rates by county, provider type, star and child age.", rate_page, "Rates", ("rates.js",)))
 
-county_page = heading("SCCA county map", "Compare subsidy participation, reported waitlists, allocations and payments across all 100 counties. Additional measures provide context on providers and other programs.") + f'''
-<section class="section"><div class="wrap">
+county_page = f'''
+<section class="section map-section"><div class="wrap">
+  <h1>North Carolina Child Care</h1>
+  <p class="map-intro">Explore subsidies, waitlists, spending, and child care supply across all 100 counties. Hover over the map or choose a county to see its figures.</p>
   <div class="toolbox" id="map-controls" hidden>
     <div class="control"><label for="county-metric">Color by</label><select id="county-metric"></select></div>
     <div class="control"><label for="county-select">County</label><select id="county-select">{county_options}</select></div>
@@ -334,7 +341,7 @@ county_page = heading("SCCA county map", "Compare subsidy participation, reporte
   </div>
   <div class="mapgrid">
     <div class="panel">
-      <div class="panelpad"><h3 id="map-title">SCCA children served</h3><p id="map-period" class="meta">{escape(scca["period"])}</p></div>
+      <div class="panelpad"><h2 id="map-title">SCCA children served</h2><p id="map-period" class="meta">{escape(scca["period"])}</p></div>
       <div class="mapframe" id="map-frame"></div>
       <div class="legend" id="map-legend" aria-label="Map color scale"></div>
       <div class="panelpad map-source"><p id="map-description"></p><p class="sourcelinks" id="map-source"></p></div>
@@ -343,7 +350,7 @@ county_page = heading("SCCA county map", "Compare subsidy participation, reporte
   </div>
   <p id="map-error" class="helpbox" hidden>Interactive data could not load. Use the county data download or contact your local office.</p>
   <noscript><p class="noscript">Enable JavaScript to use the map and filters. <a href="nc-child-care-county-data.csv" download>Download county data (CSV)</a>.</p></noscript>
-  <div class="flowlinks">{link("County social services contacts", state_contacts)}{link("Official expenditure reports", scca["archive"])}{link("County data notes", "sources.html#county-sources")}</div>
+  <div class="flowlinks">{link("Read the subsidy research", "research.html")}{link("County social services contacts", state_contacts)}{link("Official expenditure reports", scca["archive"])}{link("County data notes", "sources.html#county-sources")}</div>
   <details class="paper" id="all-counties" hidden><summary>View this measure for all 100 counties</summary><div class="inside" id="county-table"></div></details>
 </div></section>
 <section class="section"><div class="wrap">
@@ -356,7 +363,9 @@ county_page = heading("SCCA county map", "Compare subsidy participation, reporte
   </div>
   {link_list(("Official October report · Children served and waitlists", scca["url"] + "#page=21"), ("FY 2025–26 subsidy fact sheets", fact_sheets))}
 </div></section>'''
-save("county-map.html", page("County map", "Interactive county data on child care subsidies, Head Start, preschool and licensed care in North Carolina.", county_page, "County map", ("map.js",)))
+county_map = page("North Carolina Child Care", "Interactive county data on child care subsidies, Head Start, preschool and licensed care in North Carolina.", county_page, "County map", ("map.js",))
+save("index.html", county_map)
+save("county-map.html", county_map)
 
 def source_card(title, copy, references, id_value=""):
     ident = f' id="{id_value}"' if id_value else ""

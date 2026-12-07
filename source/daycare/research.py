@@ -113,7 +113,7 @@ def dashboard(report, current, budget, table, metric, link_list, money_short, do
 </div></section>
 
 <section class="section county-screen" id="county-screen"><div class="wrap">
-  <div class="section-head"><h2>Where did waitlists and unused funds coexist?</h2><a href="county-map.html">Open the county map</a></div>
+  <div class="section-head"><h2>Where did waitlists and unused funds coexist?</h2><a href="./">Open the county map</a></div>
   <p class="sectiontext">Compare each county’s share of its FY 2025–26 SCCA allocation spent with the waitlist in the same year-end report. Use the cutoff to compare counties with reported waitlists on either side of it.</p>
   <div class="helpbox">
     <p><strong>Two cases to compare.</strong> Mecklenburg reported 2,095 children waiting, spent 76.6% of its allocation and showed a $17.0 million balance. Greene reported three children waiting and spent 97.2%. Both warrant checking when families applied, how long they waited, and whether providers had suitable openings.</p>

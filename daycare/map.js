@@ -127,7 +127,7 @@ async function initMap() {
   const svg = document.createElementNS(svgNamespace, "svg");
   svg.setAttribute("viewBox", shapes.viewBox);
   svg.setAttribute("role", "group");
-  svg.setAttribute("aria-label", "North Carolina counties. Use arrow keys to focus a county and Enter to select it.");
+  svg.setAttribute("aria-label", "North Carolina counties. Hover or use the arrow keys to view a county. Select a county to update the shareable link.");
   const outline = document.createElementNS(svgNamespace, "g");
   outline.setAttribute("fill-rule", "evenodd");
   svg.append(outline);
@@ -143,10 +143,34 @@ async function initMap() {
     return (isLowerBound ? "At least " : "") + fmt(val, metrics[metric].format);
   }
 
-  function selectCounty(selected) {
+  function showCounty(selected) {
+    if (selected === county) return;
+    const previous = county;
     county = selected;
     countySelect.value = county;
-    refresh();
+    updateCountyPath(previous);
+    updateCountyPath(county);
+    drawDetail(counties.get(county), metrics[metric]);
+  }
+
+  function selectCounty(selected) {
+    showCounty(selected);
+    updateUrl();
+  }
+
+  function updateCountyPath(name) {
+    const path = paths.get(name);
+    const current = name === county;
+    path.setAttribute("tabindex", current ? "0" : "-1");
+    path.setAttribute("aria-pressed", String(current));
+    path.classList.toggle("selected", current);
+  }
+
+  function updateUrl() {
+    const urlState = new URL(location.href);
+    urlState.searchParams.set("metric", metric);
+    urlState.searchParams.set("county", county);
+    history.replaceState(null, "", urlState);
   }
 
   function selectMetric(selected) {
@@ -162,6 +186,10 @@ async function initMap() {
       path.setAttribute("class", "county");
       path.setAttribute("role", "button");
       path.append(document.createElementNS(svgNamespace, "title"));
+      path.addEventListener("pointerenter", event => {
+        if (event.pointerType !== "touch") showCounty(name);
+      });
+      path.addEventListener("focus", () => showCounty(name));
       path.addEventListener("click", () => selectCounty(name));
       path.addEventListener("keydown", event => {
         const index = countyNames.indexOf(name);
@@ -239,17 +267,12 @@ async function initMap() {
       path.firstChild.textContent = tooltip;
       path.setAttribute("aria-label", tooltip);
       path.setAttribute("fill", usable(value) ? colors[mapBucket(value, definition.cuts)] : "#afb8c2");
-      path.setAttribute("tabindex", row.county === county ? "0" : "-1");
-      path.setAttribute("aria-pressed", String(row.county === county));
-      path.classList.toggle("selected", row.county === county);
+      updateCountyPath(row.county);
     }
     drawLegend(definition);
     drawDetail(counties.get(county), definition);
     drawCountyTable(definition);
-    const urlState = new URL(location.href);
-    urlState.searchParams.set("metric", metric);
-    urlState.searchParams.set("county", county);
-    history.replaceState(null, "", urlState);
+    updateUrl();
   }
 
   const primary = document.createElement("optgroup");
