@@ -39,9 +39,9 @@ facility_search = "https://ncchildcare.ncdhhs.gov/ChildCareSearch"
 allocation_archive = "https://ncchildcare.ncdhhs.gov/Home/DCDEE-Sections/Subsidy-Services/Subsidy-Funding-Authorization"
 state_contacts = "https://www.ncdhhs.gov/divisions/social-services/local-dss-directory"
 program_nav = [
-    ("County map", "./"),
-    ("Research", "research.html"),
-    ("QRIS", "qris.html"),
+    ("County map", "county-map.html?v=20261210b"),
+    ("Research", "research.html?v=20261210b"),
+    ("QRIS", "qris.html?v=20261210b"),
 ]
 supporting_pages = [
     ("How SCCA works", "scca.html"),
@@ -81,7 +81,7 @@ def page(title, description, body, active="", scripts=()):
   <a class="skip" href="#main">Skip to content</a>
   <header class="top">
     <div class="wrap navrow">
-      <a class="brand" href="./" aria-label="North Carolina Child Care home"><span class="mark" aria-hidden="true">NC</span> Child Care</a>
+      <a class="brand" href="county-map.html?v=20261210b" aria-label="North Carolina Child Care home"><span class="mark" aria-hidden="true">NC</span> Child Care</a>
       <nav aria-label="Main navigation">{nav}</nav>
     </div>
   </header>
@@ -334,7 +334,7 @@ save("rates.html", page("Subsidy rates", "Current North Carolina child care subs
 county_page = f'''
 <section class="section map-section"><div class="wrap">
   <h1>North Carolina Child Care</h1>
-  <p class="map-intro">Explore subsidies, waitlists, spending, and child care supply across all 100 counties. Hover over the map or choose a county to see its figures.</p>
+  <p class="map-intro">Explore subsidies, waitlists, spending, and child care supply across all 100 counties. Hover over the map to preview a county. Click a county to pin its figures and access its subsidy rates; select Resume hover to unlock.</p>
   <div class="toolbox" id="map-controls" hidden>
     <div class="control"><label for="county-metric">Color by</label><select id="county-metric"></select></div>
     <div class="control"><label for="county-select">County</label><select id="county-select">{county_options}</select></div>
@@ -364,7 +364,7 @@ county_page = f'''
   </div>
   {link_list(("Official October report · Children served and waitlists", scca["url"] + "#page=21"), ("FY 2025–26 subsidy fact sheets", fact_sheets))}
 </div></section>'''
-county_map = page("North Carolina Child Care", "Interactive county data on child care subsidies, Head Start, preschool and licensed care in North Carolina.", county_page, "County map", ("map.js",))
+county_map = page("North Carolina Child Care", "Interactive county data on child care subsidies, Head Start, preschool and licensed care in North Carolina.", county_page, "County map", ("map.js?v=20261210b",))
 save("index.html", county_map)
 save("county-map.html", county_map)
 
