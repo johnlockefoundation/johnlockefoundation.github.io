@@ -173,9 +173,9 @@ async function initMap() {
     else selectCounty(name);
   }
 
-  document.addEventListener("click", event => {
-    if (!event.target.closest(".county") && !event.target.closest("#county-select")) resumeHover();
-  });
+  document.addEventListener("pointerdown", event => {
+    if (!event.composedPath().some(node => node instanceof Element && node.matches(".county, #county-select, #resume-hover"))) resumeHover();
+  }, true);
 
   function updateCountyPath(name) {
     const path = paths.get(name);
@@ -205,11 +205,14 @@ async function initMap() {
       path.setAttribute("class", "county");
       path.setAttribute("role", "button");
       path.append(document.createElementNS(svgNamespace, "title"));
-      path.addEventListener("pointerenter", event => {
+      path.addEventListener("pointermove", event => {
         if (!pinned && event.pointerType !== "touch") showCounty(name);
       });
       path.addEventListener("focus", () => { if (!pinned) showCounty(name); });
-      path.addEventListener("click", () => toggleCounty(name));
+      path.addEventListener("click", event => {
+        event.stopPropagation();
+        toggleCounty(name);
+      });
       path.addEventListener("keydown", event => {
         const index = countyNames.indexOf(name);
         if (event.key === " " || event.key === "Enter") {
