@@ -121,7 +121,7 @@ async function initMap() {
   if (counties.size !== 100 || Object.keys(shapes.paths).length !== 100) throw new Error("Incomplete county data.");
   const metrics = getMetrics(report);
   const params = new URLSearchParams(location.search);
-  let metric = Object.hasOwn(metrics, params.get("metric")) ? params.get("metric") : "served";
+  let metric = Object.hasOwn(metrics, params.get("metric")) ? params.get("metric") : "spending";
   let county = counties.has(params.get("county")) ? params.get("county") : "Wake";
   let pinned = false;
   const paths = new Map();
@@ -135,8 +135,12 @@ async function initMap() {
   svg.append(outline);
   mapFrame.append(svg);
 
+  function spendingShare(row) {
+    return usable(row.allocation) && row.allocation > 0 && usable(row.ytdSpend) ? row.ytdSpend / row.allocation : null;
+  }
+
   function valueFor(row) {
-    return metric === "spending" ? (row.allocation > 0 ? row.ytdSpend / row.allocation : null) : row[metric];
+    return metric === "spending" ? spendingShare(row) : row[metric];
   }
 
   function metricDisplay(row) {
@@ -250,7 +254,7 @@ async function initMap() {
       ["Children with an October payment", fmt(row.paid)],
       ["Reported waitlist", fmt(row.waitlist)],
       ["FY 2026–27 allocation", fmt(row.allocation, dollarsWhole)],
-      ["Payments through October", fmt(row.ytdSpend, dollars)],
+      ["FY 2026–27 allocation spent through October", fmt(spendingShare(row), percent)],
     ];
     if (metric === "headStart" || metric === "earlyHeadStart") {
       details.push(["Head Start slots at sites with no reported status (all Head Start program types)", fmt(row.headStartUnknownSlots)]);
@@ -291,7 +295,7 @@ async function initMap() {
     for (const row of report.rows) {
       const value = valueFor(row);
       const path = paths.get(row.county);
-      const tooltip = row.county + " County · " + metricDisplay(row);
+      const tooltip = row.county + " County · " + metricDisplay(row) + (metric === "spending" ? "" : " · Allocation spent: " + fmt(spendingShare(row), percent));
       path.firstChild.textContent = tooltip;
       path.setAttribute("aria-label", tooltip);
       path.setAttribute("fill", usable(value) ? colors[mapBucket(value, definition.cuts)] : "#afb8c2");
