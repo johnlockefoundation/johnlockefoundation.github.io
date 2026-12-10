@@ -41,6 +41,7 @@ state_contacts = "https://www.ncdhhs.gov/divisions/social-services/local-dss-dir
 program_nav = [
     ("County map", "./"),
     ("Research", "research.html"),
+    ("QRIS", "qris.html"),
 ]
 supporting_pages = [
     ("How SCCA works", "scca.html"),
@@ -466,3 +467,6 @@ save("map-paths.json", dumps({"viewBox": "0 0 920 376", "paths": geometry_paths(
 save("county-data.json", (DATA / "scca.json").read_text(encoding="utf-8"))
 save("mark.svg", '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="13" fill="#102f3c"/><text x="32" y="40" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="700" font-size="24" fill="#d8ec8e">NC</text></svg>')
 
+
+
+save("qris.html", page("QRIS", "Compare North Carolina child care center star ratings.", (ROOT / "qris.html").read_text(encoding="utf-8"), "QRIS"))
