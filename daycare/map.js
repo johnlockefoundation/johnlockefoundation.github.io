@@ -129,7 +129,7 @@ async function initMap() {
   const svg = document.createElementNS(svgNamespace, "svg");
   svg.setAttribute("viewBox", shapes.viewBox);
   svg.setAttribute("role", "group");
-  svg.setAttribute("aria-label", "North Carolina counties. Hover to preview. Click or press Enter to pin a county; use Resume hover to unpin.");
+  svg.setAttribute("aria-label", "North Carolina counties. Hover to preview. Click or press Enter to pin a county; click again or outside the map to unpin.");
   const outline = document.createElementNS(svgNamespace, "g");
   outline.setAttribute("fill-rule", "evenodd");
   svg.append(outline);
@@ -161,6 +161,21 @@ async function initMap() {
     else showCounty(selected);
     updateUrl();
   }
+
+  function resumeHover() {
+    if (!pinned) return;
+    pinned = false;
+    drawDetail(counties.get(county), metrics[metric]);
+  }
+
+  function toggleCounty(name) {
+    if (pinned && county === name) resumeHover();
+    else selectCounty(name);
+  }
+
+  document.addEventListener("click", event => {
+    if (!event.target.closest(".county") && !event.target.closest("#county-select")) resumeHover();
+  });
 
   function updateCountyPath(name) {
     const path = paths.get(name);
@@ -194,12 +209,12 @@ async function initMap() {
         if (!pinned && event.pointerType !== "touch") showCounty(name);
       });
       path.addEventListener("focus", () => { if (!pinned) showCounty(name); });
-      path.addEventListener("click", () => selectCounty(name));
+      path.addEventListener("click", () => toggleCounty(name));
       path.addEventListener("keydown", event => {
         const index = countyNames.indexOf(name);
         if (event.key === " " || event.key === "Enter") {
           event.preventDefault();
-          selectCounty(name);
+          toggleCounty(name);
         } else if (["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"].includes(event.key)) {
           event.preventDefault();
           const step = ["ArrowLeft", "ArrowUp"].includes(event.key) ? -1 : 1;
@@ -243,10 +258,9 @@ async function initMap() {
       (metric === "totalSpaces" ? "" : factsList([["Total reported child care slots · " + metrics.totalSpaces.date, fmt(row.totalSpaces)]])) +
       "<h3>SCCA summary</h3>" + factsList(details) +
       '<a class="textlink" href="rates.html?county=' + encodeURIComponent(row.county) + '">See subsidy rates for ' + row.county + "</a>" +
-      (pinned ? '<p class="meta">County pinned. Click another county to change your selection.</p><button type="button" class="btn ghost" id="resume-hover">Resume hover</button>' : '<p class="meta">Click a county to pin its details.</p>');
+      (pinned ? '<p class="meta">County pinned. Click it again or outside the map to resume hover.</p><button type="button" class="btn ghost" id="resume-hover">Resume hover</button>' : '<p class="meta">Click a county to pin its details.</p>');
     detail.querySelector("#resume-hover")?.addEventListener("click", () => {
-      pinned = false;
-      drawDetail(counties.get(county), metrics[metric]);
+      resumeHover();
       paths.get(county).focus();
     });
   }
