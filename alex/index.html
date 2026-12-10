@@ -1,105 +1,14 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ALEX Daily Brief</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ALEX | News board</title>
 <style>
-:root { color-scheme: light dark; --paper:light-dark(#f5f6f2,#19211e); --ink:light-dark(#16251e,#f5f6f2); --muted:light-dark(#4c5c53,#b9c7bf); --line:light-dark(#c8d2c9,#3e5146); --accent:light-dark(#154d37,#a8ddc2); --on-accent:light-dark(#fff,#15261d); }
-:root[data-theme=light] { color-scheme:light; } :root[data-theme=dark] { color-scheme:dark; }
-* { box-sizing:border-box; }
-body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.5 system-ui,sans-serif; }
-main { max-width:57rem; padding:clamp(1.25rem,4vw,3.5rem); margin:auto; }
-header { padding-top:.65rem; border-top:.3rem solid var(--accent); margin-bottom:1.5rem; }
-h1 { font:500 clamp(2.3rem,7vw,4rem)/1.02 Georgia,serif; letter-spacing:-.045em; margin:.45rem 0 .5rem; }
-header p, .byline, #status, .matches { color:var(--muted); }
-header p { margin:.15rem 0; }
-nav, form { display:flex; gap:.5rem; align-items:center; flex-wrap:wrap; }
-form { margin-top:.9rem; align-items:end; }
-form label { display:grid; gap:.25rem; font-size:.875rem; }
-form label:first-child { flex:1; min-width:min(14rem,100%); }
-form label[hidden] { display:none; }
-.pagination { margin-top:1rem; }
-button, input, select { min-height:2.65rem; border:1px solid var(--line); border-radius:.35rem; font:inherit; color:inherit; background:transparent; }
-button { cursor:pointer; padding:.45rem .8rem; font-weight:600; }
-button:hover { border-color:var(--accent); }
-button[aria-pressed=true], #ask { color:var(--on-accent); background:var(--accent); border-color:var(--accent); }
-button:disabled { cursor:default; opacity:.6; }
-input, select { flex:1; min-width:min(10rem,100%); padding:.4rem .65rem; }
-input::placeholder { color:var(--muted); }
-:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
-#status { margin:1.25rem 0 .65rem; font-size:.9rem; }
-#ask { margin:.3rem 0 .65rem; }
-.stories { padding:0; margin:0; list-style:none; border-top:1px solid var(--line); }
-.stories li { padding:1rem 0; border-bottom:1px solid var(--line); }
-h2 { font:500 1.375rem/1.25 Georgia,serif; margin:.1rem 0; }
-a { color:inherit; text-decoration-color:var(--line); text-underline-offset:.16em; }
-a:hover { color:var(--accent); text-decoration-color:currentColor; }
-.byline { margin:0; font-size:.875rem; }
-.empty { border-top:1px solid var(--line); padding-top:1rem; }
-
-main { max-width:70rem; }
-.view-nav { border-bottom:1px solid var(--line); margin-bottom:1.5rem; gap:1.25rem; }
-.view-nav a { display:block; padding:.5rem .15rem .7rem; text-decoration:none; font-weight:650; border-bottom:3px solid transparent; }
-.view-nav a[aria-current=page] { color:var(--accent); border-bottom-color:var(--accent); }
-.section-note, .result-status, .no-writes { color:var(--muted); }
-.section-note { margin:.35rem 0 1rem; }
-.result-status { margin:1.2rem 0 .55rem; }
-#pull-status form label { flex:0 1 auto; min-width:0; }
-#item-search form { display:grid; align-items:start; gap:.8rem; }
-.search-primary, .search-dates, .search-actions { display:flex; flex-wrap:wrap; gap:.65rem; align-items:end; }
-.search-primary input, .search-primary select, .search-dates input, .search-dates select { max-width:100%; }
-.primary { color:var(--on-accent); background:var(--accent); border-color:var(--accent); }
-.source-table { border-collapse:collapse; width:100%; font-variant-numeric:tabular-nums; }
-.source-table th, .source-table td { border-bottom:1px solid var(--line); padding:.55rem .6rem; text-align:left; }
-.source-table thead, .feed-row { color:var(--muted); font-size:.875rem; }
-.feed-row th { font-weight:400; padding-left:1.4rem; }
-.has-writes { color:var(--accent); font-weight:650; }
-.output { overflow:auto; }
-h3 { margin:.15rem 0; font:500 1.375rem/1.25 Georgia,serif; }
-.item-summary { margin:.3rem 0; }
-
-</style>
-</head>
-<body>
-<main>
-<header><h1>ALEX Daily Brief</h1><p>North Carolina news, government releases, layoff notices, and local meetings</p></header>
-
-<nav class="view-nav" aria-label="ALEX views">
-  <a href="#pull-status">Pull status</a>
-  <a href="#item-search">Search items</a>
-</nav>
-<section id="pull-status" aria-labelledby="pull-title">
-  <h2 id="pull-title">Source activity</h2>
-  <p class="section-note">The feed records database writes. Pull success and failures are unverified until run logs are connected.</p>
-  <form aria-label="Filter source activity">
-    <label>Pull date (ET)<input type="date" name="date" value="2026-12-10" max="9999-12-31" required></label>
-    <button type="submit">Refresh activity</button>
-  </form>
-  <p class="result-status" role="status"></p>
-  <div class="output" tabindex="-1"></div>
-</section>
-<section id="item-search" aria-labelledby="search-title" hidden>
-  <h2 id="search-title">Search items</h2>
-  <form aria-label="Search items" role="search">
-    <div class="search-primary">
-      <label>Keyword<input name="query" type="search" placeholder="Search by topic, title, or place" maxlength="100"></label>
-      <label>Source<select name="source"><option value="">All sources</option><option value="nc_news_rss">NC news</option><option value="nc_press_release">Government releases</option><option value="nc_layoff">WARN layoffs</option><option value="nc_govwatch">Events</option></select></label>
-    </div>
-    <div class="search-dates">
-      <label>Date type<select name="basis"><option value="item">Publication, notice, or meeting</option><option value="added">Added to ALEX (ET)</option></select></label>
-      <label>Date or start date<input name="from" type="date" max="9999-12-31"></label>
-      <label>Through (optional)<input name="to" type="date" max="9999-12-31"></label>
-    </div>
-    <div class="search-actions">
-      <button class="primary" type="submit">Search</button>
-      <button type="reset">Clear filters</button>
-    </div>
-  </form>
-  <p class="result-status" role="status"></p>
-  <div class="output" tabindex="-1"></div>
-</section>
-</main>
+:root{color-scheme:light;--ink:#1a1919;--nav:#192d42;--canvas:#d3e6f5;--panel:#edf3f8;--muted:#607185;--line:#cfdae4;--blue:#315c82}*{box-sizing:border-box}body{margin:0;background:var(--canvas);color:var(--ink);font:14px/1.45 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;display:flex;flex-direction:column;height:100dvh;overflow:hidden}button,input,select{font:inherit}button{cursor:pointer}button:disabled{opacity:.5;cursor:default}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #619bd2;outline-offset:2px}.mast{background:var(--nav);color:white;display:flex;align-items:center;gap:14px;padding:12px 22px;flex:none}.brand{font-size:25px;letter-spacing:.08em;font-weight:850;line-height:1}.brand small{display:block;font-size:9px;letter-spacing:.14em;font-weight:600;color:#a8c6df;margin-top:5px}.mast-divider{height:32px;width:1px;background:#ffffff32}.boardname{font-size:16px;font-weight:650}.mast a{margin-left:auto;color:#d3e6f5;text-decoration:none;font-size:13px}.toolbar{flex:none;padding:14px 22px 12px;background:#ffffffc7;border-bottom:1px solid var(--line);display:flex;align-items:end;gap:9px;flex-wrap:wrap}.toolbar form{display:flex;align-items:end;gap:9px;flex-wrap:wrap;flex:1}.toolbar label{display:grid;gap:4px;font-size:11px;text-transform:uppercase;letter-spacing:.065em;color:var(--muted);font-weight:750}.toolbar input,.toolbar select{height:36px;border:1px solid #b8c8d6;border-radius:5px;background:white;color:var(--ink);padding:0 9px;min-width:0}.toolbar input[type=search]{width:clamp(150px,24vw,310px)}.btn{border:1px solid #adc0d0;background:#fff;color:#29455d;border-radius:5px;padding:8px 12px;font-weight:650;min-height:36px}.btn.primary{background:var(--blue);border-color:var(--blue);color:white}.btn:hover{filter:brightness(.96)}.toolbar-end{display:flex;align-items:end;gap:8px}.summary{padding:9px 22px;display:flex;align-items:center;gap:10px;flex:none;color:#425a70;font-size:13px}.summary strong{color:var(--nav)}.summary .hint{margin-left:auto;color:#576f84}.board{display:flex;gap:14px;align-items:flex-start;flex:1;min-height:0;overflow:auto;padding:4px 22px 20px;scroll-snap-type:x proximity}.lane{width:clamp(275px,calc((100vw - 88px)/4),420px);min-width:275px;flex:0 0 auto;max-height:100%;display:flex;flex-direction:column;background:var(--panel);border:1px solid #b5c9da;border-radius:10px;border-top:4px solid var(--accent);box-shadow:0 2px 5px #24466411;scroll-snap-align:start}.lane-head{display:flex;align-items:center;justify-content:space-between;padding:13px 13px 10px;gap:8px}.lane-head h2{font-size:15px;margin:0;font-weight:800;display:flex;align-items:center;gap:7px}.dot{width:9px;height:9px;background:var(--accent);border-radius:2px;display:inline-block}.count{font-size:12px;background:#dbe5ee;border-radius:5px;padding:2px 7px;font-weight:750;color:#345168}.lane-sub{font-size:11px;color:var(--muted);padding:0 13px 9px}.cards{overflow-y:auto;min-height:0;display:flex;flex-direction:column;gap:8px;padding:0 9px 10px;scrollbar-width:thin}.story{border:1px solid #d1dce5;background:white;border-radius:7px;padding:11px 12px;text-align:left;box-shadow:0 2px 2px #203b5110;cursor:pointer;color:inherit;width:100%;display:block;flex:none;transition:border-color .15s,transform .15s}.story:hover{border-color:var(--accent);transform:translateY(-1px)}.story .tag{display:inline-block;color:var(--accent);font-size:10px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;margin-bottom:6px}.story h3{font-size:14px;line-height:1.35;margin:0 0 9px;font-weight:650;overflow-wrap:anywhere}.meta{color:var(--muted);font-size:11px;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center}.worker{display:inline-block;background:#fce6dd;color:#8d390e;font-weight:750;padding:3px 6px;border-radius:4px;margin-bottom:7px;font-size:11px}.empty{padding:14px 10px;color:var(--muted);text-align:center;font-size:13px}.more{margin:0 9px 9px;border:1px dashed #a5bacb;border-radius:5px;background:transparent;color:#355675;padding:8px;font-weight:650;flex:none}.more:hover{background:#e1eaf2}.status-btn{white-space:nowrap}.modal{border:0;max-width:min(640px,92vw);width:100%;max-height:85vh;overflow:auto;border-radius:12px;padding:24px;color:var(--ink);box-shadow:0 12px 42px #112b4666}.modal::backdrop{background:#132c4488}.modal-head{display:flex;justify-content:space-between;align-items:start;gap:12px}.modal h2{font-size:24px;line-height:1.25;margin:0 0 12px}.modal p{white-space:pre-wrap}.close{border:0;background:#e6eef5;border-radius:5px;padding:5px 10px;font-size:20px}.detail-link{display:inline-block;background:var(--blue);color:white;padding:9px 13px;text-decoration:none;border-radius:5px;font-weight:650}.status-table{border-collapse:collapse;width:100%;font-size:12px}.status-table th,.status-table td{text-align:left;border-bottom:1px solid var(--line);padding:7px 5px}.status-table .feed td:first-child{padding-left:18px;color:var(--muted)}.notice{color:var(--muted);font-size:13px}.error{color:#992e2e}.hidden{display:none!important}@media(max-width:680px){.mast{padding:12px}.boardname{font-size:13px}.toolbar{padding:10px 12px}.toolbar input[type=search]{width:100%}.toolbar label:first-child{flex:1;min-width:180px}.summary{padding:8px 12px}.summary .hint{display:none}.board{padding:4px 12px 12px}.lane{width:82vw;min-width:260px}.mast a{display:none}}
+</style></head><body>
+<header class="mast"><div class="brand">ALEX<small>DAILY BRIEF</small></div><div class="mast-divider"></div><div class="boardname">North Carolina News Board</div><a href="https://johnlockefoundation.github.io/">John Locke Foundation</a></header>
+<div class="toolbar"><form id="filters"><label>Search<input name="query" type="search" placeholder="Search every list…" maxlength="100"></label><label>Date type<select name="basis"><option value="added">Added to ALEX (ET)</option><option value="item">Publication / notice / meeting</option></select></label><label>From<input name="from" type="date"></label><label>Through<input name="to" type="date"></label><button class="btn primary" type="submit">Filter</button><button class="btn" type="button" id="today">Today</button><button class="btn" type="button" id="all">All dates</button></form><div class="toolbar-end"><button class="btn status-btn" id="status-open">Source activity</button></div></div>
+<div class="summary"><span id="summary" role="status">Loading board…</span><span class="hint">Select any card for details and source link</span></div>
+<main class="board" id="board" aria-label="News board"></main>
+<dialog class="modal" id="details"><div class="modal-head"><div id="detail-heading"></div><button class="close" aria-label="Close details">×</button></div><div id="detail-body"></div></dialog>
+<dialog class="modal" id="status-dialog"><div class="modal-head"><h2>Source activity</h2><button class="close" aria-label="Close source activity">×</button></div><p class="notice">Database writes are shown below. A source with no writes has not necessarily failed; pull-run logs are not connected.</p><form id="status-form"><label>Pull date (ET) <input type="date" id="status-date" required></label> <button class="btn" type="submit">Refresh</button></form><p id="status-result" role="status"></p><div id="status-content"></div></dialog>
 <script>
 window.ALEX_KEY = "sb_publishable_Tj4oiknPaQNIvLknq9y-ZA_vQdUeO1z";
 const FEED = "https://ztcpnuppzzzrvzjvwmdh.supabase.co/rest/v1/alex_items";
@@ -329,155 +238,22 @@ async function pullActivity(params, env) {
 }
 
 
-(function dashboardScript(types, timeZone) {
-  const search = document.querySelector("#item-search");
-  const pulls = document.querySelector("#pull-status");
-  const searchForm = search.querySelector("form");
-  const pullForm = pulls.querySelector("form");
-  const numberFormat = new Intl.NumberFormat("en-US");
-  const dateFormat = new Intl.DateTimeFormat("en-US", { dateStyle: "medium", timeZone: "UTC" });
-  const addedFormat = new Intl.DateTimeFormat("en-US", { dateStyle: "medium", timeZone });
-  const timeFormat = new Intl.DateTimeFormat("en-US", { timeStyle: "short", timeZone });
-  const fmt = number => numberFormat.format(number);
-  const requests = new Map();
-  let activeView = null;
-
-  function add(parent, tag, value, className) {
-    const node = document.createElement(tag);
-    node.textContent = value;
-    if (className) node.className = className;
-    parent.append(node);
-    return node;
-  }
-
-  function filters(form) {
-    const params = new URLSearchParams();
-    for (const [key, value] of new FormData(form)) {
-      if (value.trim()) params.set(key, value.trim());
-    }
-    return params;
-  }
-
-  async function load(panel, endpoint, params, render, focusResults = false) {
-    requests.get(panel)?.abort();
-    const request = new AbortController();
-    requests.set(panel, request);
-    const output = panel.querySelector(".output");
-    const status = panel.querySelector("[role=status]");
-    output.replaceChildren();
-    status.textContent = panel === search ? "Searching items…" : "Checking source activity…";
-    try {
-      const data = await (endpoint === "/api/items" ? searchItems : pullActivity)(params, { SUPABASE_PUBLISHABLE_KEY: window.ALEX_KEY });
-      if (request.signal.aborted) return;
-      render(data, output, status);
-      if (focusResults && activeView === panel) output.focus();
-    } catch (error) {
-      if (!request.signal.aborted) status.textContent = error.message || "Could not load ALEX. Try again.";
-    }
-  }
-
-  function renderSearch(data, output, status, params) {
-    status.textContent = data.total === 1 ? "1 item" : fmt(data.total) + " items";
-    if (data.total > data.limit && data.items.length) {
-      const first = (data.page - 1) * data.limit + 1;
-      status.textContent += " · Showing " + fmt(first) + "–" + fmt(first + data.items.length - 1);
-    }
-    if (!data.items.length) {
-      add(output, "p", "No items match these filters.", "empty");
-      return;
-    }
-    const list = add(output, "ol", "", "stories");
-    for (const item of data.items) {
-      const entry = add(list, "li", "");
-      const category = item.type === "nc_govwatch"
-        ? (item.kind === "item" ? "Agenda item" : "Meeting")
-        : types[item.type] ?? item.type;
-      const itemDate = item.published && dateFormat.format(new Date(item.published + "T00:00:00Z"));
-      const dateLabel = { nc_govwatch: "Meeting", nc_layoff: "Notice" }[item.type] ?? "Published";
-      const byline = [category, item.source, item.agency !== item.source && item.agency !== item.title && item.agency,
-        itemDate && dateLabel + " " + itemDate];
-      add(entry, "p", byline.filter(Boolean).join(" · "), "byline");
-      const heading = add(entry, "h3", item.url ? "" : item.title);
-      if (item.url) {
-        const link = add(heading, "a", item.title);
-        link.href = item.url;
-        link.target = "_blank";
-        link.rel = "noopener noreferrer";
-      }
-      if (item.locations) add(entry, "p", item.locations, "byline");
-      if (item.summary) add(entry, "p", item.summary, "item-summary");
-      if (item.added) add(entry, "p", "Added " + addedFormat.format(new Date(item.added)), "byline");
-    }
-    if (data.total <= data.limit) return;
-    const nav = add(output, "nav", "", "pagination");
-    nav.setAttribute("aria-label", "Item search results pages");
-    const previous = add(nav, "button", "Previous");
-    const next = add(nav, "button", "Next");
-    previous.disabled = data.page === 1;
-    next.disabled = data.page * data.limit >= data.total;
-    previous.addEventListener("click", () => runSearch(params, data.page - 1, true));
-    next.addEventListener("click", () => runSearch(params, data.page + 1, true));
-  }
-
-  function runSearch(params = filters(searchForm), page = 1, focusResults = false) {
-    params.set("page", String(page));
-    load(search, "/api/items", params, (data, output, status) => renderSearch(data, output, status, params), focusResults);
-  }
-
-  function renderPulls(data, output, status) {
-    const writes = data.sources.filter(source => source.latest).length;
-    status.textContent = "Writes recorded for " + writes + " of " + data.sources.length + " source categories";
-    if (data.truncated) status.textContent += " · Partial counts for this date";
-    const table = add(output, "table", "", "source-table");
-    const header = add(add(table, "thead", ""), "tr", "");
-    for (const label of ["Source", "Database activity", "Added", "Updated", "Last write (ET)"]) {
-      add(header, "th", label).scope = "col";
-    }
-    const body = add(table, "tbody", "");
-    function row(source, label, child = false) {
-      const tr = add(body, "tr", "", child ? "feed-row" : "");
-      add(tr, "th", label).scope = "row";
-      add(tr, "td", source.latest ? "Writes recorded" : "No writes recorded", source.latest ? "has-writes" : "no-writes");
-      add(tr, "td", fmt(source.added));
-      add(tr, "td", fmt(source.updated));
-      add(tr, "td", source.latest ? timeFormat.format(source.latest) : "—");
-    }
-    for (const source of data.sources) {
-      row(source, types[source.type] ?? source.type);
-      for (const feed of source.feeds) row(feed, feed.name, true);
-    }
-  }
-
-  function runPulls() {
-    load(pulls, "/api/pull-activity", filters(pullForm), renderPulls);
-  }
-
-  function showView() {
-    const panel = location.hash === "#item-search" ? search : pulls;
-    if (activeView === panel) return;
-    activeView = panel;
-    search.hidden = panel !== search;
-    pulls.hidden = panel !== pulls;
-    for (const link of document.querySelectorAll(".view-nav a")) {
-      if (link.hash === "#" + panel.id) link.setAttribute("aria-current", "page");
-      else link.removeAttribute("aria-current");
-    }
-    if (panel === search) runSearch();
-    else runPulls();
-  }
-
-  searchForm.addEventListener("submit", event => {
-    event.preventDefault();
-    runSearch();
-  });
-  searchForm.addEventListener("reset", () => queueMicrotask(() => runSearch()));
-  pullForm.addEventListener("submit", event => {
-    event.preventDefault();
-    runPulls();
-  });
-  window.addEventListener("hashchange", showView);
-  pullForm.elements.date.value = DATE.format(new Date());
-  showView();
-})({"nc_news_rss":"NC news","nc_press_release":"Government releases","nc_layoff":"WARN layoffs","nc_govwatch":"Events"},"America/New_York")</script>
-</body>
-</html>
+const LANES=[{type:"nc_news_rss",label:"North Carolina News",accent:"#315c82"},{type:"nc_press_release",label:"Government Releases",accent:"#24735b"},{type:"nc_layoff",label:"WARN Notices",accent:"#a84f32"},{type:"nc_govwatch",label:"Local Government Meetings",accent:"#745c9e"}];
+const env={SUPABASE_PUBLISHABLE_KEY:window.ALEX_KEY};
+const form=document.querySelector("#filters"),board=document.querySelector("#board"),summary=document.querySelector("#summary");
+const lanes=new Map();let generation=0;let currentParams=new URLSearchParams();
+function el(tag,cls,txt){const x=document.createElement(tag);if(cls)x.className=cls;if(txt!==undefined)x.textContent=txt;return x}
+function dateLabel(value){if(!value)return "";let d=new Date(value.length===10?value+"T00:00:00Z":value);return Number.isNaN(+d)?value:new Intl.DateTimeFormat("en-US",{month:"short",day:"numeric",year:"numeric",timeZone:value.length===10?"UTC":TIME_ZONE}).format(d)}
+function field(parent,label,value){if(value===null||value===undefined||value==="")return;const p=el("p");p.append(el("strong","",label+": "),document.createTextNode(String(value)));parent.append(p)}
+const detail=document.querySelector("#details"),statusDialog=document.querySelector("#status-dialog");for(const d of [detail,statusDialog]){d.querySelector(".close").addEventListener("click",()=>d.close());d.addEventListener("click",e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()}})}
+function openCard(item,lane){const h=document.querySelector("#detail-heading"),b=document.querySelector("#detail-body");h.replaceChildren(el("div","notice",lane.label),el("h2","",item.title||"Untitled item"));b.replaceChildren();field(b,"Source",item.source);field(b,"Agency",item.agency!==item.source?item.agency:"");field(b,"Date",dateLabel(item.published));field(b,"Added",dateLabel(item.added));field(b,"Employer",item.employer);field(b,"Location",item.locations);field(b,"Industry",item.industry);field(b,"Workers affected",item.workers);field(b,"Notice date",dateLabel(item.noticeDate));field(b,"Summary",item.summary);if(item.url){const a=el("a","detail-link","Open original source");a.href=item.url;a.target="_blank";a.rel="noopener noreferrer";b.append(a)}detail.showModal()}
+function card(item,lane){const c=el("button","story");c.type="button";c.style.setProperty("--accent",lane.accent);c.append(el("span","tag",item.source||lane.label),el("h3","",item.title||"Untitled item"));if(item.workers!==null&&item.workers!==undefined)c.append(el("span","worker",item.workers.toLocaleString()+" workers affected"));const meta=el("div","meta");if(item.published)meta.append(el("span","",dateLabel(item.published)));if(item.locations)meta.append(el("span","",item.locations));if(item.added)meta.append(el("span","","Added "+dateLabel(item.added)));c.append(meta);c.addEventListener("click",()=>openCard(item,lane));return c}
+for(const lane of LANES){const node=el("section","lane");node.style.setProperty("--accent",lane.accent);node.setAttribute("aria-label",lane.label);const head=el("div","lane-head"),h=el("h2");h.append(el("span","dot"),document.createTextNode(lane.label));const count=el("span","count","—");head.append(h,count);const sub=el("div","lane-sub","Loading…"),cards=el("div","cards"),more=el("button","more hidden","Load more");more.type="button";node.append(head,sub,cards,more);board.append(node);const state={lane,node,count,sub,cards,more,page:0,total:null,loaded:0,busy:false,error:false};lanes.set(lane.type,state);more.addEventListener("click",()=>loadLane(state,generation,state.page+1))}
+function updateSummary(){const states=[...lanes.values()];if(states.some(s=>s.total===null&&!s.error)){summary.textContent="Loading source lists…";return}const total=states.reduce((n,s)=>n+(s.total||0),0);summary.textContent=total.toLocaleString()+" matching items across "+states.filter(s=>!s.error).length+" lists"+(states.some(s=>s.error)?" · Some lists could not load":"")}
+async function loadLane(s,gen,page){if(s.busy)return;s.busy=true;s.more.disabled=true;s.sub.textContent=page===1?"Loading…":"Loading more…";const p=new URLSearchParams(currentParams);p.set("source",s.lane.type);p.set("page",String(page));try{const data=await searchItems(p,env);if(gen!==generation)return;s.error=false;s.total=data.total;s.page=page;s.count.textContent=data.total.toLocaleString();for(const item of data.items)s.cards.append(card(item,s.lane));s.loaded+=data.items.length;s.sub.textContent=s.loaded.toLocaleString()+" of "+s.total.toLocaleString()+" items";if(!s.loaded)s.cards.append(el("p","empty","No matching items"));s.more.textContent="Load more";s.more.classList.toggle("hidden",s.loaded>=s.total)}catch(e){if(gen!==generation)return;s.error=true;s.sub.textContent="Unable to load: "+e.message;s.more.textContent="Retry";s.more.classList.remove("hidden")}finally{if(gen===generation){s.busy=false;s.more.disabled=false;updateSummary()}}}
+function refresh(){generation++;currentParams=new URLSearchParams(new FormData(form));for(const [k,v] of [...currentParams])if(!v.trim())currentParams.delete(k);for(const s of lanes.values()){s.cards.replaceChildren();s.page=0;s.loaded=0;s.total=null;s.error=false;s.busy=false;s.count.textContent="—";s.more.classList.add("hidden");loadLane(s,generation,1)}updateSummary()}
+function today(){form.elements.basis.value="added";form.elements.from.value=DATE.format(new Date());form.elements.to.value="";refresh()}
+form.addEventListener("submit",e=>{e.preventDefault();refresh()});document.querySelector("#today").addEventListener("click",today);document.querySelector("#all").addEventListener("click",()=>{form.elements.from.value="";form.elements.to.value="";refresh()});
+let statusGen=0;async function loadStatus(){const id=++statusGen,result=document.querySelector("#status-result"),content=document.querySelector("#status-content");result.textContent="Checking source activity…";content.replaceChildren();try{const data=await pullActivity(new URLSearchParams({date:document.querySelector("#status-date").value}),env);if(id!==statusGen)return;result.textContent="Writes recorded for "+data.sources.filter(s=>s.latest).length+" of "+data.sources.length+" sources"+(data.truncated?" · partial counts":"");const table=el("table","status-table");const header=el("tr");for(const label of ["Source","Added","Updated","Last write (ET)"])header.append(el("th","",label));table.append(header);const fmt=new Intl.DateTimeFormat("en-US",{timeZone:TIME_ZONE,timeStyle:"short"});function row(s,label,child){const tr=el("tr",child?"feed":"");for(const v of [label,s.added,s.updated,s.latest?fmt.format(s.latest):"—"])tr.append(el("td","",v));table.append(tr)}for(const s of data.sources){row(s,TYPES[s.type]||s.type,false);for(const feed of s.feeds)row(feed,feed.name,true)}content.append(table)}catch(e){if(id===statusGen)result.textContent=e.message}}
+document.querySelector("#status-date").value=DATE.format(new Date());document.querySelector("#status-open").addEventListener("click",()=>{statusDialog.showModal();loadStatus()});document.querySelector("#status-form").addEventListener("submit",e=>{e.preventDefault();loadStatus()});form.elements.from.value=DATE.format(new Date(Date.now()-6*86400000));form.elements.to.value=DATE.format(new Date());refresh();
+</script></body></html>
